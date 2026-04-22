@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Claude Code
+.claude/
+.an/
+agents/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+*.swp
+*.swo
+.vscode/settings.json
+
+# Loose / unprocessed media files from root
+# (versiunile optimizate sunt în /public)
+Untitled.png
+laptop sony.jpeg
+setup 2.jpeg
+setup vlad.jpeg
+windows install.jpeg
+WhatsApp Image*.jpeg
+({
