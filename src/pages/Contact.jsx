@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Phone, Mail, MapPin, Clock, MessageCircle, CheckCircle2 } from 'lucide-react'
-import SEO, { LOCAL_BUSINESS_SCHEMA } from '../components/SEO'
+import SEO from '../components/SEO'
 
 const fadeUpView = (delay = 0) => ({
   initial: { opacity: 0, y: 28 },
@@ -92,8 +92,7 @@ function ContactCards() {
 
 /* ─── Hours ─────────────────────────────────────────────── */
 const DAYS = [
-  { day: 'Luni – Duminica', hours: 'Non-Stop' },
-  
+  { day: 'Luni – Duminică', hours: 'Non-Stop' },
 ]
 
 function Hours() {
@@ -243,7 +242,6 @@ export default function Contact() {
         description="Sună la 0720 048 708 sau trimite mesaj pe WhatsApp. Disponibil 7 zile din 7, Non-stop. Servicii IT în Popești-Leordeni, București și județul Ilfov."
         path="/contact"
         schema={[
-          LOCAL_BUSINESS_SCHEMA,
           {
             '@context': 'https://schema.org',
             '@type': 'BreadcrumbList',

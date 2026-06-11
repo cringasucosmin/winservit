@@ -6,7 +6,8 @@ import {
   Monitor, Wrench, Zap, Cpu, ChevronDown,
   Star, MapPin, Clock, Shield, ExternalLink,
 } from 'lucide-react'
-import SEO, { LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA, FAQ_SCHEMA } from '../components/SEO'
+import SEO, { FAQ_SCHEMA } from '../components/SEO'
+import { REVIEW_COUNT, RATING } from '../config'
 
 /* TODO: Replace with your actual Google Business Profile URL   - -- - DONEEEE */
 const GOOGLE_REVIEWS_URL = 'https://g.page/r/CSCyBlwdSJHDEBM/review'
@@ -86,8 +87,8 @@ function Hero() {
             <motion.div {...fadeUp(0)}>
               <div className="badge mb-7 cursor-default">
                 <Stars />
-                <span className="font-semibold text-white">5.0</span>
-                <span className="text-slate-400">· 73 recenzii Google</span>
+                <span className="font-semibold text-white">{RATING}</span>
+                <span className="text-slate-400">· {REVIEW_COUNT} recenzii Google</span>
               </div>
             </motion.div>
 
@@ -186,8 +187,8 @@ function Hero() {
                 <Star size={18} fill="white" color="white" aria-hidden="true" />
               </div>
               <div>
-                <p className="font-heading font-bold text-lg leading-none text-white">5.0 / 5</p>
-                <p className="text-xs text-slate-400 mt-0.5">73 recenzii Google</p>
+                <p className="font-heading font-bold text-lg leading-none text-white">{RATING} / 5</p>
+                <p className="text-xs text-slate-400 mt-0.5">{REVIEW_COUNT} recenzii Google</p>
               </div>
             </motion.div>
           </motion.div>
@@ -208,8 +209,8 @@ function Hero() {
 
 /* ─── Trust bar (marquee) ───────────────────────────────── */
 const TRUST_ITEMS = [
-  { icon: <Star size={14} fill="currentColor" aria-hidden="true" />, text: '5.0 Google Reviews' },
-  { icon: <CheckCircle2 size={14} aria-hidden="true" />, text: '73+ Recenzii' },
+  { icon: <Star size={14} fill="currentColor" aria-hidden="true" />, text: `${RATING} Google Reviews` },
+  { icon: <CheckCircle2 size={14} aria-hidden="true" />, text: `${REVIEW_COUNT}+ Recenzii` },
   { icon: <Clock size={14} aria-hidden="true" />, text: 'Intervenție în aceeași zi' },
   { icon: <Clock size={14} aria-hidden="true" />, text: '7 zile din 7 · Non-stop' },
   { icon: <MapPin size={14} aria-hidden="true" />, text: 'Popești-Leordeni & București' },
@@ -359,7 +360,7 @@ const STEPS = [
     num: '02',
     icon: <MapPin size={20} aria-hidden="true" />,
     title: 'Vin la tine acasă sau aduci laptopul / PC-ul',
-    desc: 'Mă deplasez la adresa ta din București, Popești-Leordeni sau zona Ilfov sau imi aduci calculatorul / laptopul la adresa mea.',
+    desc: 'Mă deplasez la adresa ta din București, Popești-Leordeni sau zona Ilfov, sau îmi aduci calculatorul / laptopul la adresa mea.',
   },
   {
     num: '03',
@@ -518,7 +519,7 @@ function Reviews() {
             Ce Spun <span className="text-grad">Clienții</span>
           </h2>
           <p className="text-slate-400">
-            73+ recenzii Google cu nota 5.0 din 5.
+            {REVIEW_COUNT}+ recenzii Google cu nota {RATING} din 5.
           </p>
         </motion.div>
 
@@ -551,7 +552,7 @@ function Reviews() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm text-blue-400 hover:text-blue-300 transition-colors"
           >
-            Citește toate cele 73 de recenzii pe Google
+            Citește toate cele {REVIEW_COUNT} de recenzii pe Google
             <ExternalLink size={14} aria-hidden="true" />
           </a>
         </motion.div>
@@ -705,9 +706,9 @@ export default function Home() {
     <>
       <SEO
         title="Instalare Windows de la 100 lei | WinServIT Popești-Leordeni"
-        description="Instalare Windows 11 de la 100 lei la tine acasă. Calculator lent sau cu viruși? Vin în aceeași zi. 5.0 · 73 recenzii Google. Popești-Leordeni, București, Ilfov."
+        description={`Instalare Windows 11 de la 100 lei la tine acasă. Calculator lent sau cu viruși? Vin în aceeași zi. ${RATING} · ${REVIEW_COUNT} recenzii Google. București & Ilfov.`}
         path="/"
-        schema={[LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA, FAQ_SCHEMA]}
+        schema={[FAQ_SCHEMA]}
       />
       <main>
         <Hero />

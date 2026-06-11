@@ -23,10 +23,10 @@ const SERVICES = [
     glow: 'rgba(59,130,246,0.22)',
     title: 'Instalare Windows 10 / 11',
     subtitle: 'Instalare completă cu drivere și optimizare',
-    desc: 'Instalez Windows 10 sau 11 curat, fără bloatware, cu toți drivererele instalate, actualizate și testate. Sistemul este optimizat pentru viteză maximă chiar de la prima pornire.',
+    desc: 'Instalez Windows 10 sau 11 curat, fără bloatware, cu toate driverele instalate, actualizate și testate. Sistemul este optimizat pentru viteză maximă chiar de la prima pornire.',
     features: [
       'Windows 10 Home / Pro sau Windows 11',
-      'Toți drivererele instalate și actualizate',
+      'Toate driverele instalate și actualizate',
       'Office, browser și aplicații esențiale',
       'Optimizare startup și performanță',
       'Opțional: licență originală permanentă (+30 lei)',
@@ -293,7 +293,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'Mergeți și în weekend sau seara?',
-    a: 'Da, sunt disponibil 7 zile din 7, inclusiv sâmbătă, duminică și zilele libere, între 08:00 și 22:00. Dacă ai o urgență, sună-mă.',
+    a: 'Da, sunt disponibil 7 zile din 7, inclusiv sâmbătă, duminică și zilele libere, non-stop. Dacă ai o urgență, sună-mă oricând.',
   },
 ]
 
