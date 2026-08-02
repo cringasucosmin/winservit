@@ -1,41 +1,38 @@
 import { motion } from 'framer-motion'
-import { Phone, Mail, MapPin, Clock, MessageCircle, CheckCircle2 } from 'lucide-react'
+import { Phone, Mail, MapPin, Clock, MessageCircle, Check } from 'lucide-react'
 import SEO from '../components/SEO'
+import { PHONE, PHONE_DISPLAY } from '../config'
 
-const fadeUpView = (delay = 0) => ({
-  initial: { opacity: 0, y: 28 },
+const WHATSAPP_URL = 'https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul.'
+
+const fadeUp = (delay = 0) => ({
+  initial: { opacity: 0, y: 16 },
   whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, margin: '-80px' },
-  transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1], delay },
+  viewport: { once: true, margin: '-60px' },
+  transition: { duration: 0.4, ease: 'easeOut', delay },
 })
 
 /* ─── Contact cards ─────────────────────────────────────── */
 const CONTACT_ITEMS = [
   {
     icon: <Phone size={22} aria-hidden="true" />,
-    color: 'from-blue-600 to-cyan-500',
-    glow: 'rgba(59,130,246,0.25)',
     label: 'Telefon',
-    value: '0720 048 708',
+    value: PHONE_DISPLAY,
     sub: 'Răspund în general în câteva minute',
-    href: 'tel:+40720048708',
+    href: `tel:${PHONE}`,
     cta: 'Sună acum',
   },
   {
     icon: <MessageCircle size={22} aria-hidden="true" />,
-    color: 'from-emerald-500 to-teal-500',
-    glow: 'rgba(16,185,129,0.25)',
     label: 'WhatsApp',
-    value: '0720 048 708',
+    value: PHONE_DISPLAY,
     sub: 'Mesaj sau apel, oricând, răspund rapid',
-    href: 'https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul.',
+    href: WHATSAPP_URL,
     cta: 'Trimite mesaj',
     external: true,
   },
   {
     icon: <Mail size={22} aria-hidden="true" />,
-    color: 'from-violet-600 to-purple-500',
-    glow: 'rgba(139,92,246,0.25)',
     label: 'Email',
     value: 'cringasucosmin23@gmail.com',
     sub: 'Pentru cereri de ofertă sau detalii',
@@ -44,11 +41,9 @@ const CONTACT_ITEMS = [
   },
   {
     icon: <MapPin size={22} aria-hidden="true" />,
-    color: 'from-rose-600 to-pink-500',
-    glow: 'rgba(244,63,94,0.25)',
     label: 'Locație',
     value: 'Popești-Leordeni, Ilfov',
-    sub: 'Acoperim București și zona Ilfov',
+    sub: 'Acopăr București și zona Ilfov',
     href: 'https://maps.google.com/?q=Popesti-Leordeni,Ilfov,Romania',
     cta: 'Deschide harta',
     external: true,
@@ -61,20 +56,14 @@ function ContactCards() {
       {CONTACT_ITEMS.map((item, i) => (
         <motion.div
           key={item.label}
-          {...fadeUpView(i * 0.09)}
-          className="glass-card p-7 flex flex-col"
+          {...fadeUp(i * 0.06)}
+          className="card card-hover p-6 flex flex-col bg-white"
         >
-          {/* Icon */}
-          <div
-            className={`icon-wrap bg-gradient-to-br ${item.color}`}
-            style={{ boxShadow: `0 0 20px ${item.glow}` }}
-          >
-            <span className="text-white">{item.icon}</span>
-          </div>
+          <div className="icon-wrap mb-4">{item.icon}</div>
 
-          <p className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-1">{item.label}</p>
-          <p className="font-heading font-semibold text-lg text-white mb-1">{item.value}</p>
-          <p className="text-sm text-slate-500 mb-5">{item.sub}</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-ink-3 mb-1">{item.label}</p>
+          <p className="font-heading font-semibold text-lg mb-1">{item.value}</p>
+          <p className="text-sm text-ink-3 mb-5">{item.sub}</p>
 
           <a
             href={item.href}
@@ -97,16 +86,12 @@ const DAYS = [
 
 function Hours() {
   return (
-    <motion.div {...fadeUpView(0.1)} className="glass-card p-7">
-      <div className="flex items-center gap-3 mb-6">
-        <div
-          className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
-          style={{ background: 'linear-gradient(135deg, #2563eb, #06b6d4)' }}
-          aria-hidden="true"
-        >
-          <Clock size={18} className="text-white" />
+    <motion.div {...fadeUp(0.06)} className="card p-6 bg-white">
+      <div className="flex items-center gap-3 mb-5">
+        <div className="icon-wrap" aria-hidden="true">
+          <Clock size={20} />
         </div>
-        <h3 className="font-heading font-semibold text-lg text-white">Program</h3>
+        <h3 className="font-heading font-semibold text-lg">Program</h3>
       </div>
 
       <ul className="flex flex-col gap-3">
@@ -114,16 +99,16 @@ function Hours() {
           <li
             key={d.day}
             className="flex items-center justify-between text-sm"
-            style={{ borderBottom: '1px solid rgba(255,255,255,0.06)', paddingBottom: '0.75rem' }}
+            style={{ borderBottom: '1px solid var(--border)', paddingBottom: '0.75rem' }}
           >
-            <span className="text-slate-400">{d.day}</span>
-            <span className="font-medium text-white">{d.hours}</span>
+            <span className="text-ink-2">{d.day}</span>
+            <span className="font-medium text-ink">{d.hours}</span>
           </li>
         ))}
       </ul>
 
-      <div className="mt-5 flex items-center gap-2 text-sm text-green-400">
-        <CheckCircle2 size={14} aria-hidden="true" />
+      <div className="mt-5 flex items-center gap-2 text-sm text-accent">
+        <Check size={15} aria-hidden="true" />
         Disponibil inclusiv în weekend și sărbători
       </div>
     </motion.div>
@@ -133,18 +118,14 @@ function Hours() {
 /* ─── Map ───────────────────────────────────────────────── */
 function Map() {
   return (
-    <motion.div {...fadeUpView(0.15)} className="glass-card overflow-hidden">
-      <div className="p-5 flex items-center gap-3" style={{ borderBottom: '1px solid rgba(255,255,255,0.07)' }}>
-        <div
-          className="w-8 h-8 rounded-lg flex items-center justify-center shrink-0"
-          style={{ background: 'linear-gradient(135deg, #dc2626, #f97316)' }}
-          aria-hidden="true"
-        >
-          <MapPin size={15} className="text-white" />
+    <motion.div {...fadeUp(0.12)} className="card overflow-hidden bg-white">
+      <div className="p-5 flex items-center gap-3" style={{ borderBottom: '1px solid var(--border)' }}>
+        <div className="icon-wrap" aria-hidden="true" style={{ width: 36, height: 36 }}>
+          <MapPin size={16} />
         </div>
         <div>
-          <p className="text-sm font-semibold text-white">Popești-Leordeni, Ilfov</p>
-          <p className="text-xs text-slate-500">Acoperim București și zona Ilfov</p>
+          <p className="text-sm font-semibold text-ink">Popești-Leordeni, Ilfov</p>
+          <p className="text-xs text-ink-3">Acopăr București și zona Ilfov</p>
         </div>
       </div>
       <iframe
@@ -152,7 +133,7 @@ function Map() {
         src="https://maps.google.com/maps?q=Popesti-Leordeni,Ilfov,Romania&output=embed&z=13"
         width="100%"
         height="340"
-        style={{ border: 0, display: 'block', filter: 'invert(90%) hue-rotate(180deg)' }}
+        style={{ border: 0, display: 'block' }}
         allowFullScreen
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
@@ -165,40 +146,25 @@ function Map() {
 function ContactCTA() {
   return (
     <motion.div
-      {...fadeUpView(0.2)}
-      className="relative rounded-2xl overflow-hidden p-10 text-center"
-      style={{
-        background: 'linear-gradient(135deg, rgba(37,99,235,0.15) 0%, rgba(6,182,212,0.1) 100%)',
-        border: '1px solid rgba(59,130,246,0.2)',
-      }}
+      {...fadeUp(0.15)}
+      className="rounded-xl p-8 md:p-10 text-center border border-line"
+      style={{ background: 'var(--surface-2)' }}
     >
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{ background: 'radial-gradient(ellipse at 50% 100%, rgba(37,99,235,0.15) 0%, transparent 60%)' }}
-        aria-hidden="true"
-      />
-      <div className="relative z-10">
-        <h2 className="font-heading font-bold text-2xl sm:text-3xl mb-3 text-white">
-          Rezolvăm azi. Garantat.
-        </h2>
-        <p className="text-slate-400 mb-7 max-w-md mx-auto">
-          Nu amâna. Sună sau trimite un mesaj și stabilim o programare rapidă.
-        </p>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="tel:+40720048708" className="btn btn-primary">
-            <Phone size={17} aria-hidden="true" />
-            0720 048 708
-          </a>
-          <a
-            href="https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-whatsapp"
-          >
-            <MessageCircle size={17} aria-hidden="true" />
-            Trimite WhatsApp
-          </a>
-        </div>
+      <h2 className="font-heading font-semibold text-2xl sm:text-3xl mb-3">
+        Vin de obicei în aceeași zi
+      </h2>
+      <p className="text-ink-2 mb-7 max-w-md mx-auto">
+        Sună sau scrie un mesaj și stabilim o programare. Îți spun prețul dinainte.
+      </p>
+      <div className="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href={`tel:${PHONE}`} className="btn btn-primary">
+          <Phone size={17} aria-hidden="true" />
+          Sună {PHONE_DISPLAY}
+        </a>
+        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
+          <MessageCircle size={17} aria-hidden="true" />
+          Scrie pe WhatsApp
+        </a>
       </div>
     </motion.div>
   )
@@ -207,25 +173,17 @@ function ContactCTA() {
 /* ─── Page header ───────────────────────────────────────── */
 function PageHeader() {
   return (
-    <section className="relative overflow-hidden pt-32 pb-16">
-      <div className="hero-glow-tr opacity-50" aria-hidden="true" />
-      <div className="grid-lines" aria-hidden="true" />
-      <div className="container relative z-10 text-center">
+    <section className="pt-28 pb-10 md:pt-32 md:pb-12">
+      <div className="container">
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.4, ease: 'easeOut' }}
+          className="max-w-2xl"
         >
-          <p className="section-eyebrow justify-center mb-4">
-            <Phone size={13} aria-hidden="true" />
-            Contactează-ne
-          </p>
-          <h1 className="font-heading font-extrabold text-4xl sm:text-5xl md:text-6xl mb-6 text-white">
-            Hai să <span className="text-grad">Vorbim</span>
-          </h1>
-          <p className="text-lg text-slate-400 max-w-xl mx-auto">
-            Sună, trimite un mesaj sau scrie pe WhatsApp.
-            Răspund rapid — de obicei în câteva minute.
+          <h1 className="font-heading font-semibold text-4xl sm:text-5xl mb-4">Contact</h1>
+          <p className="text-lg text-ink-2">
+            Sună, trimite un mesaj sau scrie pe WhatsApp. Răspund rapid, de obicei în câteva minute.
           </p>
         </motion.div>
       </div>
@@ -255,15 +213,15 @@ export default function Contact() {
       <main>
         <PageHeader />
 
-        <section className="section">
+        <section className="section pt-4">
           <div className="container">
             <div className="grid grid-cols-1 xl:grid-cols-3 gap-8">
-              {/* Left: contact + hours */}
+              {/* Left: hours + coverage */}
               <div className="xl:col-span-1 flex flex-col gap-5">
                 <Hours />
 
-                <motion.div {...fadeUpView(0.2)} className="glass-card p-7">
-                  <p className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-4">Zonă de acoperire</p>
+                <motion.div {...fadeUp(0.15)} className="card p-6 bg-white">
+                  <p className="text-xs font-semibold uppercase tracking-widest text-ink-3 mb-4">Zonă de acoperire</p>
                   <ul className="flex flex-col gap-2">
                     {[
                       'Popești-Leordeni',
@@ -272,8 +230,8 @@ export default function Contact() {
                       'Voluntari · Pantelimon · Chitila',
                       'Și alte localități Ilfov',
                     ].map(loc => (
-                      <li key={loc} className="flex items-center gap-2 text-sm text-slate-400">
-                        <MapPin size={12} className="text-blue-400 shrink-0" aria-hidden="true" />
+                      <li key={loc} className="flex items-center gap-2 text-sm text-ink-2">
+                        <MapPin size={12} className="text-accent shrink-0" aria-hidden="true" />
                         {loc}
                       </li>
                     ))}
@@ -298,4 +256,3 @@ export default function Contact() {
     </>
   )
 }
-

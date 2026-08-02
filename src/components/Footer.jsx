@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Phone, Mail, MapPin, Clock } from 'lucide-react'
-import { REVIEW_COUNT, RATING } from '../config'
+import { REVIEW_COUNT, RATING, PHONE, PHONE_DISPLAY } from '../config'
 
 function WindowsLogo() {
   return (
@@ -15,17 +15,8 @@ function WindowsLogo() {
 
 export default function Footer() {
   return (
-    <footer
-      className="relative mt-0"
-      style={{ borderTop: '1px solid rgba(255,255,255,0.07)' }}
-    >
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{ background: 'radial-gradient(ellipse at 50% 100%, rgba(59,130,246,0.06) 0%, transparent 70%)' }}
-        aria-hidden="true"
-      />
-
-      <div className="container relative z-10 py-14">
+    <footer style={{ borderTop: '1px solid var(--border)', background: 'var(--surface)' }}>
+      <div className="container py-14">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
 
           {/* Brand column */}
@@ -33,24 +24,23 @@ export default function Footer() {
             <Link to="/" className="inline-flex items-center gap-2 mb-4" aria-label="WinServIT">
               <div
                 className="w-8 h-8 rounded-lg flex items-center justify-center shrink-0"
-                style={{ background: 'linear-gradient(135deg, #3b82f6, #06b6d4)' }}
+                style={{ background: 'var(--accent)' }}
               >
                 <WindowsLogo />
               </div>
               <span className="font-heading font-bold text-lg">
-                <span className="text-grad">Win</span>
-                <span className="text-slate-100">ServIT</span>
+                <span className="text-accent">Win</span>
+                <span className="text-ink">ServIT</span>
               </span>
             </Link>
-            <p className="text-sm text-slate-500 leading-relaxed max-w-xs">
-              Servicii IT profesionale la domiciliu sau birou.
-              Popești-Leordeni, București și județul Ilfov.
+            <p className="text-sm text-ink-2 leading-relaxed max-w-xs">
+              Servicii IT la domiciliu în Popești-Leordeni, București și județul Ilfov.
             </p>
           </div>
 
           {/* Navigation */}
           <nav aria-label="Navigare footer">
-            <p className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-4">Navigare</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-ink-3 mb-4">Navigare</p>
             <ul className="flex flex-col gap-2.5">
               {[
                 { to: '/', label: 'Acasă' },
@@ -59,7 +49,7 @@ export default function Footer() {
                 { to: '/politica-confidentialitate', label: 'Politică Confidențialitate' },
               ].map(link => (
                 <li key={link.to}>
-                  <Link to={link.to} className="text-sm text-slate-400 hover:text-white transition-colors">
+                  <Link to={link.to} className="text-sm text-ink-2 hover:text-accent transition-colors">
                     {link.label}
                   </Link>
                 </li>
@@ -69,7 +59,7 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-4">Servicii</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-ink-3 mb-4">Servicii</p>
             <ul className="flex flex-col gap-2.5">
               {[
                 'Instalare Windows',
@@ -78,7 +68,7 @@ export default function Footer() {
                 'Consultanță Hardware',
               ].map(s => (
                 <li key={s}>
-                  <Link to="/servicii" className="text-sm text-slate-400 hover:text-white transition-colors">
+                  <Link to="/servicii" className="text-sm text-ink-2 hover:text-accent transition-colors">
                     {s}
                   </Link>
                 </li>
@@ -88,27 +78,27 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-4">Contact</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-ink-3 mb-4">Contact</p>
             <address className="not-italic">
               <ul className="flex flex-col gap-3">
                 <li>
-                  <a href="tel:+40720048708" className="flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors">
-                    <Phone size={13} className="text-blue-400 shrink-0" aria-hidden="true" />
-                    0720 048 708
+                  <a href={`tel:${PHONE}`} className="flex items-center gap-2 text-sm text-ink-2 hover:text-accent transition-colors">
+                    <Phone size={13} className="text-accent shrink-0" aria-hidden="true" />
+                    {PHONE_DISPLAY}
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:cringasucosmin23@gmail.com" className="flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors">
-                    <Mail size={13} className="text-blue-400 shrink-0" aria-hidden="true" />
+                  <a href="mailto:cringasucosmin23@gmail.com" className="flex items-center gap-2 text-sm text-ink-2 hover:text-accent transition-colors">
+                    <Mail size={13} className="text-accent shrink-0" aria-hidden="true" />
                     cringasucosmin23@gmail.com
                   </a>
                 </li>
-                <li className="flex items-start gap-2 text-sm text-slate-400">
-                  <MapPin size={13} className="text-blue-400 shrink-0 mt-0.5" aria-hidden="true" />
+                <li className="flex items-start gap-2 text-sm text-ink-2">
+                  <MapPin size={13} className="text-accent shrink-0 mt-0.5" aria-hidden="true" />
                   Popești-Leordeni, Ilfov
                 </li>
-                <li className="flex items-center gap-2 text-sm text-slate-400">
-                  <Clock size={13} className="text-blue-400 shrink-0" aria-hidden="true" />
+                <li className="flex items-center gap-2 text-sm text-ink-2">
+                  <Clock size={13} className="text-accent shrink-0" aria-hidden="true" />
                   Non Stop · 24/7
                 </li>
               </ul>
@@ -119,9 +109,9 @@ export default function Footer() {
         {/* Bottom bar */}
         <div
           className="mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4"
-          style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}
+          style={{ borderTop: '1px solid var(--border)' }}
         >
-          <p className="text-xs text-slate-600">
+          <p className="text-xs text-ink-3">
             © {new Date().getFullYear()} WinServIT — Cosmin Crîngașu. Toate drepturile rezervate.
           </p>
           <div className="flex items-center gap-1">
@@ -130,7 +120,7 @@ export default function Footer() {
                 <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
               </svg>
             ))}
-            <span className="text-xs text-slate-500 ml-1.5">{RATING} · {REVIEW_COUNT} recenzii Google</span>
+            <span className="text-xs text-ink-3 ml-1.5">{RATING} · {REVIEW_COUNT}+ recenzii Google</span>
           </div>
         </div>
       </div>

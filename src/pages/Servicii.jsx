@@ -3,27 +3,28 @@ import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import {
   Monitor, Wrench, Zap, Cpu,
-  CheckCircle2, Phone, ChevronDown,
-  MessageCircle, Star, ArrowRight,
+  Check, Phone, ChevronDown,
+  MessageCircle, ArrowRight,
 } from 'lucide-react'
 import SEO from '../components/SEO'
+import { PHONE, PHONE_DISPLAY } from '../config'
 
-const fadeUpView = (delay = 0) => ({
-  initial: { opacity: 0, y: 28 },
+const WHATSAPP_URL = 'https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul.'
+
+const fadeUp = (delay = 0) => ({
+  initial: { opacity: 0, y: 16 },
   whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, margin: '-80px' },
-  transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1], delay },
+  viewport: { once: true, margin: '-60px' },
+  transition: { duration: 0.4, ease: 'easeOut', delay },
 })
 
 /* ─── Service detail cards ─────────────────────────────── */
 const SERVICES = [
   {
     icon: <Monitor size={24} aria-hidden="true" />,
-    color: 'from-blue-600 to-cyan-500',
-    glow: 'rgba(59,130,246,0.22)',
     title: 'Instalare Windows 10 / 11',
     subtitle: 'Instalare completă cu drivere și optimizare',
-    desc: 'Instalez Windows 10 sau 11 curat, fără bloatware, cu toate driverele instalate, actualizate și testate. Sistemul este optimizat pentru viteză maximă chiar de la prima pornire.',
+    desc: 'Instalez Windows 10 sau 11 curat, fără bloatware, cu toate driverele instalate și testate. Sistemul e optimizat pentru viteză de la prima pornire.',
     features: [
       'Windows 10 Home / Pro sau Windows 11',
       'Toate driverele instalate și actualizate',
@@ -36,11 +37,9 @@ const SERVICES = [
   },
   {
     icon: <Wrench size={24} aria-hidden="true" />,
-    color: 'from-violet-600 to-purple-500',
-    glow: 'rgba(139,92,246,0.22)',
-    title: 'Reparații PC & Laptop',
+    title: 'Reparații PC și laptop',
     subtitle: 'Diagnosticare hardware și software',
-    desc: 'Calculator care nu pornește, ecran spart, tastatură defectă, viruși, aplicații corupte — diagnosticăm cauza exactă și rezolvăm rapid fără costuri ascunse.',
+    desc: 'Calculator care nu pornește, ecran spart, tastatură defectă, viruși sau aplicații corupte. Găsesc cauza exactă și o rezolv, cu prețul spus dinainte.',
     features: [
       'Calculator / laptop care nu pornește',
       'Ecran crăpat, tastatură, porturi USB',
@@ -53,11 +52,9 @@ const SERVICES = [
   },
   {
     icon: <Zap size={24} aria-hidden="true" />,
-    color: 'from-amber-500 to-orange-500',
-    glow: 'rgba(245,158,11,0.22)',
-    title: 'Optimizare & Curățare Sistem',
-    subtitle: 'Calculatorul tău va merge ca nou',
-    desc: 'Calculatorul merge greu, pornește după minute, are viruși sau se blochează? Optimizăm sistemul complet — rezultatele sunt vizibile din prima zi.',
+    title: 'Optimizare și curățare sistem',
+    subtitle: 'Pornire mai rapidă, mai puține blocaje',
+    desc: 'Calculatorul merge greu, pornește după minute, are viruși sau se blochează? Îl curăț și îl optimizez complet. Diferența se vede din prima zi.',
     features: [
       'Eliminare viruși, adware și malware',
       'Curățare disc, fișiere inutile, cache',
@@ -70,11 +67,9 @@ const SERVICES = [
   },
   {
     icon: <Cpu size={24} aria-hidden="true" />,
-    color: 'from-emerald-600 to-teal-500',
-    glow: 'rgba(16,185,129,0.22)',
-    title: 'Consultanță & Upgrade Hardware',
-    subtitle: 'Investiție inteligentă în echipamentul tău',
-    desc: 'Vrei să cumperi un laptop sau PC nou? Sau poate calculatorul tău actual are nevoie de un upgrade? Te ghidez corect, în funcție de buget și nevoi reale.',
+    title: 'Consultanță și upgrade hardware',
+    subtitle: 'Îți spun ce merită pentru bugetul tău',
+    desc: 'Vrei un laptop sau PC nou, ori un upgrade la cel actual? Te ghidez în funcție de buget și de ce ai nevoie, fără să te împing spre ceva scump.',
     features: [
       'Recomandare laptop sau desktop personalizată',
       'Analiză buget vs. performanță',
@@ -91,55 +86,42 @@ function ServiceCards() {
   return (
     <section className="section">
       <div className="container">
-        <motion.div {...fadeUpView(0)} className="text-center mb-14">
-          <p className="section-eyebrow">
-            <CheckCircle2 size={13} aria-hidden="true" />
-            Servicii complete
-          </p>
-          <h2 className="font-heading font-bold text-3xl sm:text-4xl mb-4">
-            Ce <span className="text-grad">Facem</span> pentru Tine
-          </h2>
-          <p className="text-slate-400 max-w-xl mx-auto">
-            Fiecare serviciu include deplasare la domiciliu și garanție pentru lucrarea efectuată.
+        <motion.div {...fadeUp(0)} className="mb-10">
+          <h2 className="font-heading font-semibold text-3xl sm:text-4xl mb-3">Ce fac pentru tine</h2>
+          <p className="text-ink-2 max-w-xl">
+            Fiecare serviciu include deplasare la domiciliu și garanție pentru ce lucrez.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
           {SERVICES.map((s, i) => (
             <motion.article
               key={s.title}
-              {...fadeUpView(i * 0.09)}
-              className="glass-card p-7 flex flex-col"
+              {...fadeUp(i * 0.06)}
+              className="card card-hover p-6 flex flex-col bg-white"
             >
-              {/* Header */}
-              <div className="flex items-start gap-4 mb-5">
-                <div
-                  className={`icon-wrap bg-gradient-to-br ${s.color} shrink-0`}
-                  style={{ boxShadow: `0 0 20px ${s.glow}`, marginBottom: 0 }}
-                >
-                  <span className="text-white">{s.icon}</span>
-                </div>
+              <div className="flex items-start gap-4 mb-4">
+                <div className="icon-wrap">{s.icon}</div>
                 <div>
-                  <h3 className="font-heading font-semibold text-lg text-white leading-snug">{s.title}</h3>
-                  <p className="text-sm text-slate-500 mt-0.5">{s.subtitle}</p>
+                  <h3 className="font-heading font-semibold text-lg leading-snug">{s.title}</h3>
+                  <p className="text-sm text-ink-3 mt-0.5">{s.subtitle}</p>
                 </div>
               </div>
 
-              <p className="text-sm text-slate-400 leading-relaxed mb-5">{s.desc}</p>
+              <p className="text-sm text-ink-2 leading-relaxed mb-4">{s.desc}</p>
 
-              <ul className="flex flex-col gap-2 mb-6">
+              <ul className="flex flex-col gap-2 mb-5">
                 {s.features.map(f => (
-                  <li key={f} className="flex items-start gap-2 text-sm text-slate-400">
-                    <CheckCircle2 size={13} className="text-green-400 shrink-0 mt-0.5" aria-hidden="true" />
+                  <li key={f} className="flex items-start gap-2 text-sm text-ink-2">
+                    <Check size={15} className="text-accent shrink-0 mt-0.5" aria-hidden="true" />
                     {f}
                   </li>
                 ))}
               </ul>
 
-              {/* Price + CTA */}
-              <div className="mt-auto flex items-center justify-between flex-wrap gap-3 pt-5" style={{ borderTop: '1px solid rgba(255,255,255,0.07)' }}>
-                <span className="font-heading font-bold text-white">{s.price}</span>
-                <a href="tel:+40720048708" className="btn btn-outline" style={{ minHeight: 40, fontSize: '0.875rem', padding: '0 1.25rem' }}>
+              <div className="mt-auto flex items-center justify-between flex-wrap gap-3 pt-4" style={{ borderTop: '1px solid var(--border)' }}>
+                <span className="font-heading font-semibold text-ink">{s.price}</span>
+                <a href={`tel:${PHONE}`} className="btn btn-outline" style={{ minHeight: 40, fontSize: '0.875rem', padding: '0 1.25rem' }}>
                   <Phone size={14} aria-hidden="true" />
                   Sună pentru detalii
                 </a>
@@ -195,61 +177,50 @@ const PACKAGES = [
 
 function Pricing() {
   return (
-    <section className="section" style={{ background: 'rgba(255,255,255,0.015)' }}>
+    <section className="section" style={{ background: 'var(--surface)' }}>
       <div className="container">
-        <motion.div {...fadeUpView(0)} className="text-center mb-14">
-          <p className="section-eyebrow">
-            <Star size={13} aria-hidden="true" />
-            Prețuri transparente
-          </p>
-          <h2 className="font-heading font-bold text-3xl sm:text-4xl mb-4">
-            Pachete <span className="text-grad">Instalare Windows</span>
-          </h2>
-          <p className="text-slate-400 max-w-lg mx-auto">
-            Prețuri fixe, fără costuri ascunse. Plata se face la finalizarea lucrării.
+        <motion.div {...fadeUp(0)} className="mb-10">
+          <h2 className="font-heading font-semibold text-3xl sm:text-4xl mb-3">Pachete instalare Windows</h2>
+          <p className="text-ink-2 max-w-lg">
+            Prețuri fixe, stabilite dinainte. Plata la finalizarea lucrării.
           </p>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-4xl mx-auto">
           {PACKAGES.map((pkg, i) => (
-            <motion.div
-              key={pkg.name}
-              {...fadeUpView(i * 0.1)}
-              className="relative flex flex-col"
-              style={pkg.highlight ? { filter: 'drop-shadow(0 0 24px rgba(59,130,246,0.18))' } : {}}
-            >
+            <motion.div key={pkg.name} {...fadeUp(i * 0.08)} className="relative flex flex-col">
               {pkg.badge && (
                 <div
-                  className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full text-xs font-bold text-white z-10 whitespace-nowrap"
-                  style={{ background: 'linear-gradient(135deg, #2563eb, #06b6d4)' }}
+                  className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-lg text-xs font-semibold text-white z-10 whitespace-nowrap"
+                  style={{ background: 'var(--accent)' }}
                 >
                   {pkg.badge}
                 </div>
               )}
 
               <div
-                className="glass-card p-7 flex flex-col flex-1"
-                style={pkg.highlight ? { border: '1px solid rgba(59,130,246,0.4)' } : {}}
+                className="card p-6 flex flex-col flex-1 bg-white"
+                style={pkg.highlight ? { borderColor: 'var(--accent)', borderWidth: 2 } : {}}
               >
-                <h3 className="font-heading font-semibold text-lg text-white mb-1">{pkg.name}</h3>
-                <p className="text-sm text-slate-500 mb-5">{pkg.desc}</p>
+                <h3 className="font-heading font-semibold text-lg mb-1">{pkg.name}</h3>
+                <p className="text-sm text-ink-3 mb-5">{pkg.desc}</p>
 
                 <div className="flex items-end gap-1 mb-6">
-                  <span className="font-heading font-extrabold text-4xl text-white">{pkg.price}</span>
-                  <span className="text-slate-400 text-sm mb-1.5">lei</span>
+                  <span className="font-heading font-semibold text-4xl text-ink">{pkg.price}</span>
+                  <span className="text-ink-2 text-sm mb-1.5">lei</span>
                 </div>
 
-                <ul className="flex flex-col gap-2.5 mb-8 flex-1">
+                <ul className="flex flex-col gap-2.5 mb-7 flex-1">
                   {pkg.features.map(f => (
-                    <li key={f} className="flex items-start gap-2 text-sm text-slate-400">
-                      <CheckCircle2 size={13} className="text-green-400 shrink-0 mt-0.5" aria-hidden="true" />
+                    <li key={f} className="flex items-start gap-2 text-sm text-ink-2">
+                      <Check size={15} className="text-accent shrink-0 mt-0.5" aria-hidden="true" />
                       {f}
                     </li>
                   ))}
                 </ul>
 
                 <a
-                  href="tel:+40720048708"
+                  href={`tel:${PHONE}`}
                   className={`btn w-full justify-center ${pkg.highlight ? 'btn-primary' : 'btn-outline'}`}
                   style={{ fontSize: '0.9rem' }}
                 >
@@ -261,8 +232,8 @@ function Pricing() {
           ))}
         </div>
 
-        <motion.p {...fadeUpView(0.3)} className="text-center text-sm text-slate-500 mt-8">
-          * Prețurile de pornire pot varia în funcție de complexitatea lucrării și nu includ taxa de deplasare (variabilă în funcție de distanță). Stabilită clar înainte de vizită.
+        <motion.p {...fadeUp(0.15)} className="text-sm text-ink-3 mt-8 max-w-2xl">
+          Prețurile de pornire pot varia în funcție de complexitatea lucrării și nu includ taxa de deplasare, stabilită clar înainte de vizită.
         </motion.p>
       </div>
     </section>
@@ -323,7 +294,7 @@ function FAQItem({ item, index }) {
         <motion.span
           animate={{ rotate: open ? 180 : 0 }}
           transition={{ duration: 0.2 }}
-          className="shrink-0 text-slate-500"
+          className="shrink-0 text-ink-3"
           aria-hidden="true"
         >
           <ChevronDown size={18} />
@@ -342,7 +313,7 @@ function FAQItem({ item, index }) {
             transition={{ duration: 0.25, ease: 'easeInOut' }}
             style={{ overflow: 'hidden' }}
           >
-            <p className="text-sm text-slate-400 leading-relaxed pb-5 pr-8">{item.a}</p>
+            <p className="text-sm text-ink-2 leading-relaxed pb-5 pr-8">{item.a}</p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -355,14 +326,11 @@ function FAQ() {
     <section className="section">
       <div className="container">
         <div className="max-w-2xl mx-auto">
-          <motion.div {...fadeUpView(0)} className="text-center mb-12">
-            <p className="section-eyebrow justify-center">Întrebări frecvente</p>
-            <h2 className="font-heading font-bold text-3xl sm:text-4xl mb-4">
-              Răspunsuri <span className="text-grad">Rapide</span>
-            </h2>
+          <motion.div {...fadeUp(0)} className="mb-8">
+            <h2 className="font-heading font-semibold text-3xl sm:text-4xl">Întrebări frecvente</h2>
           </motion.div>
 
-          <motion.div {...fadeUpView(0.1)}>
+          <motion.div {...fadeUp(0.08)}>
             {FAQ_ITEMS.map((item, i) => (
               <FAQItem key={item.q} item={item} index={i} />
             ))}
@@ -379,28 +347,22 @@ function ServicesCTA() {
     <section className="section">
       <div className="container">
         <motion.div
-          {...fadeUpView(0)}
-          className="text-center"
+          {...fadeUp(0)}
+          className="rounded-xl p-8 md:p-12 text-center border border-line"
+          style={{ background: 'var(--surface-2)' }}
         >
-          <h2 className="font-heading font-bold text-3xl sm:text-4xl mb-4">
-            Gata să rezolvi problema?
-          </h2>
-          <p className="text-slate-400 mb-8 max-w-lg mx-auto">
-            Sună acum sau trimite un mesaj pe WhatsApp. Îți răspund rapid.
+          <h2 className="font-heading font-semibold text-3xl sm:text-4xl mb-3">Gata să rezolvi problema?</h2>
+          <p className="text-ink-2 mb-7 max-w-lg mx-auto">
+            Sună sau scrie pe WhatsApp. Îți răspund rapid.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+40720048708" className="btn btn-primary">
+          <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
+            <a href={`tel:${PHONE}`} className="btn btn-primary">
               <Phone size={17} aria-hidden="true" />
-              0720 048 708
+              Sună {PHONE_DISPLAY}
             </a>
-            <a
-              href="https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-whatsapp"
-            >
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
               <MessageCircle size={17} aria-hidden="true" />
-              WhatsApp
+              Scrie pe WhatsApp
             </a>
             <Link to="/contact" className="btn btn-outline">
               Detalii contact
@@ -416,22 +378,18 @@ function ServicesCTA() {
 /* ─── Page header ───────────────────────────────────────── */
 function PageHeader() {
   return (
-    <section className="relative overflow-hidden pt-32 pb-16">
-      <div className="hero-glow-tr opacity-60" aria-hidden="true" />
-      <div className="grid-lines" aria-hidden="true" />
-      <div className="container relative z-10 text-center">
+    <section className="pt-28 pb-10 md:pt-32 md:pb-12">
+      <div className="container">
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.4, ease: 'easeOut' }}
+          className="max-w-2xl"
         >
-          <p className="section-eyebrow justify-center mb-4">Servicii IT la domiciliu</p>
-          <h1 className="font-heading font-extrabold text-4xl sm:text-5xl md:text-6xl mb-6 text-white">
-            Serviciile <span className="text-grad">Noastre</span>
-          </h1>
-          <p className="text-lg text-slate-400 max-w-xl mx-auto">
-            Intervenție rapidă, prețuri clare, garanție pentru orice lucrare.
-            Venim la tine în Popești-Leordeni, București și Ilfov.
+          <h1 className="font-heading font-semibold text-4xl sm:text-5xl mb-4">Servicii</h1>
+          <p className="text-lg text-ink-2">
+            Intervenție rapidă, prețuri clare, garanție pentru ce lucrez.
+            Vin la tine în Popești-Leordeni, București și Ilfov.
           </p>
         </motion.div>
       </div>
@@ -445,7 +403,7 @@ export default function Servicii() {
     <>
       <SEO
         title="Servicii IT la Domiciliu | Instalare Windows, Reparații PC | WinServIT"
-        description="Instalare Windows 10/11 de la 150 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. ☎ 0720 048 708"
+        description="Instalare Windows 10/11 de la 150 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. 0720 048 708"
         path="/servicii"
         schema={[
           SERVICII_FAQ_SCHEMA,

@@ -11,28 +11,21 @@ function WhatsAppIcon() {
 export default function WhatsAppFAB() {
   return (
     <motion.div
-      initial={{ scale: 0, opacity: 0 }}
-      animate={{ scale: 1, opacity: 1 }}
-      transition={{ delay: 1.5, type: 'spring', stiffness: 260, damping: 20 }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ delay: 1, duration: 0.3 }}
       className="fixed bottom-6 right-5 z-50"
-      style={{ filter: 'drop-shadow(0 4px 24px rgba(37,211,102,0.45))' }}
     >
-      {/* Pulse ring */}
-      <span
-        className="absolute inset-0 rounded-full animate-pulse-ring"
-        style={{ background: 'rgba(37,211,102,0.35)' }}
-        aria-hidden="true"
-      />
-
       <a
         href="https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul."
         target="_blank"
         rel="noopener noreferrer"
-        className="relative flex items-center justify-center rounded-full text-white"
+        className="flex items-center justify-center rounded-full text-white transition-colors"
         style={{
           width: 56,
           height: 56,
-          background: 'linear-gradient(135deg, #25d366, #128c7e)',
+          background: 'var(--whatsapp)',
+          boxShadow: 'var(--shadow-hover)',
         }}
         aria-label="Contactează-ne pe WhatsApp"
       >

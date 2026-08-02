@@ -12,39 +12,34 @@ export default function PoliticaConfidentialitate() {
         path="/politica-confidentialitate"
       />
       <main>
-        <section className="relative overflow-hidden pt-32 pb-8">
-          <div className="hero-glow-tr opacity-40" aria-hidden="true" />
-          <div className="grid-lines" aria-hidden="true" />
-          <div className="container relative z-10">
+        <section className="pt-28 pb-6 md:pt-32">
+          <div className="container">
             <motion.div
-              initial={{ opacity: 0, y: 24 }}
+              initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.4, ease: 'easeOut' }}
             >
               <Link
                 to="/"
-                className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors mb-8"
+                className="inline-flex items-center gap-2 text-sm text-ink-2 hover:text-accent transition-colors mb-8"
               >
                 <ArrowLeft size={15} aria-hidden="true" />
                 Înapoi acasă
               </Link>
 
               <div className="flex items-center gap-3 mb-6">
-                <div
-                  className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
-                  style={{ background: 'linear-gradient(135deg, #3b82f6, #06b6d4)' }}
-                >
-                  <Shield size={18} className="text-white" aria-hidden="true" />
+                <div className="icon-wrap" style={{ width: 40, height: 40 }}>
+                  <Shield size={18} aria-hidden="true" />
                 </div>
-                <p className="text-xs font-semibold uppercase tracking-widest text-slate-500">
+                <p className="text-xs font-semibold uppercase tracking-widest text-ink-3">
                   Document legal
                 </p>
               </div>
 
-              <h1 className="font-heading font-extrabold text-4xl sm:text-5xl mb-4 text-white">
-                Politică de <span className="text-grad">Confidențialitate</span>
+              <h1 className="font-heading font-semibold text-4xl sm:text-5xl mb-4">
+                Politică de Confidențialitate
               </h1>
-              <p className="text-slate-400">
+              <p className="text-ink-2">
                 Ultima actualizare: 22 aprilie 2026
               </p>
             </motion.div>
@@ -59,7 +54,7 @@ export default function PoliticaConfidentialitate() {
               transition={{ duration: 0.55, delay: 0.1 }}
               className="max-w-3xl mx-auto"
             >
-              <div className="glass-card p-8 md:p-12 prose-custom">
+              <div className="card p-8 md:p-12 prose-custom bg-white">
 
                 <h2>1. Cine suntem</h2>
                 <p>

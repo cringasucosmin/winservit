@@ -4,29 +4,26 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        heading: ['Poppins', 'sans-serif'],
-        sans: ['Inter', 'sans-serif'],
+        heading: ['Fraunces', 'serif'],
+        sans: ['IBM Plex Sans', 'sans-serif'],
       },
       colors: {
-        brand: {
-          blue: '#3b82f6',
-          cyan: '#06b6d4',
-          purple: '#8b5cf6',
+        ink: {
+          DEFAULT: '#16202c',
+          2: '#556070',
+          3: '#7a828e',
         },
-      },
-      keyframes: {
-        marquee: {
-          '0%': { transform: 'translateX(0%)' },
-          '100%': { transform: 'translateX(-50%)' },
+        accent: {
+          DEFAULT: '#14567a',
+          hover: '#0f455f',
+          soft: '#e9f1f6',
+          border: '#bcd5e3',
         },
-        'pulse-ring': {
-          '0%': { transform: 'scale(1)', opacity: '0.6' },
-          '100%': { transform: 'scale(2)', opacity: '0' },
+        line: '#e3e7ec',
+        surface: {
+          DEFAULT: '#f6f7f9',
+          2: '#f0f2f5',
         },
-      },
-      animation: {
-        marquee: 'marquee 28s linear infinite',
-        'pulse-ring': 'pulse-ring 2s ease-out infinite',
       },
     },
   },
