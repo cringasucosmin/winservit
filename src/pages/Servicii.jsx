@@ -247,8 +247,8 @@ const FAQ_ITEMS = [
     a: 'O instalare completă de Windows, cu drivere și aplicații esențiale, durează în general 45–90 de minute, în funcție de viteza SSD-ului și configurația aleasă.',
   },
   {
-    q: 'Veniți la domiciliu sau trebuie să aduc calculatorul?',
-    a: 'Ambele variante sunt disponibile. Pot veni la domiciliu (cu taxă de deplasare în funcție de distanță) sau puteți aduce dispozitivul direct la noi în Popești-Leordeni.',
+    q: 'Vii la domiciliu sau trebuie să aduc calculatorul?',
+    a: 'Ambele variante sunt disponibile. Pot veni la domiciliu (cu taxă de deplasare în funcție de distanță) sau poți aduce dispozitivul direct la mine în Popești-Leordeni.',
   },
   {
     q: 'Se pierd datele la instalarea Windows?',
@@ -259,11 +259,11 @@ const FAQ_ITEMS = [
     a: 'Plata se face la finalizarea lucrării — cash, transfer bancar sau Revolut. Prețul este stabilit clar înainte de a începe, fără surprize.',
   },
   {
-    q: 'Oferiți garanție pentru servicii?',
-    a: 'Da. Dacă apare ceva legat de ce am lucrat eu, suni și rezolvăm — nu te las cu problema nerezolvată.',
+    q: 'Oferi garanție pentru servicii?',
+    a: 'Da. Dacă apare ceva legat de ce am lucrat eu, suni și rezolv — nu te las cu problema nerezolvată.',
   },
   {
-    q: 'Mergeți și în weekend sau seara?',
+    q: 'Vii și în weekend sau seara?',
     a: 'Da, sunt disponibil 7 zile din 7, inclusiv sâmbătă, duminică și zilele libere, non-stop. Dacă ai o urgență, sună-mă oricând.',
   },
 ]

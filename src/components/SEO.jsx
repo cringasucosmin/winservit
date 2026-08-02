@@ -22,6 +22,7 @@ export default function SEO({
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonical} />
       <meta property="og:image" content={DEFAULT_IMAGE} />
+      <meta property="og:image:alt" content="Instalare Windows de la 150 lei - WinServIT" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:type" content="website" />

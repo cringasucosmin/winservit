@@ -20,7 +20,7 @@ const fadeUp = (delay = 0) => ({
 /* ─── Localități Ilfov ──────────────────────────────────── */
 const LOCALITATI = [
   'Popești-Leordeni', 'Berceni (Ilfov)', 'Jilava', 'Vidra',
-  'Glina', 'Cernica', 'Brăgadiru', 'Măgurele', 'Frumușani',
+  'Glina', 'Cernica', 'Bragadiru', 'Măgurele', 'Frumușani',
 ]
 
 /* ─── Ce rezolv ─────────────────────────────────────────── */

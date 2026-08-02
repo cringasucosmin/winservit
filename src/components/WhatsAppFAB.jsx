@@ -27,7 +27,7 @@ export default function WhatsAppFAB() {
           background: 'var(--whatsapp)',
           boxShadow: 'var(--shadow-hover)',
         }}
-        aria-label="Contactează-ne pe WhatsApp"
+        aria-label="Scrie pe WhatsApp"
       >
         <WhatsAppIcon />
       </a>
