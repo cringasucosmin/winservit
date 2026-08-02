@@ -132,11 +132,11 @@ function Hero() {
           >
             <div className="rounded-xl overflow-hidden border border-line" style={{ boxShadow: 'var(--shadow-hover)' }}>
               <img
-                src="/setup.webp"
-                alt="Cosmin, tehnician WinServIT, configurează un PC la domiciliu în Popești-Leordeni"
+                src="/lucrari/lucrare-hero.webp"
+                alt="Intervenție la domiciliu: instalare Windows 11 pe laptop, alături de echipamentele clientului"
                 className="w-full h-[440px] object-cover"
-                width={640}
-                height={480}
+                width={1200}
+                height={900}
                 fetchPriority="high"
                 loading="eager"
               />
@@ -221,11 +221,49 @@ function ServicesSection() {
 }
 
 /* ─── Lucrări recente ───────────────────────────────────── */
-// TODO: înlocuiește cu pozele reale din public/lucrari/ (setup.webp e doar placeholder)
 const LUCRARI = [
-  { src: '/lucrari/lucrare-1.webp', alt: 'Laptop cu Windows 11 proaspăt instalat și optimizat', caption: 'Instalare Windows 11 pe laptop' },
-  { src: '/lucrari/lucrare-2.webp', alt: 'Montare SSD într-un laptop pentru pornire mai rapidă', caption: 'Upgrade SSD pe laptop lent' },
-  { src: '/lucrari/lucrare-3.webp', alt: 'Curățare și optimizare desktop plin de fișiere inutile', caption: 'Curățare și optimizare PC' },
+  {
+    src: '/lucrari/lucrare-1.webp',
+    alt: 'Instalare Windows 11 în curs pe un laptop ASUS TUF Gaming, intervenție la domiciliu',
+    caption: 'Instalare Windows 11 pe laptop ASUS',
+    width: 800,
+    height: 913,
+  },
+  {
+    src: '/lucrari/lucrare-2.webp',
+    alt: 'Laptop Lenovo cu Windows 11 în instalare pe biroul clientului, lângă imprimantă și monitor',
+    caption: 'Instalare Windows 11 la domiciliu',
+    width: 800,
+    height: 600,
+  },
+  {
+    src: '/lucrari/lucrare-3.webp',
+    alt: 'Reinstalare Windows pe un laptop Sony VAIO mai vechi, revenire la un sistem funcțional',
+    caption: 'Reinstalare Windows pe laptop vechi',
+    width: 800,
+    height: 1422,
+  },
+  {
+    src: '/lucrari/lucrare-4.webp',
+    alt: 'Depanare laptop Lenovo cu ecran albastru de eroare Windows, diagnosticare la fața locului',
+    caption: 'Depanare ecran albastru de eroare',
+    width: 800,
+    height: 1422,
+  },
+  {
+    src: '/lucrari/lucrare-5.webp',
+    alt: 'Carcasă de PC gaming cu iluminare RGB și placă video, după montare și configurare',
+    caption: 'Configurare PC desktop gaming',
+    width: 800,
+    height: 1067,
+  },
+  {
+    src: '/lucrari/lucrare-6.webp',
+    alt: 'Stație de lucru gaming completă, cu dublu monitor și PC configurat, gata de folosire',
+    caption: 'Stație gaming completă, configurată',
+    width: 800,
+    height: 1067,
+  },
 ]
 
 function LucrariRecente() {
@@ -243,13 +281,11 @@ function LucrariRecente() {
           {LUCRARI.map((l, i) => (
             <motion.figure key={i} {...fadeUp(i * 0.05)} className="card overflow-hidden bg-white">
               <img
-                // TODO: pune poza reală în public/lucrari/ (acum e placeholder setup.webp)
-                src="/setup.webp"
-                data-src={l.src}
+                src={l.src}
                 alt={l.alt}
                 className="w-full h-40 sm:h-48 object-cover"
-                width={400}
-                height={300}
+                width={l.width}
+                height={l.height}
                 loading="lazy"
               />
               <figcaption className="px-3 py-2.5 text-xs sm:text-sm text-ink-2">{l.caption}</figcaption>
