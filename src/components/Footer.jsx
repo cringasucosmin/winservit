@@ -36,6 +36,20 @@ export default function Footer() {
             <p className="text-sm text-ink-2 leading-relaxed max-w-xs">
               Servicii IT la domiciliu în Popești-Leordeni, București și județul Ilfov.
             </p>
+
+            <p className="text-xs font-semibold uppercase tracking-widest text-ink-3 mt-6 mb-3">Zone acoperite</p>
+            <ul className="flex flex-col gap-2">
+              <li>
+                <Link to="/instalare-windows-sector-4" className="text-sm text-ink-2 hover:text-accent transition-colors">
+                  Instalare Windows Sector 4
+                </Link>
+              </li>
+              <li>
+                <Link to="/service-it-ilfov" className="text-sm text-ink-2 hover:text-accent transition-colors">
+                  Service IT Ilfov
+                </Link>
+              </li>
+            </ul>
           </div>
 
           {/* Navigation */}

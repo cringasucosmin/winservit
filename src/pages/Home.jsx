@@ -329,9 +329,10 @@ function FeaturedSnippet() {
             <p className="text-ink-2 leading-relaxed mb-6">
               Instalarea Windows costă de la{' '}
               <strong className="text-ink font-semibold">150 lei</strong> (instalare simplă fără licență),{' '}
-              <strong className="text-ink font-semibold">200 lei</strong> (cu licență Windows activată permanent) sau{' '}
+              <strong className="text-ink font-semibold">200 lei</strong> (cu licență activată permanent) sau{' '}
               <strong className="text-ink font-semibold">250 lei</strong> (pachet complet cu Office inclus).
-              Prețul este fix, stabilit dinainte, fără costuri ascunse.
+              Prețul de pornire poate varia în funcție de complexitate, fără costuri ascunse.
+              Taxa de deplasare se stabilește separat, clar înainte de vizită.
             </p>
             <Link to="/servicii" className="btn btn-outline">
               Vezi toate prețurile

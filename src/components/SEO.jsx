@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async'
 
 const BASE_URL = 'https://winservit.ro'
-const DEFAULT_IMAGE = `${BASE_URL}/logo.png`
+const DEFAULT_IMAGE = `${BASE_URL}/og-image.png`
 
 export default function SEO({
   title,
@@ -22,6 +22,8 @@ export default function SEO({
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonical} />
       <meta property="og:image" content={DEFAULT_IMAGE} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
       <meta property="og:type" content="website" />
       <meta property="og:locale" content="ro_RO" />
       <meta property="og:site_name" content="WinServIT" />

@@ -8,6 +8,8 @@ import Home from './pages/Home'
 import Servicii from './pages/Servicii'
 import Contact from './pages/Contact'
 import PoliticaConfidentialitate from './pages/PoliticaConfidentialitate'
+import InstalareWindowsSector4 from './pages/InstalareWindowsSector4'
+import ServiceItIlfov from './pages/ServiceItIlfov'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -27,6 +29,8 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/servicii" element={<Servicii />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/instalare-windows-sector-4" element={<InstalareWindowsSector4 />} />
+          <Route path="/service-it-ilfov" element={<ServiceItIlfov />} />
           <Route path="/politica-confidentialitate" element={<PoliticaConfidentialitate />} />
         </Routes>
       </AnimatePresence>
