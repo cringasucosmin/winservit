@@ -57,7 +57,7 @@ export const FAQ_SCHEMA = {
       name: 'Cât costă instalarea Windows?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Instalarea Windows costă de la 100 lei (instalare simplă fără licență), 130 lei (cu licență Windows activată permanent) sau 160 lei (pachet complet cu Office inclus). Prețul este fix, fără costuri ascunse. Taxa de deplasare se stabilește separat înainte de vizită.',
+        text: 'Instalarea Windows costă de la 150 lei (instalare simplă fără licență), 200 lei (cu licență Windows activată permanent) sau 250 lei (pachet complet cu Office inclus). Prețul de pornire poate varia în funcție de complexitate, fără costuri ascunse. Taxa de deplasare se stabilește separat înainte de vizită.',
       },
     },
     {

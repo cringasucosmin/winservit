@@ -16,7 +16,7 @@ const GOOGLE_REVIEWS_URL = 'https://g.page/r/CSCyBlwdSJHDEBM/review'
 const HOME_FAQ_ITEMS = [
   {
     q: 'Cât costă instalarea Windows?',
-    a: 'Instalarea Windows costă de la 100 lei (instalare simplă fără licență), 130 lei (cu licență Windows activată permanent) sau 160 lei (pachet complet cu Office inclus). Prețul este fix, fără costuri ascunse. Taxa de deplasare se stabilește separat înainte de vizită.',
+    a: 'Instalarea Windows costă de la 150 lei (instalare simplă fără licență), 200 lei (cu licență Windows activată permanent) sau 250 lei (pachet complet cu Office inclus). Prețul de pornire poate varia în funcție de complexitate, fără costuri ascunse. Taxa de deplasare se stabilește separat înainte de vizită.',
   },
   {
     q: 'Vii la domiciliu sau trebuie să aduc calculatorul?',
@@ -137,7 +137,7 @@ function Hero() {
               {[
                 'Intervenție în aceeași zi',
                 '7 zile din 7, Non-stop',
-                'De la 100 lei',
+                'De la 150 lei',
               ].map(item => (
                 <span key={item} className="trust-item">
                   <CheckCircle2 size={15} aria-hidden="true" />
@@ -215,7 +215,7 @@ const TRUST_ITEMS = [
   { icon: <Clock size={14} aria-hidden="true" />, text: '7 zile din 7 · Non-stop' },
   { icon: <MapPin size={14} aria-hidden="true" />, text: 'Popești-Leordeni & București' },
   { icon: <Shield size={14} aria-hidden="true" />, text: 'Garanție pentru orice serviciu' },
-  { icon: <Star size={14} fill="currentColor" aria-hidden="true" />, text: 'De la 100 lei' },
+  { icon: <Star size={14} fill="currentColor" aria-hidden="true" />, text: 'De la 150 lei' },
   { icon: <CheckCircle2 size={14} aria-hidden="true" />, text: 'Plată cash sau Revolut' },
 ]
 
@@ -254,7 +254,7 @@ const SERVICES = [
     glow: 'rgba(59,130,246,0.2)',
     title: 'Instalare Windows',
     subtitle: 'Windows 10 / 11 complet configurat',
-    desc: 'Instalare curată cu drivere, aplicații esențiale și optimizare la prima pornire. De la 100 lei.',
+    desc: 'Instalare curată cu drivere, aplicații esențiale și optimizare la prima pornire. De la 150 lei.',
     features: ['Windows 10 sau 11 original', 'Drivere instalate & actualizate', 'Optimizare viteză inclusă', 'Opțional: licență permanentă'],
   },
   {
@@ -447,9 +447,9 @@ function FeaturedSnippet() {
             </h2>
             <p className="text-slate-400 leading-relaxed mb-6">
               Instalarea Windows costă de la{' '}
-              <strong className="text-white">100 lei</strong> (instalare simplă fără licență),{' '}
-              <strong className="text-white">130 lei</strong> (cu licență Windows activată permanent) sau{' '}
-              <strong className="text-white">160 lei</strong> (pachet complet cu Office inclus).
+              <strong className="text-white">150 lei</strong> (instalare simplă fără licență),{' '}
+              <strong className="text-white">200 lei</strong> (cu licență Windows activată permanent) sau{' '}
+              <strong className="text-white">250 lei</strong> (pachet complet cu Office inclus).
               Prețul este fix, stabilit dinainte — fără costuri ascunse.
             </p>
             <Link to="/servicii" className="btn btn-outline">
@@ -552,7 +552,7 @@ function Reviews() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm text-blue-400 hover:text-blue-300 transition-colors"
           >
-            Citește toate cele {REVIEW_COUNT} de recenzii pe Google
+            Citește toate cele {REVIEW_COUNT}+ recenzii pe Google
             <ExternalLink size={14} aria-hidden="true" />
           </a>
         </motion.div>
@@ -705,8 +705,8 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Instalare Windows de la 100 lei | WinServIT Popești-Leordeni"
-        description={`Instalare Windows 11 de la 100 lei la tine acasă. Calculator lent sau cu viruși? Vin în aceeași zi. ${RATING} · ${REVIEW_COUNT} recenzii Google. București & Ilfov.`}
+        title="Instalare Windows de la 150 lei | WinServIT Popești-Leordeni"
+        description={`Instalare Windows 11 de la 150 lei la tine acasă. Calculator lent sau cu viruși? Vin în aceeași zi. ${RATING} · ${REVIEW_COUNT} recenzii Google. București & Ilfov.`}
         path="/"
         schema={[FAQ_SCHEMA]}
       />

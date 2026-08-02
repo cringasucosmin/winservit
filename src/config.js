@@ -11,4 +11,4 @@ export const PHONE = '+40720048708'
 export const PHONE_DISPLAY = '0720 048 708'
 
 export const RATING = '5.0'
-export const REVIEW_COUNT = 90
+export const REVIEW_COUNT = 100

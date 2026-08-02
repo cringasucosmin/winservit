@@ -29,10 +29,10 @@ const SERVICES = [
       'Toate driverele instalate și actualizate',
       'Office, browser și aplicații esențiale',
       'Optimizare startup și performanță',
-      'Opțional: licență originală permanentă (+30 lei)',
+      'Opțional: licență originală permanentă (+50 lei)',
       'Timp estimat: 45–90 minute',
     ],
-    price: 'De la 100 lei',
+    price: 'De la 150 lei',
   },
   {
     icon: <Wrench size={24} aria-hidden="true" />,
@@ -66,7 +66,7 @@ const SERVICES = [
       'Defragmentare HDD sau TRIM SSD',
       'Inclus în alte servicii sau separat',
     ],
-    price: 'De la 80 lei',
+    price: 'De la 100 lei',
   },
   {
     icon: <Cpu size={24} aria-hidden="true" />,
@@ -156,7 +156,7 @@ function ServiceCards() {
 const PACKAGES = [
   {
     name: 'Instalare Simplă',
-    price: '100',
+    price: '150',
     desc: 'Ideal dacă ai deja o licență Windows sau nu ai nevoie de una.',
     features: [
       'Windows 10 sau 11',
@@ -168,7 +168,7 @@ const PACKAGES = [
   },
   {
     name: 'Windows + Licență',
-    price: '130',
+    price: '200',
     desc: 'Licență originală activată permanent. Fără abonamente, fără expirare.',
     features: [
       'Tot din Instalare Simplă',
@@ -181,7 +181,7 @@ const PACKAGES = [
   },
   {
     name: 'Pachet Complet',
-    price: '160',
+    price: '250',
     desc: 'Totul inclus: Windows + licență + Office + optimizare completă.',
     features: [
       'Tot din Windows + Licență',
@@ -262,7 +262,7 @@ function Pricing() {
         </div>
 
         <motion.p {...fadeUpView(0.3)} className="text-center text-sm text-slate-500 mt-8">
-          * Prețurile nu includ taxa de deplasare (variabilă în funcție de distanță). Stabilită clar înainte de vizită.
+          * Prețurile de pornire pot varia în funcție de complexitatea lucrării și nu includ taxa de deplasare (variabilă în funcție de distanță). Stabilită clar înainte de vizită.
         </motion.p>
       </div>
     </section>
@@ -445,7 +445,7 @@ export default function Servicii() {
     <>
       <SEO
         title="Servicii IT la Domiciliu | Instalare Windows, Reparații PC | WinServIT"
-        description="Instalare Windows 10/11 de la 100 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. ☎ 0720 048 708"
+        description="Instalare Windows 10/11 de la 150 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. ☎ 0720 048 708"
         path="/servicii"
         schema={[
           SERVICII_FAQ_SCHEMA,
