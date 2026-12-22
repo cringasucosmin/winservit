@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Default title/desc — react-helmet-async overrides per page -->
+  <title>Servicii IT la Domiciliu | Instalare Windows, Reparații PC | WinServIT</title>
+  <link rel="canonical" href="https://winservit.ro/servicii" />
+  <meta name="description" content="Instalare Windows 10/11 de la 150 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. 0720 048 708" />
+
+  <!-- SEO directives -->
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="WinServIT — Cosmin Crîngașu" />
+  <meta name="keywords" content="instalare windows, instalare windows bucuresti, instalare windows popesti leordeni, service it bucuresti, reparatii calculatoare acasa, reparatii laptop bucuresti, optimizare laptop, servicii it ilfov, winservit, depanare calculatoare, upgrade ssd laptop" />
+  <meta name="theme-color" content="#FFFFFF" />
+
+  <!-- Geo tags (local SEO) -->
+  <meta name="geo.region" content="RO-IF" />
+  <meta name="geo.placename" content="Popești-Leordeni, Ilfov, România" />
+  <meta name="geo.position" content="44.3757;26.1531" />
+  <meta name="ICBM" content="44.3757, 26.1531" />
+  <meta name="DC.title" content="WinServIT — Servicii IT la domiciliu, Popești-Leordeni" />
+
+  <!-- Hreflang -->
+  <link rel="alternate" hreflang="ro" href="https://winservit.ro/" />
+  <link rel="alternate" hreflang="x-default" href="https://winservit.ro/" />
+
+  <!-- Default Open Graph (overridden per page by react-helmet) -->
+  <meta property="og:title" content="Servicii IT la Domiciliu | Instalare Windows, Reparații PC | WinServIT" />
+  <meta property="og:description" content="Instalare Windows 10/11 de la 150 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. 0720 048 708" />
+  <meta property="og:image" content="https://winservit.ro/og-image.png" />
+  <meta property="og:image:alt" content="Instalare Windows de la 150 lei - WinServIT" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://winservit.ro/servicii" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ro_RO" />
+  <meta property="og:site_name" content="WinServIT" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Servicii IT la Domiciliu | Instalare Windows, Reparații PC | WinServIT" />
+  <meta name="twitter:description" content="Instalare Windows 10/11 de la 150 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. 0720 048 708" />
+  <meta name="twitter:image" content="https://winservit.ro/og-image.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="apple-touch-icon" href="/logo.png" />
+
+  <!-- Critical resource preloads -->
+  <link rel="preload" as="image" href="/lucrari/lucrare-hero.webp" fetchpriority="high" media="(min-width: 1024px)" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet" />
+
+  <!-- DNS prefetch for 3rd-party -->
+  <link rel="dns-prefetch" href="https://maps.googleapis.com" />
+
+  <!-- Schema.org — Site-level JSON-LD (always present, not page-specific) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://winservit.ro/#website",
+    "name": "WinServIT",
+    "url": "https://winservit.ro",
+    "description": "Servicii IT la domiciliu — Instalare Windows 11, optimizare laptop, reparații calculatoare. Popești-Leordeni & București.",
+    "publisher": { "@id": "https://winservit.ro/#business" },
+    "inLanguage": "ro-RO"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://winservit.ro/#business",
+    "name": "WinServIT",
+    "alternateName": "WinServIT — Servicii IT",
+    "description": "Servicii IT profesionale în Popești-Leordeni și București: instalare Windows 11, optimizare laptop, reparații PC/laptop, upgrade hardware. Deplasare la domiciliu, intervenție în aceeași zi.",
+    "url": "https://winservit.ro",
+    "telephone": "+40720048708",
+    "email": "cringasucosmin23@gmail.com",
+    "image": "https://winservit.ro/logo.png",
+    "founder": { "@type": "Person", "name": "Cosmin Crîngașu" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Popești-Leordeni",
+      "addressLocality": "Popești-Leordeni",
+      "addressRegion": "Ilfov",
+      "postalCode": "077160",
+      "addressCountry": "RO"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.3757,
+      "longitude": 26.1531
+    },
+    "areaServed": [
+      { "@type": "City", "name": "București" },
+      { "@type": "City", "name": "Popești-Leordeni" },
+      { "@type": "AdministrativeArea", "name": "Ilfov" },
+      { "@type": "City", "name": "Bragadiru" },
+      { "@type": "City", "name": "Jilava" },
+      { "@type": "City", "name": "Măgurele" },
+      { "@type": "City", "name": "Voluntari" },
+      { "@type": "City", "name": "Pantelimon" }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "100",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "priceRange": "150-250 RON",
+    "currenciesAccepted": "RON",
+    "paymentAccepted": "Cash, Transfer bancar, Revolut",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "serviceArea": {
+      "@type": "GeoCircle",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "latitude": 44.3757,
+        "longitude": 26.1531
+      },
+      "geoRadius": "30000"
+    },
+    "knowsAbout": [
+      "Instalare Windows 11", "Instalare Windows 10", "Optimizare laptop",
+      "Depanare calculatoare", "Upgrade SSD", "Upgrade RAM",
+      "Eliminare viruși", "Configurare imprimantă Wi-Fi",
+      "Setup gaming PC", "Consultanță IT"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Servicii IT WinServIT",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "Instalare Windows 11 Pro", "description": "Instalare completă Windows 11 cu drivere și optimizare viteză" },
+          "price": "150", "priceCurrency": "RON"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "Windows 11 Pro + Licență activată", "description": "Instalare Windows cu licență originală permanentă, fără abonamente" },
+          "price": "200", "priceCurrency": "RON"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "Pachet Complet Windows + Office", "description": "Windows + licență + aplicații (Word, Excel) + optimizare completă" },
+          "price": "250", "priceCurrency": "RON"
+        }
+      ]
+    },
+    "sameAs": [
+      "https://g.page/r/CSCyBlwdSJHDEBM",
+      "https://www.olx.ro/d/oferta/instalare-windows-servicii-it-popesti-bucuresti-toate-sectoarele-IDkaiJe.html"
+    ]
+  }
+  </script>
+  <script type="module" crossorigin src="/assets/index-cVo-i2Es.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C-diMhSt.css">
+<meta name="google-site-verification" content="h3V0eRWQbOR_7d_1ntmSVYOeygvWe-1USCKp-ypEDXA" /></head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
