@@ -1,0 +1,170 @@
+---
+import '../styles/global.css'
+import titluFont from '../fonts/lexend-latin-600.woff2?url'
+import textFont from '../fonts/source-sans-3-latin-400.woff2?url'
+import Icon from '../components/Icon.astro'
+import { SITE, NUME, OM, TEL, TEL_AFISAT, EMAIL, GOOGLE, OLX, ADRESA, HARTA, ANALYTICS_ID, LOCALITATI_ILFOV, PRETURI, SERVICII, ZONE, wa } from '../config.js'
+
+// serviciu: { nume, preturi: chei din PRETURI, zona }; urma: [{ nume, url }] fără Acasă
+const { titlu, descriere, urma = [], intrebari, serviciu, noindex = false } = Astro.props
+const cale = Astro.url.pathname.replace(/\.html$/, '').replace(/\/(index)?$/, '')
+const canonic = SITE + cale
+const firmaId = `${SITE}/#firma`
+
+const schema = [
+  {
+    '@type': 'LocalBusiness',
+    '@id': firmaId,
+    name: NUME,
+    url: SITE,
+    telephone: TEL,
+    email: EMAIL,
+    image: `${SITE}/og-image.png`,
+    logo: `${SITE}/logo.png`,
+    founder: { '@type': 'Person', name: OM },
+    address: { '@type': 'PostalAddress', streetAddress: ADRESA.strada, addressLocality: ADRESA.localitate, addressRegion: ADRESA.judet, postalCode: ADRESA.cod, addressCountry: 'RO' },
+    geo: { '@type': 'GeoCoordinates', latitude: ADRESA.lat, longitude: ADRESA.lng },
+    openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' },
+    areaServed: [
+      { '@type': 'City', name: 'București' },
+      { '@type': 'AdministrativeArea', name: 'Ilfov' },
+      ...LOCALITATI_ILFOV.map((name) => ({ '@type': 'City', name })),
+    ],
+    sameAs: [GOOGLE, OLX],
+  },
+]
+if (!cale) schema.push({ '@type': 'WebSite', '@id': `${SITE}/#site`, name: NUME, url: SITE, inLanguage: 'ro', publisher: { '@id': firmaId } })
+if (urma.length)
+  schema.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: [{ nume: 'Acasă', url: '' }, ...urma].map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.nume, item: SITE + x.url })),
+  })
+if (serviciu)
+  schema.push({
+    '@type': 'Service',
+    name: serviciu.nume,
+    serviceType: serviciu.nume,
+    url: canonic,
+    provider: { '@id': firmaId },
+    areaServed: serviciu.zona ?? ['București', 'Ilfov'],
+    ...(serviciu.preturi && {
+      offers: serviciu.preturi.map((k) => {
+        const p = PRETURI[k]
+        return {
+          '@type': 'Offer',
+          name: p.nume,
+          description: p.ce,
+          ...(p.deLa ? { priceSpecification: { '@type': 'PriceSpecification', minPrice: p.suma, priceCurrency: 'RON' } } : { price: p.suma, priceCurrency: 'RON' }),
+        }
+      }),
+    }),
+  })
+if (intrebari) schema.push({ '@type': 'FAQPage', mainEntity: intrebari.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })
+
+const meniu = [...SERVICII.map((s) => ({ url: s.url, nume: s.scurt })), { url: '/servicii', nume: 'Prețuri' }, { url: '/contact', nume: 'Contact' }]
+const activ = (url) => (url === cale ? 'page' : undefined)
+---
+<!doctype html>
+<html lang="ro" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{titlu}</title>
+    <meta name="description" content={descriere} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonic} />}
+    <meta name="theme-color" content="#173f9e" />
+    <script is:inline>
+      function tema(t) {
+        document.documentElement.dataset.theme = t
+        document.querySelector('meta[name=theme-color]').content = t === 'dark' ? '#14295a' : '#173f9e'
+      }
+      try { if (localStorage.getItem('tema') === 'dark') tema('dark') } catch {}
+    </script>
+    <noscript><style is:inline>.tema { display: none !important; }</style></noscript>
+    <link rel="preload" href={titluFont} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={textFont} as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/logo.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ro_RO" />
+    <meta property="og:site_name" content={NUME} />
+    <meta property="og:title" content={titlu} />
+    <meta property="og:description" content={descriere} />
+    <meta property="og:url" content={canonic} />
+    <meta property="og:image" content={`${SITE}/og-image.png`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="WinServIT: instalare Windows și service laptop, telefon 0720 048 708" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {!noindex && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': schema }).replace(/</g, '\\u003c')} />}
+    {ANALYTICS_ID && <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id={ANALYTICS_ID} />}
+  </head>
+  <body>
+    <a class="salt" href="#continut">Sari la conținut</a>
+    <header class="antet camp">
+      <div class="c">
+        <a class="logo" href="/">{NUME}</a>
+        <nav class="lat" aria-label="Meniu principal">
+          <ul>{meniu.map((x) => <li><a href={x.url} aria-current={activ(x.url)}>{x.nume}</a></li>)}</ul>
+        </nav>
+        <button class="tema" type="button" aria-label="Temă întunecată" aria-pressed="false"><Icon n="luna" m={24} cls="luna" /><Icon n="soare" m={24} cls="soare" /></button>
+        <a class="btn suna tel" href={`tel:${TEL}`} data-umami-event="telefon">{TEL_AFISAT}</a>
+        <details class="meniu">
+          <summary aria-label="Meniu"><Icon n="meniu" m={28} /></summary>
+          <nav aria-label="Meniu">
+            <ul>{meniu.map((x) => <li><a href={x.url} aria-current={activ(x.url)}>{x.nume}</a></li>)}</ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="continut"><slot /></main>
+    <footer class="subsol">
+      <div class="c">
+        <div>
+          <a class="logo" href="/">{NUME}</a>
+          <address>
+            <p>{OM}</p>
+            <p><a href={HARTA} target="_blank" rel="noopener">{ADRESA.strada}<br />{ADRESA.cod} {ADRESA.localitate}, {ADRESA.judet}</a></p>
+            <p><a href={`tel:${TEL}`} data-umami-event="telefon">{TEL_AFISAT}</a></p>
+            <p><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+          </address>
+        </div>
+        <nav aria-label="Servicii">
+          <h2>Servicii</h2>
+          <ul>{SERVICII.map((s) => <li><a href={s.url}>{s.nume}</a></li>)}<li><a href="/servicii">Toate prețurile</a></li></ul>
+        </nav>
+        <nav aria-label="Zone">
+          <h2>Zone</h2>
+          <ul>{ZONE.map((z) => <li><a href={z.url}>{z.nume}</a></li>)}</ul>
+        </nav>
+        <nav aria-label="Informații">
+          <h2>Informații</h2>
+          <ul>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href={GOOGLE} target="_blank" rel="noopener">Recenzii Google</a></li>
+            <li><a href="/politica-confidentialitate">Confidențialitate</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+    <nav class="bara" aria-label="Contact rapid">
+      <a class="btn suna" href={`tel:${TEL}`} data-umami-event="telefon"><Icon n="telefon" m={22} />Sună</a>
+      <a class="btn wa" href={wa('Bună ziua! Am nevoie de ajutor cu calculatorul.')} target="_blank" rel="noopener" data-umami-event="whatsapp"><Icon n="mesaj" m={22} />WhatsApp</a>
+    </nav>
+    <script is:inline>
+      {
+        const b = document.querySelector('.tema'), d = document.documentElement.dataset, m = document.querySelector('.meniu')
+        const stare = () => b.setAttribute('aria-pressed', d.theme === 'dark')
+        stare()
+        b.onclick = () => {
+          tema(d.theme === 'dark' ? 'light' : 'dark')
+          stare()
+          try { localStorage.setItem('tema', d.theme) } catch {}
+        }
+        addEventListener('keydown', (e) => { if (e.key === 'Escape' && m.open) { m.open = false; m.firstElementChild.focus() } })
+        addEventListener('click', (e) => { if (!m.contains(e.target)) m.open = false })
+      }
+    </script>
+  </body>
+</html>

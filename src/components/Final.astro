@@ -1,0 +1,12 @@
+---
+// Încheierea albastră; cu `formular` (nume unic în Netlify Forms) apare și formularul.
+import Butoane from './Butoane.astro'
+import Formular from './Formular.astro'
+const { titlu, text, mesaj, formular } = Astro.props
+---
+<section class:list={['sect camp final', { simplu: !formular }]} id="cerere">
+  <div class="c">
+    <div class="txt"><h2>{titlu}</h2><p>{text}</p><Butoane mesaj={mesaj} /></div>
+    {formular && <div class="card"><Formular nume={formular} /></div>}
+  </div>
+</section>

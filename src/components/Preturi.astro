@@ -1,0 +1,17 @@
+---
+import { PRETURI } from '../config.js'
+const { titlu = 'Prețuri fixe', chei = ['windows', 'activare', 'complet'] } = Astro.props
+---
+<div class="card" id="preturi">
+  <h2>{titlu}</h2>
+  <ul class="lp">
+    {chei.map((k) => PRETURI[k]).map((p) => (
+      <li>
+        <span><b>{p.nume}</b><small>{p.ce}</small></span>
+        <strong>{p.deLa && <span class="dela">de la </span>}{p.suma ? `${p.suma} lei` : 'gratuit'}</strong>
+      </li>
+    ))}
+  </ul>
+  <slot />
+  <p class="mic">Deplasarea se plătește separat, în funcție de distanță. Afli cât costă la telefon.</p>
+</div>

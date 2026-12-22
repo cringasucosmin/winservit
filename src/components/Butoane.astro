@@ -1,0 +1,9 @@
+---
+import Icon from './Icon.astro'
+import { TEL, TEL_AFISAT, wa } from '../config.js'
+const { mesaj = 'Bună ziua! Am nevoie de ajutor cu calculatorul.' } = Astro.props
+---
+<div class="btns">
+  <a class="btn suna" href={`tel:${TEL}`} data-umami-event="telefon"><Icon n="telefon" m={22} />Sună {TEL_AFISAT}</a>
+  <a class="btn wa" href={wa(mesaj)} target="_blank" rel="noopener" data-umami-event="whatsapp"><Icon n="mesaj" m={22} />Scrie pe WhatsApp</a>
+</div>

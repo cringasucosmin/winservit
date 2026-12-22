@@ -1,0 +1,51 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Preturi from '../components/Preturi.astro'
+import Poza from '../components/Poza.astro'
+import Recenzii from '../components/Recenzii.astro'
+import Intrebari from '../components/Intrebari.astro'
+import Final from '../components/Final.astro'
+import laptop from '../assets/asus-instalare.webp'
+import { CARTIERE_S4 } from '../config.js'
+
+const urma = [{ nume: 'Servicii', url: '/servicii' }, { nume: 'Sector 4', url: '/instalare-windows-sector-4' }]
+const mesaj = 'Bună ziua! Am nevoie de instalare Windows în Sectorul 4.'
+const intrebari = [
+  ['Cât de repede ajungi în Sectorul 4?', 'De obicei în aceeași zi, fiindcă pornesc din Popești-Leordeni, care e lipit de Sectorul 4. Ora exactă o stabilim la telefon.'],
+  ['Cât costă deplasarea în Sectorul 4?', 'Depinde de adresă. Spune-mi strada sau stația de metrou cea mai apropiată și afli suma pe loc, înainte să stabilim vizita.'],
+  ['Pot să aduc laptopul din Berceni la tine?', 'Da, sunt aproape. Îl aduci în Popești-Leordeni, îl iei cu Windows gata instalat și nu mai plătești deplasarea.'],
+]
+---
+<Layout titlu="Instalare Windows în Sector 4, București | WinServIT" descriere="Instalare Windows la domiciliu în Sector 4: Berceni, Tineretului, Văcărești, Piața Sudului. Pornesc din Popești-Leordeni, de obicei ajung în aceeași zi." urma={urma} intrebari={intrebari} serviciu={{ nume: 'Instalare Windows la domiciliu în Sector 4', preturi: ['windows', 'activare', 'complet'], zona: 'Sector 4, București' }}>
+  <Erou titlu="Instalare Windows la domiciliu în Sector 4" urma={urma} mesaj={mesaj}>
+    <p slot="intro">Lucrez din Popești-Leordeni, chiar lângă Sectorul 4, așa că drumul până în Berceni sau Olteniței e scurt. De obicei ajung în aceeași zi.</p>
+    <Preturi />
+  </Erou>
+
+  <section class="sect">
+    <div class="c">
+      <div class="ing proza">
+        <h2>Zonele din Sectorul 4 unde sunt disponibil</h2>
+        <p>{CARTIERE_S4.join(', ')}. Dacă stai în altă parte a sectorului, sună-mă, sunt disponibil și acolo.</p>
+        <p>Pentru celelalte sectoare, prețurile sunt aceleași. Vezi pagina <a href="/instalare-windows-bucuresti">Instalare Windows București</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect foto">
+    <div class="c">
+      <Poza src={laptop} alt="Laptop ASUS în timpul instalării Windows 11" rotund />
+      <div>
+        <h2>Acasă sau în Popești-Leordeni</h2>
+        <p>La domiciliu ai nevoie doar de o priză, de internet și de o masă liberă. Rămân până vezi că totul merge.</p>
+        <p>Dacă preferi să nu aștepți, lasă-mi laptopul în Popești-Leordeni și îl iei când e gata.</p>
+        <p>Ce include instalarea și ce pregătești înainte găsești pe <a href="/instalare-windows-bucuresti">pagina despre instalare</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <Recenzii nume={['Andra A.']} />
+  <Intrebari lista={intrebari} titlu="Întrebări despre vizită" />
+  <Final titlu="Ești în Sectorul 4?" text="Spune-mi zona și ce calculator ai. Îți zic prețul, costul deplasării și când pot ajunge." mesaj={mesaj} />
+</Layout>

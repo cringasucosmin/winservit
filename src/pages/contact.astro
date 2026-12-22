@@ -1,0 +1,39 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Formular from '../components/Formular.astro'
+import { ADRESA, HARTA, EMAIL, TEL, TEL_AFISAT } from '../config.js'
+const urma = [{ nume: 'Contact', url: '/contact' }]
+---
+<Layout titlu="Contact: telefon, WhatsApp și adresă | WinServIT" descriere={`Sună sau scrie pe WhatsApp la ${TEL_AFISAT}, non-stop. Adresa din Popești-Leordeni, Ilfov, harta și formularul prin care îmi poți cere să te sun.`} urma={urma}>
+  <Erou titlu="Contact" urma={urma}>
+    <p slot="intro">Cel mai repede dai de mine la telefon sau pe WhatsApp. Răspund non-stop, și în weekend. Dacă nu poți vorbi acum, completează formularul de mai jos și te sun eu.</p>
+    <div class="card">
+      <h2>Unde mă găsești</h2>
+      <address>
+        <p class="sus"><b>Adresă</b><br />{ADRESA.strada}<br />{ADRESA.cod} {ADRESA.localitate}, {ADRESA.judet}</p>
+        <p><a class="leg" href={HARTA} target="_blank" rel="noopener">Deschide harta</a></p>
+        <p><b>Program</b><br />Non-stop, 7 zile din 7. Sună înainte să aduci calculatorul.</p>
+        <p class="sus"><b>Telefon și WhatsApp</b><br /><a href={`tel:${TEL}`} data-umami-event="telefon">{TEL_AFISAT}</a></p>
+        <p><b>E-mail</b><br /><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+      </address>
+    </div>
+  </Erou>
+
+  <section class="sect" id="cerere">
+    <div class="c doi-col">
+      <div class="proza">
+        <h2>Lasă-mi numărul și te sun</h2>
+        <p>Scrie pe scurt ce problemă ai. Ajută dacă îmi spui și:</p>
+        <ul>
+          <li>ce laptop sau PC ai, dacă știi modelul</li>
+          <li>ce apare pe ecran</li>
+          <li>când ai timp să vorbim</li>
+        </ul>
+        <p>Nu trimite parole prin formular.</p>
+        <p>Vrei să vezi întâi <a href="/servicii">cât costă</a>?</p>
+      </div>
+      <Formular nume="cerere-contact" />
+    </div>
+  </section>
+</Layout>

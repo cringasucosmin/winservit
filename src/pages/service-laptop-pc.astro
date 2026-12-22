@@ -1,0 +1,72 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Preturi from '../components/Preturi.astro'
+import Poza from '../components/Poza.astro'
+import Recenzii from '../components/Recenzii.astro'
+import Intrebari from '../components/Intrebari.astro'
+import Final from '../components/Final.astro'
+import Intreaba from '../components/Intreaba.astro'
+import NuRepar from '../components/NuRepar.astro'
+import ecran from '../assets/ecran-albastru.webp'
+
+const urma = [{ nume: 'Servicii', url: '/servicii' }, { nume: 'Service laptop', url: '/service-laptop-pc' }]
+const mesaj = 'Bună ziua! Laptopul meu are o problemă și aș vrea un diagnostic.'
+const intrebari = [
+  ['Diagnosticul e chiar gratuit?', 'Da. Mă uit ce are, îți spun cauza și cât costă rezolvarea, apoi hotărăști tu. Deplasarea, dacă e nevoie de ea, se plătește separat și o știi dinainte.'],
+  ['Pot să aduc laptopul în Popești-Leordeni?', 'Da, și așa nu mai plătești deplasarea. Sună înainte, ca să stabilim ora.'],
+  ['Pierd pozele și documentele?', 'Nu șterg nimic fără să te întreb. Dacă e nevoie de o reinstalare, copiem mai întâi fișierele importante, atât timp cât hard disk-ul mai poate fi citit.'],
+  ['Cât durează?', 'Multe probleme de Windows se rezolvă într-o singură vizită. Dacă trebuie comandată o piesă, îți spun înainte cât ai de așteptat.'],
+  ['Te ocupi și de calculatoare de birou?', 'Da, lucrez la laptopuri și la PC-uri cu Windows, de orice marcă.'],
+]
+---
+<Layout titlu="Service laptop și PC în Popești-Leordeni | WinServIT" descriere="Service laptop și calculatoare în Popești-Leordeni: nu pornește, ecran albastru, erori de Windows, SSD și memorie. Diagnostic gratuit, preț spus înainte." urma={urma} intrebari={intrebari} serviciu={{ nume: 'Service laptop și calculatoare', preturi: ['diagnostic', 'windows', 'curatare'], zona: ['Popești-Leordeni', 'București', 'Ilfov'] }}>
+  <Erou titlu="Service laptop și calculatoare în Popești-Leordeni" urma={urma} mesaj={mesaj}>
+    <p slot="intro">Rezolv problemele de pornire, de Windows și de programe. Montez și SSD-uri sau memorie. Diagnosticul e gratuit, iar prețul îl afli înainte să mă apuc de lucru.</p>
+    <Preturi titlu="Cât costă" chei={['diagnostic', 'windows', 'curatare']} />
+  </Erou>
+
+  <section class="sect">
+    <div class="c">
+      <h2>Ce face laptopul tău?</h2>
+      <div class="grila">
+        <article>
+          <h3>Nu mai pornește</h3>
+          <p>Rămâne pe ecran negru, repornește la nesfârșit sau nu ajunge la Windows. Verific dacă e de la sistem, de la hard disk sau de la memorie.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Laptopul meu nu mai pornește." /></div>
+        </article>
+        <article>
+          <h3>Ecran albastru</h3>
+          <p>Fă o poză cu mesajul de pe ecran. Codul de acolo mă ajută să aflu cauza.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Îmi apare un ecran albastru. Vă trimit o poză." text="Trimite poza pe WhatsApp" /></div>
+        </article>
+        <article>
+          <h3>Dă erori sau se blochează</h3>
+          <p>Programele se închid singure, actualizările nu se termină sau nu mai ai sunet ori internet.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Calculatorul îmi dă erori și se blochează." /></div>
+        </article>
+        <article>
+          <h3>Merge foarte greu</h3>
+          <p>Poate fi de la programe adunate în timp sau de la un hard disk vechi. Vezi <a href="/curatare-laptop-pc">ce înseamnă curățarea</a> și <a href="/upgrade-ssd-ram">când ajută un SSD</a>.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Laptopul meu merge foarte greu." /></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect foto">
+    <div class="c">
+      <Poza src={ecran} alt="Ecran albastru de eroare Windows, cu codul problemei afișat jos" rotund />
+      <div>
+        <h2>Cum aflu ce are</h2>
+        <p>Mai întâi te întreb ce s-a schimbat: o actualizare, un program nou, o pană de curent. Apoi verific hard disk-ul, memoria și sistemul.</p>
+        <p>La final îți spun pe înțeles ce am găsit și ce variante ai. Uneori ajunge o setare, alteori e nevoie de o <a href="/instalare-windows-bucuresti">reinstalare de Windows</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <Recenzii nume={['Katy S.']} />
+  <NuRepar />
+  <Intrebari lista={intrebari} titlu="Întrebări despre service" />
+  <Final titlu="Spune-mi ce face laptopul" text="Nu trebuie să știi de la ce e. Descrie ce vezi pe ecran sau trimite o poză și îți spun care e pasul următor." mesaj={mesaj} />
+</Layout>

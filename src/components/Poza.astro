@@ -1,0 +1,5 @@
+---
+import { Image } from 'astro:assets'
+const { src, alt, rotund = false } = Astro.props
+---
+<Image src={src} alt={alt} widths={[400, 700, 1000, 1500].filter((w) => w < src.width).concat(src.width)} sizes="(min-width: 1220px) 530px, (min-width: 900px) 45vw, calc(100vw - 40px)" quality={72} class={rotund ? 'rot' : undefined} />

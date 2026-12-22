@@ -1,0 +1,93 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Preturi from '../components/Preturi.astro'
+import Intreaba from '../components/Intreaba.astro'
+import Poza from '../components/Poza.astro'
+import Recenzii from '../components/Recenzii.astro'
+import Intrebari from '../components/Intrebari.astro'
+import Final from '../components/Final.astro'
+import NuRepar from '../components/NuRepar.astro'
+import laptop from '../assets/laptop-desfacut.webp'
+import { LOCALITATI_ILFOV, TEL_AFISAT, lei } from '../config.js'
+
+const intrebari = [
+  ['Lucrezi la domiciliu sau trebuie să aduc calculatorul?', 'Cum ți-e mai ușor. Sunt disponibil la domiciliu în Popești-Leordeni, București și Ilfov, iar dacă preferi, poți aduce tu calculatorul în Popești-Leordeni și nu mai plătești deplasarea.'],
+  ['Cât costă deplasarea?', 'Depinde de distanță, așa că nu e inclusă în preț. Îmi spui la telefon unde ești și afli suma înainte să stabilim vizita.'],
+  ['Ești disponibil seara și în weekend?', `Da, răspund non-stop, inclusiv în weekend și de sărbători. Cel mai repede dai de mine la ${TEL_AFISAT}, prin apel sau pe WhatsApp.`],
+  ['Nu știu ce are calculatorul. Ce fac?', 'Suni și îmi spui, cu cuvintele tale, ce vezi pe ecran. Diagnosticul e gratuit, iar prețul îl afli înainte să mă apuc de lucru.'],
+  ['Cum plătesc?', 'La final, după ce vezi că merge: numerar, transfer bancar sau Revolut.'],
+]
+---
+<Layout titlu="Instalare Windows și service laptop, Popești-Leordeni" descriere={`Instalez Windows la ${lei('windows')} și rezolv laptopuri și PC-uri care merg greu sau nu pornesc. La domiciliu în Popești-Leordeni, București și Ilfov.`} intrebari={intrebari}>
+  <Erou titlu="Instalare Windows și ajutor cu calculatorul, la domiciliu">
+    <p slot="intro">Laptopul merge greu sau ai nevoie de Windows? Sunt Cosmin, mă ocup eu și îți explic totul pe înțeles. Disponibil non-stop în Popești-Leordeni, București și Ilfov.</p>
+    <Preturi />
+  </Erou>
+
+  <section class="sect">
+    <div class="c">
+      <h2>Cu ce te pot ajuta</h2>
+      <div class="grila">
+        <article>
+          <h3>Instalare Windows</h3>
+          <p>Windows 10 sau 11, cu driverele și programele de bază. La final, calculatorul e gata de folosit.</p>
+          <div class="leguri"><a class="leg" href="/instalare-windows-bucuresti">Cum se face instalarea</a><Intreaba mesaj="Bună ziua! Am nevoie de instalare Windows." /></div>
+        </article>
+        <article>
+          <h3>Curățare și întreținere</h3>
+          <p>Scot virușii, reclamele și programele care încetinesc calculatorul, ca să pornească mai repede.</p>
+          <div class="leguri"><a class="leg" href="/curatare-laptop-pc">Ce curăț</a><Intreaba mesaj="Bună ziua! Calculatorul meu merge greu." /></div>
+        </article>
+        <article>
+          <h3>Diagnostic gratuit</h3>
+          <p>Nu pornește sau apare un ecran albastru? Aflu de la ce e și îți spun ce se poate face.</p>
+          <div class="leguri"><a class="leg" href="/service-laptop-pc">Service laptop și PC</a><Intreaba mesaj="Bună ziua! Calculatorul meu nu mai pornește." /></div>
+        </article>
+        <article>
+          <h3>SSD și memorie</h3>
+          <p>Schimb hard disk-ul vechi cu un SSD, mult mai rapid, sau adaug memorie. Afli prețul înainte.</p>
+          <div class="leguri"><a class="leg" href="/upgrade-ssd-ram">Ce se potrivește</a><Intreaba mesaj="Bună ziua! Vreau un SSD sau mai multă memorie." /></div>
+        </article>
+      </div>
+      <p class="mic sus">Pot să salvez și datele de pe un hard disk sau să instalez o imprimantă. Spune-mi ce ai și îți zic dacă te pot ajuta.</p>
+    </div>
+  </section>
+
+  <section class="sect foto">
+    <div class="c">
+      <Poza src={laptop} alt="Laptop desfăcut, cu ventilatorul și memoria la vedere" />
+      <div>
+        <h2>Un singur om, de la telefon până la final</h2>
+        <p>Eu răspund, eu lucrez și tot eu îți explic ce am făcut. Dacă ți-e mai ușor, poți aduce tu calculatorul în Popești-Leordeni.</p>
+      </div>
+    </div>
+  </section>
+
+  <Recenzii titlu="Ce spun clienții" nume={['Ana A.', 'Daniela P.', 'Albert S.']} />
+
+  <section class="sect">
+    <div class="c">
+      <h2>Cum lucrez</h2>
+      <ol class="pasi">
+        <li><h3>Suni sau scrii</h3><p>Îmi spui ce problemă ai și unde ești. Nu trebuie să știi termeni tehnici.</p></li>
+        <li><h3>Afli prețul</h3><p>Îți spun cât costă lucrarea și cât costă deplasarea, înainte să hotărăști.</p></li>
+        <li><h3>Rezolv și îți arăt</h3><p>Lucrez la domiciliu sau aduci tu calculatorul. Plătești la final.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sect">
+    <div class="c">
+      <div class="ing proza">
+        <h2>Unde sunt disponibil</h2>
+        <p>La domiciliu în toate sectoarele din București și în Ilfov: {LOCALITATI_ILFOV.join(', ')} și alte localități.</p>
+        <p>Vezi detalii pentru <a href="/instalare-windows-sector-4">Sectorul 4</a> și pentru <a href="/service-it-ilfov">județul Ilfov</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <NuRepar />
+  <Intrebari lista={intrebari} />
+  <Final titlu="Spune-mi ce problemă ai" text="Răspund non-stop, și în weekend. Dacă nu poți vorbi acum, scrie numărul în formular și te sun eu." formular="cerere-acasa" />
+</Layout>

@@ -1,0 +1,19 @@
+---
+import recenzii from '../data/recenzii.json'
+import { GOOGLE, RECENZII } from '../config.js'
+const { nume, titlu } = Astro.props
+const alese = nume.map((n) => {
+  const r = recenzii.find((x) => x.nume === n)
+  if (!r) throw new Error(`Recenzie inexistentă: ${n}`)
+  return r
+})
+---
+<section class="sect pal" id="recenzii">
+  <div class="c">
+    {titlu && <h2>{titlu}</h2>}
+    <div class:list={['rec', { trei: alese.length === 3 }]}>
+      {alese.map((r) => <figure><blockquote>„{r.text}”</blockquote><figcaption>{r.nume}, recenzie Google</figcaption></figure>)}
+    </div>
+    <a class="leg sus" href={GOOGLE} target="_blank" rel="noopener">Vezi toate cele {RECENZII} de recenzii pe Google</a>
+  </div>
+</section>

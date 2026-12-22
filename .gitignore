@@ -37,3 +37,6 @@ WhatsApp Image*.jpeg
 # poze originale neprocesate
 /2026*.jpg
 winservit.code-workspace
+
+# Astro
+.astro/
