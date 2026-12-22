@@ -1,8 +1,31 @@
 [build]
-  command = "npm run build"
+  command = "npm run build && npm run audit"
   publish = "dist"
 
+[build.environment]
+  NODE_VERSION = "24"
+
+# Doar adresa principală de Netlify; deploy preview-urile au alt host și nu sunt atinse.
 [[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  from = "https://winservit.netlify.app/*"
+  to = "https://winservit.ro/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/instalare-windows"
+  to = "/instalare-windows-bucuresti"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

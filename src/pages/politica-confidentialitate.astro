@@ -1,0 +1,60 @@
+---
+import Layout from '../layouts/Layout.astro'
+import { ADRESA, ANALYTICS_ID, EMAIL, NUME, OM, TEL, TEL_AFISAT } from '../config.js'
+---
+<Layout titlu="Politica de confidențialitate | WinServIT" descriere="Ce date primesc când îmi scrii sau completezi formularul de pe winservit.ro, la ce le folosesc, cât timp le păstrez și cum poți cere ștergerea lor." urma={[{ nume: 'Confidențialitate', url: '/politica-confidentialitate' }]}>
+  <section class="erou camp">
+    <div class="c">
+      <div class="txt">
+        <nav class="urma" aria-label="Ești aici"><ol><li><a href="/">Acasă</a></li><li><span aria-current="location">Confidențialitate</span></li></ol></nav>
+        <h1>Politica de confidențialitate</h1>
+        <p>Ultima actualizare: 22 decembrie 2026</p>
+      </div>
+    </div>
+  </section>
+  <section class="sect">
+    <div class="c">
+      <div class="ing proza legal">
+        <p>Pe scurt: folosesc datele tale doar ca să te contactez și să rezolv problema cu calculatorul. Nu le vând și nu fac reclamă cu ele. Site-ul nu folosește cookie-uri.</p>
+
+        <h2>Cine răspunde de date</h2>
+        <p>{OM}, {NUME}, {ADRESA.strada}, {ADRESA.cod} {ADRESA.localitate}, {ADRESA.judet}. Mă poți contacta la <a href={`tel:${TEL}`}>{TEL_AFISAT}</a> sau la <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
+
+        <h2>Ce date primesc</h2>
+        <ul>
+          <li><b>Din formular:</b> numele, telefonul, localitatea și descrierea problemei.</li>
+          <li><b>La telefon, pe WhatsApp sau pe e-mail:</b> numărul sau adresa ta și ce îmi scrii.</li>
+          <li><b>Pentru o vizită:</b> adresa la care lucrez.</li>
+        </ul>
+        <p>Te rog să nu trimiți parole sau date de card prin formular.</p>
+
+        <h2>La ce le folosesc</h2>
+        <p>Ca să te sun înapoi, să stabilim prețul și vizita și să fac lucrarea. Temeiul legal este pregătirea și executarea înțelegerii dintre noi, la cererea ta (art. 6 alin. 1 lit. b din GDPR).</p>
+
+        <h2>Cine mai are acces</h2>
+        <ul>
+          <li><b>Netlify, Inc.</b> (Statele Unite) găzduiește site-ul și primește formularele în numele meu, ca persoană împuternicită. Ca orice server, înregistrează și date tehnice, cum ar fi adresa IP.</li>
+          <li><b>WhatsApp și Google</b> prelucrează mesajele trimise pe WhatsApp sau pe e-mail, după regulile lor.</li>
+          <li><b>Autoritățile</b>, doar dacă legea mă obligă.</li>
+        </ul>
+
+        <h2>Cât timp le păstrez</h2>
+        <p>Cel mult 3 ani de la ultima noastră discuție. Dacă îmi ceri, le șterg mai devreme, inclusiv din Netlify.</p>
+
+        <h2>Cookie-uri și memoria browserului</h2>
+        <p>Site-ul nu pune cookie-uri. Dacă schimbi tema (deschisă sau întunecată), browserul tău ține minte alegerea în memoria locală, sub numele „tema”. Informația rămâne pe dispozitivul tău și nu ajunge la mine.</p>
+        <p>Linkurile către Google Maps, Google și WhatsApp te duc pe site-urile lor. Nimic de acolo nu se încarcă până nu apeși.</p>
+        {ANALYTICS_ID && (
+          <>
+            <h2>Statistici de vizitare</h2>
+            <p>Folosesc Umami ca să văd câți oameni vizitează site-ul și câți apasă pe telefon, pe WhatsApp sau trimit formularul. Umami nu folosește cookie-uri și nu îmi arată cine ești.</p>
+          </>
+        )}
+
+        <h2>Drepturile tale</h2>
+        <p>Poți cere oricând să vezi datele, să le corectezi, să le ștergi, să le primești în format electronic sau să limitezi folosirea lor. Scrie-mi la <a href={`mailto:${EMAIL}`}>{EMAIL}</a> și îți răspund în cel mult 30 de zile.</p>
+        <p>Dacă nu ești mulțumit de răspuns, poți depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal, <a href="https://www.dataprotection.ro" target="_blank" rel="noopener">www.dataprotection.ro</a>.</p>
+      </div>
+    </div>
+  </section>
+</Layout>

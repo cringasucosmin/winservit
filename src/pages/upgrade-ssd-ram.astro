@@ -1,0 +1,79 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Lista from '../components/Lista.astro'
+import Poza from '../components/Poza.astro'
+import Intrebari from '../components/Intrebari.astro'
+import Final from '../components/Final.astro'
+import Intreaba from '../components/Intreaba.astro'
+import poza from '../assets/laptop-si-hard-disk.webp'
+import { lei } from '../config.js'
+
+const urma = [{ nume: 'Servicii', url: '/servicii' }, { nume: 'SSD și RAM', url: '/upgrade-ssd-ram' }]
+const mesaj = 'Bună ziua! Vreau un SSD sau mai multă memorie. Vă trimit modelul laptopului.'
+const intrebari = [
+  ['Cât costă montarea unui SSD?', 'Depinde de piesa potrivită și de modelul calculatorului, de aceea nu am un preț unic. Îmi trimiți modelul și afli suma înainte să cumperi ceva.'],
+  ['Pot să cumpăr eu piesa?', 'Da, dar trimite-mi înainte modelul laptopului. Nu orice SSD și nu orice memorie se potrivește.'],
+  ['Cât durează montarea?', 'Montarea unui SSD durează în jur de 45 de minute. Dacă instalez și Windows sau mut fișierele, durează mai mult.'],
+  ['Rămân fișierele de pe hard disk-ul vechi?', 'Hard disk-ul vechi nu trebuie șters. Pot copia fișierele pe SSD, atât timp cât hard disk-ul mai poate fi citit.'],
+  ['Merită la un laptop vechi?', 'De multe ori da, dacă laptopul încă face față la ce ai tu nevoie. Dacă nu merită, îți spun asta înainte să dai banii pe piese.'],
+]
+---
+<Layout titlu="Montare SSD și memorie RAM la laptop sau PC | WinServIT" descriere="Montez SSD și memorie RAM la laptop sau PC, în Popești-Leordeni, București și Ilfov. Verific ce se potrivește și afli prețul înainte să cumperi." urma={urma} intrebari={intrebari} serviciu={{ nume: 'Montare SSD și memorie RAM' }}>
+  <Erou titlu="Montare SSD și memorie RAM la laptop sau PC" urma={urma} mesaj={mesaj}>
+    <p slot="intro">Un SSD ține locul hard disk-ului și e mult mai rapid. Memoria RAM ajută când ții multe programe deschise. Verific ce se potrivește la calculatorul tău și montez piesa.</p>
+    <div class="card">
+      <h2>Prețul îl afli înainte</h2>
+      <p class="sus">Depinde de piesă și de model. Trimite-mi o poză cu eticheta de sub laptop și îți spun ce se potrivește și cât costă, cu tot cu montaj.</p>
+      <Intreaba mesaj={mesaj} text="Trimite modelul pe WhatsApp" />
+      <p class="mic">Deplasarea se plătește separat, în funcție de distanță. Afli cât costă la telefon.</p>
+    </div>
+  </Erou>
+
+  <section class="sect">
+    <div class="c">
+      <h2>SSD sau memorie: ce îți trebuie?</h2>
+      <div class="grila">
+        <article>
+          <h3>Când alegi un SSD</h3>
+          <p>Windows pornește în câteva minute, programele se deschid greu, iar laptopul are încă un hard disk.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Vreau să schimb hard disk-ul cu un SSD." /></div>
+        </article>
+        <article>
+          <h3>Când alegi mai multă memorie</h3>
+          <p>Pornește repede, dar se blochează când ai multe programe sau pagini de internet deschise în același timp.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Vreau mai multă memorie la laptop." /></div>
+        </article>
+      </div>
+      <p class="sus">Nu știi ce ai în calculator? E normal. Verific eu și îți spun care dintre ele ajută.</p>
+    </div>
+  </section>
+
+  <section class="sect foto">
+    <div class="c">
+      <Poza src={poza} alt="Laptop Lenovo deschis pe masa de lucru, cu hard disk-ul scos lângă el" rotund />
+      <div>
+        <h2>Ce fac, pas cu pas</h2>
+        <Lista randuri={[
+          'Verific ce SSD sau ce memorie acceptă modelul tău',
+          'Îți spun prețul piesei și al montajului',
+          'Desfac laptopul și montez piesa',
+          'Copiez fișierele sau instalez Windows de la zero, cum preferi',
+          'Verificăm împreună că totul merge',
+        ]} />
+      </div>
+    </div>
+  </section>
+
+  <section class="sect pal">
+    <div class="c">
+      <div class="ing proza">
+        <h2>SSD și Windows nou, împreună</h2>
+        <p>Un SSD nou e gol, deci are nevoie de Windows. Pot muta sistemul pe care îl ai sau pot instala Windows de la zero, ceea ce costă {lei('windows')}. Detaliile sunt pe pagina de <a href="/instalare-windows-bucuresti">instalare Windows</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <Intrebari lista={intrebari} titlu="Întrebări despre SSD și memorie" />
+  <Final titlu="Trimite-mi modelul laptopului" text="De obicei e scris pe eticheta de sub laptop. Îți spun ce se potrivește, cât costă și dacă merită." mesaj={mesaj} />
+</Layout>

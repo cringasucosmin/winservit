@@ -1,0 +1,28 @@
+---
+// Primul ecran: titlu, răspuns scurt (slot intro), butoane, nota Google; slotul principal e cardul din dreapta.
+import Butoane from './Butoane.astro'
+import { NOTA, RECENZII, GOOGLE } from '../config.js'
+const { titlu, urma, mesaj } = Astro.props
+---
+<section class="erou camp">
+  <div class="c">
+    <div class="txt">
+      {urma && (
+        <nav class="urma" aria-label="Ești aici">
+          <ol>
+            <li><a href="/">Acasă</a></li>
+            {urma.map((x, i) => <li>{i < urma.length - 1 ? <a href={x.url}>{x.nume}</a> : <span aria-current="location">{x.nume}</span>}</li>)}
+          </ol>
+        </nav>
+      )}
+      <h1>{titlu}</h1>
+      <slot name="intro" />
+      <Butoane mesaj={mesaj} />
+      <a class="nota" href={GOOGLE} target="_blank" rel="noopener">
+        <span class="stele">{Array.from({ length: 5 }, () => <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z" /></svg>)}</span>
+        <span><b>{NOTA}</b> din {RECENZII} de recenzii Google</span>
+      </a>
+    </div>
+    <slot />
+  </div>
+</section>

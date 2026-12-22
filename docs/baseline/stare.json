@@ -1,0 +1,1506 @@
+[
+ {
+  "url": "/",
+  "overflow": {
+   "360": 0,
+   "390": 0,
+   "768": 0,
+   "1024": 0,
+   "1440": 0
+  },
+  "title": "Instalare Windows de la 150 lei | WinServIT Popești-Leordeni",
+  "description": [
+   "Instalare Windows 11 de la 150 lei la tine acasă. Calculator lent sau cu viruși? Vin în aceeași zi. 5.0 · 100 recenzii Google. București & Ilfov.",
+   "Instalare Windows 11 de la 150 lei la tine acasă. Calculator lent sau cu viruși? Vin în aceeași zi. 5.0 · 100 recenzii Google. București & Ilfov."
+  ],
+  "canonical": [
+   "https://winservit.ro/"
+  ],
+  "h1": [
+   "Instalare Windows și servicii IT la tine acasă."
+  ],
+  "h2": [
+   "Servicii",
+   "Lucrări recente",
+   "Cum funcționează",
+   "Cât costă instalarea Windows în Popești-Leordeni?",
+   "Ce spun clienții",
+   "Întrebări frecvente",
+   "Ai o problemă cu calculatorul?"
+  ],
+  "links": [
+   "/",
+   "/servicii",
+   "/contact",
+   "tel:+40720048708",
+   "https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul.",
+   "https://g.page/r/CSCyBlwdSJHDEBM/review",
+   "/instalare-windows-sector-4",
+   "/service-it-ilfov",
+   "/politica-confidentialitate",
+   "mailto:cringasucosmin23@gmail.com"
+  ],
+  "mici": 18,
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://winservit.ro/#website",
+    "name": "WinServIT",
+    "url": "https://winservit.ro",
+    "description": "Servicii IT la domiciliu — Instalare Windows 11, optimizare laptop, reparații calculatoare. Popești-Leordeni & București.",
+    "publisher": {
+     "@id": "https://winservit.ro/#business"
+    },
+    "inLanguage": "ro-RO"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://winservit.ro/#business",
+    "name": "WinServIT",
+    "alternateName": "WinServIT — Servicii IT",
+    "description": "Servicii IT profesionale în Popești-Leordeni și București: instalare Windows 11, optimizare laptop, reparații PC/laptop, upgrade hardware. Deplasare la domiciliu, intervenție în aceeași zi.",
+    "url": "https://winservit.ro",
+    "telephone": "+40720048708",
+    "email": "cringasucosmin23@gmail.com",
+    "image": "https://winservit.ro/logo.png",
+    "founder": {
+     "@type": "Person",
+     "name": "Cosmin Crîngașu"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Popești-Leordeni",
+     "addressLocality": "Popești-Leordeni",
+     "addressRegion": "Ilfov",
+     "postalCode": "077160",
+     "addressCountry": "RO"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 44.3757,
+     "longitude": 26.1531
+    },
+    "areaServed": [
+     {
+      "@type": "City",
+      "name": "București"
+     },
+     {
+      "@type": "City",
+      "name": "Popești-Leordeni"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Ilfov"
+     },
+     {
+      "@type": "City",
+      "name": "Bragadiru"
+     },
+     {
+      "@type": "City",
+      "name": "Jilava"
+     },
+     {
+      "@type": "City",
+      "name": "Măgurele"
+     },
+     {
+      "@type": "City",
+      "name": "Voluntari"
+     },
+     {
+      "@type": "City",
+      "name": "Pantelimon"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": "5.0",
+     "reviewCount": "100",
+     "bestRating": "5",
+     "worstRating": "1"
+    },
+    "priceRange": "150-250 RON",
+    "currenciesAccepted": "RON",
+    "paymentAccepted": "Cash, Transfer bancar, Revolut",
+    "openingHoursSpecification": {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "00:00",
+     "closes": "23:59"
+    },
+    "serviceArea": {
+     "@type": "GeoCircle",
+     "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.3757,
+      "longitude": 26.1531
+     },
+     "geoRadius": "30000"
+    },
+    "knowsAbout": [
+     "Instalare Windows 11",
+     "Instalare Windows 10",
+     "Optimizare laptop",
+     "Depanare calculatoare",
+     "Upgrade SSD",
+     "Upgrade RAM",
+     "Eliminare viruși",
+     "Configurare imprimantă Wi-Fi",
+     "Setup gaming PC",
+     "Consultanță IT"
+    ],
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Servicii IT WinServIT",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Instalare Windows 11 Pro",
+        "description": "Instalare completă Windows 11 cu drivere și optimizare viteză"
+       },
+       "price": "150",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Windows 11 Pro + Licență activată",
+        "description": "Instalare Windows cu licență originală permanentă, fără abonamente"
+       },
+       "price": "200",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Pachet Complet Windows + Office",
+        "description": "Windows + licență + aplicații (Word, Excel) + optimizare completă"
+       },
+       "price": "250",
+       "priceCurrency": "RON"
+      }
+     ]
+    },
+    "sameAs": [
+     "https://g.page/r/CSCyBlwdSJHDEBM",
+     "https://www.olx.ro/d/oferta/instalare-windows-servicii-it-popesti-bucuresti-toate-sectoarele-IDkaiJe.html"
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Cât costă instalarea Windows?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Instalarea Windows costă de la 150 lei (instalare simplă fără licență), 200 lei (cu licență Windows activată permanent) sau 250 lei (pachet complet cu Office inclus). Prețul de pornire poate varia în funcție de complexitate, fără costuri ascunse. Taxa de deplasare se stabilește separat înainte de vizită."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vii la domiciliu sau trebuie să aduc calculatorul?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vin la domiciliu sau la birou în Popești-Leordeni, București și județul Ilfov. Dacă preferi, poți aduce dispozitivul direct la mine în Popești-Leordeni. Taxa de deplasare se stabilește în funcție de distanță și este comunicată clar înainte de vizită."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Cât durează instalarea Windows?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O instalare completă de Windows, cu drivere și aplicații esențiale, durează în general 45–90 de minute, în funcție de viteza SSD-ului și configurația aleasă."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Ce zone deservești?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Deservesc Popești-Leordeni, toate sectoarele din București (Sector 1–6), și localitățile din județul Ilfov: Bragadiru, Jilava, Măgurele, Voluntari, Pantelimon, Chitila și altele. Sună pentru a confirma deplasarea în zona ta."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Lucrezi și în weekend?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, sunt disponibil 7 zile din 7, inclusiv sâmbătă, duminică și zilele de sărbătoare, non-stop. Sună la 0720 048 708 oricând."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Cum pot să te contactez rapid?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cel mai rapid prin telefon sau WhatsApp la 0720 048 708. Răspund în general în câteva minute. Poți și scrie pe email la cringasucosmin23@gmail.com."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Faci și upgrade SSD sau RAM?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, ofer montare SSD, adăugare RAM și alte upgrade-uri hardware. Un SSD nou poate transforma un laptop lent într-un sistem rapid în aproximativ 45 de minute."
+       }
+      }
+     ]
+    }
+   ]
+  ],
+  "text": "WinServIT\nInstalare Windows și servicii IT la tine acasă.\n\nRepar calculatoare și instalez Windows la tine acasă, în Popești-Leordeni, București și Ilfov. Vin de obicei în aceeași zi.\n\nSună 0720 048 708\nScrie pe WhatsApp\n5.0 · 100+ recenzii Google\nServicii\n\nVin la tine, acasă sau la birou. Prețuri stabilite dinainte și garanție pentru ce lucrez.\n\nInstalare Windows\n\nInstalare curată Windows 10 sau 11, cu drivere și aplicații esențiale, optimizată de la prima pornire. De la 150 lei.\n\nWindows 10 sau 11 original\nDrivere instalate și actualizate\nOpțional: licență permanentă\nReparații PC și laptop\n\nNu pornește, merge lent sau are ecranul spart? Găsesc problema și o rezolv, hardware sau software.\n\nCalculator care nu pornește\nEcran, tastatură, porturi USB\nUpgrade SSD sau RAM\nOptimizare sistem\n\nPornire mai rapidă și mai puține blocaje după curățare. Elimin virușii și curăț ce încarcă sistemul.\n\nEliminare viruși și malware\nCurățare disc și pornire\nActualizare drivere și sistem\nConsultanță hardware\n\nVrei un laptop nou sau un upgrade? Îți spun ce merită pentru bugetul tău, fără să te împing spre ceva scump.\n\nRecomandare laptop sau PC\nBuget vs. performanță\nMontare SSD, RAM, cooler\nToate serviciile și prețurile\nLucrări recente\n\nCâteva din calculatoarele la care am lucrat în ultima vreme.\n\nInstalare Windows 11 pe laptop ASUS\nInstalare Windows 11 la domiciliu\nReinstalare Windows pe laptop vechi\nDepanare ecran albastru de eroare\nConfigurare PC desktop gaming\nStație gaming completă, configurată\nCum funcționează\n\nTrei pași, fără birocrație.\n\n1\nSuni sau scrii pe WhatsApp\n\nSună la 0720 048 708 sau lasă un mesaj. Îți răspund rapid și stabilim ce ai nevoie.\n\n2\nVin la tine sau aduci tu calculatorul\n\nMă deplasez în București, Popești-Leordeni sau Ilfov. Sau îmi aduci laptopul ori PC-ul la mine.\n\n3\nProblema rezolvată\n\nLucrez pe loc, curat. Dacă ceva nu merge după ce am lucrat, revin.\n\nCât costă instalarea Windows în Popești-Leordeni?\n\nInstalarea Windows costă de la 150 lei (instalare simplă fără licență), 200 lei (cu licență activată permanent) sau 250 lei (pachet complet cu Office inclus). Prețul de pornire poate varia în funcție de complexitate, fără costuri ascunse. Taxa de deplasare se stabilește separat, clar înainte de vizită.\n\nVezi toate prețurile\n\nZONĂ DE ACOPERIRE\n\nPopești-Leordeni\nBucurești Sector 1\nBucurești Sector 2\nBucurești Sector 3\nBucurești Sector 4\nBucurești Sector 5\nBucurești Sector 6\nBragadiru\nJilava\nMăgurele\nVoluntari\nPantelimon\nChitila\nIlfov (alte localități)\n\nTaxa de deplasare se stabilește clar înainte de vizită.\n\nCe spun clienții\n\n100+ recenzii Google cu nota 5.0 din 5.\n\n“Cosmin a venit în aceeași zi, a instalat Windows 11 și a optimizat laptopul meu. Merge mai bine ca nou. Recomand cu toată inima!”\n\nAndrei M.\n\nBucurești, Sector 4\n\n“Profesionist, punctual și cu prețuri corecte. Mi-a rezolvat problema cu calculatorul în mai puțin de o oră. Voi apela din nou.”\n\nMaria P.\n\nPopești-Leordeni\n\n“Am sunat seara târziu, mi-a răspuns imediat. A doua zi dimineața a venit și a reparat laptopul fiului meu. Serviciu excelent!”\n\nGheorghe T.\n\nJilava, Ilfov\n\nCitește toate cele 100+ recenzii pe Google\nÎntrebări frecvente\n\nCele mai comune întrebări despre serviciile WinServIT.\n\nCât costă instalarea Windows?\nVii la domiciliu sau trebuie să aduc calculatorul?\nCât durează instalarea Windows?\nCe zone deservești?\nLucrezi și în weekend?\nCum pot să te contactez rapid?\nFaci și upgrade SSD sau RAM?\n\nAltă întrebare? Sună direct la 0720 048 708\n\nAi o problemă cu calculatorul?\n\nSună-mă sau scrie pe WhatsApp. Vin de obicei în aceeași zi și îți spun prețul dinainte.\n\nSună 0720 048 708\nScrie pe WhatsApp\nDetalii contact\nWinServIT\n\nServicii IT la domiciliu în Popești-Leordeni, București și județul Ilfov.\n\nZONE ACOPERITE\n\nInstalare Windows Sector 4\nService IT Ilfov\n\nNAVIGARE\n\nAcasă\nServicii\nContact\nPolitică Confidențialitate\n\nSERVICII\n\nInstalare Windows\nReparații PC & Laptop\nOptimizare Sistem\nConsultanță Hardware\n\nCONTACT\n\n0720 048 708\ncringasucosmin23@gmail.com\nPopești-Leordeni, Ilfov\nNon Stop · 24/7\n\n© 2026 WinServIT — Cosmin Crîngașu. Toate drepturile rezervate.\n\n5.0 · 100+ recenzii Google"
+ },
+ {
+  "url": "/servicii/",
+  "overflow": {
+   "360": 0,
+   "390": 0,
+   "768": 0,
+   "1024": 0,
+   "1440": 0
+  },
+  "title": "Servicii IT la Domiciliu | Instalare Windows, Reparații PC | WinServIT",
+  "description": [
+   "Instalare Windows 10/11 de la 150 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. 0720 048 708",
+   "Instalare Windows 10/11 de la 150 lei, reparații PC și laptop, optimizare sistem, consultanță hardware. Deplasare la domiciliu în București, Popești-Leordeni și Ilfov. 0720 048 708"
+  ],
+  "canonical": [
+   "https://winservit.ro/servicii",
+   "https://winservit.ro/servicii"
+  ],
+  "h1": [
+   "Servicii"
+  ],
+  "h2": [
+   "Ce fac pentru tine",
+   "Pachete instalare Windows",
+   "Întrebări frecvente",
+   "Gata să rezolvi problema?"
+  ],
+  "links": [
+   "/",
+   "/servicii",
+   "/contact",
+   "tel:+40720048708",
+   "https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul.",
+   "/instalare-windows-sector-4",
+   "/service-it-ilfov",
+   "/politica-confidentialitate",
+   "mailto:cringasucosmin23@gmail.com"
+  ],
+  "mici": 19,
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://winservit.ro/#website",
+    "name": "WinServIT",
+    "url": "https://winservit.ro",
+    "description": "Servicii IT la domiciliu — Instalare Windows 11, optimizare laptop, reparații calculatoare. Popești-Leordeni & București.",
+    "publisher": {
+     "@id": "https://winservit.ro/#business"
+    },
+    "inLanguage": "ro-RO"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://winservit.ro/#business",
+    "name": "WinServIT",
+    "alternateName": "WinServIT — Servicii IT",
+    "description": "Servicii IT profesionale în Popești-Leordeni și București: instalare Windows 11, optimizare laptop, reparații PC/laptop, upgrade hardware. Deplasare la domiciliu, intervenție în aceeași zi.",
+    "url": "https://winservit.ro",
+    "telephone": "+40720048708",
+    "email": "cringasucosmin23@gmail.com",
+    "image": "https://winservit.ro/logo.png",
+    "founder": {
+     "@type": "Person",
+     "name": "Cosmin Crîngașu"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Popești-Leordeni",
+     "addressLocality": "Popești-Leordeni",
+     "addressRegion": "Ilfov",
+     "postalCode": "077160",
+     "addressCountry": "RO"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 44.3757,
+     "longitude": 26.1531
+    },
+    "areaServed": [
+     {
+      "@type": "City",
+      "name": "București"
+     },
+     {
+      "@type": "City",
+      "name": "Popești-Leordeni"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Ilfov"
+     },
+     {
+      "@type": "City",
+      "name": "Bragadiru"
+     },
+     {
+      "@type": "City",
+      "name": "Jilava"
+     },
+     {
+      "@type": "City",
+      "name": "Măgurele"
+     },
+     {
+      "@type": "City",
+      "name": "Voluntari"
+     },
+     {
+      "@type": "City",
+      "name": "Pantelimon"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": "5.0",
+     "reviewCount": "100",
+     "bestRating": "5",
+     "worstRating": "1"
+    },
+    "priceRange": "150-250 RON",
+    "currenciesAccepted": "RON",
+    "paymentAccepted": "Cash, Transfer bancar, Revolut",
+    "openingHoursSpecification": {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "00:00",
+     "closes": "23:59"
+    },
+    "serviceArea": {
+     "@type": "GeoCircle",
+     "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.3757,
+      "longitude": 26.1531
+     },
+     "geoRadius": "30000"
+    },
+    "knowsAbout": [
+     "Instalare Windows 11",
+     "Instalare Windows 10",
+     "Optimizare laptop",
+     "Depanare calculatoare",
+     "Upgrade SSD",
+     "Upgrade RAM",
+     "Eliminare viruși",
+     "Configurare imprimantă Wi-Fi",
+     "Setup gaming PC",
+     "Consultanță IT"
+    ],
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Servicii IT WinServIT",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Instalare Windows 11 Pro",
+        "description": "Instalare completă Windows 11 cu drivere și optimizare viteză"
+       },
+       "price": "150",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Windows 11 Pro + Licență activată",
+        "description": "Instalare Windows cu licență originală permanentă, fără abonamente"
+       },
+       "price": "200",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Pachet Complet Windows + Office",
+        "description": "Windows + licență + aplicații (Word, Excel) + optimizare completă"
+       },
+       "price": "250",
+       "priceCurrency": "RON"
+      }
+     ]
+    },
+    "sameAs": [
+     "https://g.page/r/CSCyBlwdSJHDEBM",
+     "https://www.olx.ro/d/oferta/instalare-windows-servicii-it-popesti-bucuresti-toate-sectoarele-IDkaiJe.html"
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Cât durează o instalare Windows?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O instalare completă de Windows, cu drivere și aplicații esențiale, durează în general 45–90 de minute, în funcție de viteza SSD-ului și configurația aleasă."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vii la domiciliu sau trebuie să aduc calculatorul?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ambele variante sunt disponibile. Pot veni la domiciliu (cu taxă de deplasare în funcție de distanță) sau poți aduce dispozitivul direct la mine în Popești-Leordeni."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Se pierd datele la instalarea Windows?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, o instalare curată de Windows formatează partiția de sistem. Recomand backup înainte. Dacă ai nevoie, te ajut și cu backup-ul datelor importante."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Cum se face plata?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plata se face la finalizarea lucrării — cash, transfer bancar sau Revolut. Prețul este stabilit clar înainte de a începe, fără surprize."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Oferi garanție pentru servicii?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. Dacă apare ceva legat de ce am lucrat eu, suni și rezolv — nu te las cu problema nerezolvată."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vii și în weekend sau seara?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, sunt disponibil 7 zile din 7, inclusiv sâmbătă, duminică și zilele libere, non-stop. Dacă ai o urgență, sună-mă oricând."
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Acasă",
+       "item": "https://winservit.ro/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Servicii",
+       "item": "https://winservit.ro/servicii"
+      }
+     ]
+    }
+   ]
+  ],
+  "text": "WinServIT\nServicii\n\nIntervenție rapidă, prețuri clare, garanție pentru ce lucrez. Vin la tine în Popești-Leordeni, București și Ilfov.\n\nCe fac pentru tine\n\nFiecare serviciu include deplasare la domiciliu și garanție pentru ce lucrez.\n\nInstalare Windows 10 / 11\n\nInstalare completă cu drivere și optimizare\n\nInstalez Windows 10 sau 11 curat, fără bloatware, cu toate driverele instalate și testate. Sistemul e optimizat pentru viteză de la prima pornire.\n\nWindows 10 Home / Pro sau Windows 11\nToate driverele instalate și actualizate\nOffice, browser și aplicații esențiale\nOptimizare startup și performanță\nOpțional: licență originală permanentă (+50 lei)\nTimp estimat: 45–90 minute\nDe la 150 lei\nSună pentru detalii\nReparații PC și laptop\n\nDiagnosticare hardware și software\n\nCalculator care nu pornește, ecran spart, tastatură defectă, viruși sau aplicații corupte. Găsesc cauza exactă și o rezolv, cu prețul spus dinainte.\n\nCalculator / laptop care nu pornește\nEcran crăpat, tastatură, porturi USB\nViruși, ransomware și programe malițioase\nProbleme Windows: ecran albastru, erori\nUpgrade SSD sau RAM pentru viteză\nDiagnosticare gratuită la sediu\nPrețuri la cerere\nSună pentru detalii\nOptimizare și curățare sistem\n\nPornire mai rapidă, mai puține blocaje\n\nCalculatorul merge greu, pornește după minute, are viruși sau se blochează? Îl curăț și îl optimizez complet. Diferența se vede din prima zi.\n\nEliminare viruși, adware și malware\nCurățare disc, fișiere inutile, cache\nOptimizare startup — pornire în secunde\nActualizare drivere și Windows\nDefragmentare HDD sau TRIM SSD\nInclus în alte servicii sau separat\nDe la 100 lei\nSună pentru detalii\nConsultanță și upgrade hardware\n\nÎți spun ce merită pentru bugetul tău\n\nVrei un laptop sau PC nou, ori un upgrade la cel actual? Te ghidez în funcție de buget și de ce ai nevoie, fără să te împing spre ceva scump.\n\nRecomandare laptop sau desktop personalizată\nAnaliză buget vs. performanță\nMontare SSD, RAM, cooler, plăci video\nGaming PC — build advice și componente\nConsultanță achiziție imprimantă / periferice\nConsultanță inițială gratuită\nConsultanță gratuită\nSună pentru detalii\nPachete instalare Windows\n\nPrețuri fixe, stabilite dinainte. Plata la finalizarea lucrării.\n\nInstalare Simplă\n\nIdeal dacă ai deja o licență Windows sau nu ai nevoie de una.\n\n150\nlei\nWindows 10 sau 11\nDrivere instalate\nBrowser și aplicații de bază\nOptimizare performanță\nComandă acum\nPopular\nWindows + Licență\n\nLicență originală activată permanent. Fără abonamente, fără expirare.\n\n200\nlei\nTot din Instalare Simplă\nLicență Windows activată permanent\nGaranție activare pe viață\nSuport după instalare\nComandă acum\nPachet Complet\n\nTotul inclus: Windows + licență + Office + optimizare completă.\n\n250\nlei\nTot din Windows + Licență\nMicrosoft Office instalat\nCurățare și optimizare completă\nConfigurare aplicații personalizate\nComandă acum\n\nPrețurile de pornire pot varia în funcție de complexitatea lucrării și nu includ taxa de deplasare, stabilită clar înainte de vizită.\n\nÎntrebări frecvente\nCât durează o instalare Windows?\nVii la domiciliu sau trebuie să aduc calculatorul?\nSe pierd datele la instalarea Windows?\nCum se face plata?\nOferi garanție pentru servicii?\nVii și în weekend sau seara?\nGata să rezolvi problema?\n\nSună sau scrie pe WhatsApp. Îți răspund rapid.\n\nSună 0720 048 708\nScrie pe WhatsApp\nDetalii contact\nWinServIT\n\nServicii IT la domiciliu în Popești-Leordeni, București și județul Ilfov.\n\nZONE ACOPERITE\n\nInstalare Windows Sector 4\nService IT Ilfov\n\nNAVIGARE\n\nAcasă\nServicii\nContact\nPolitică Confidențialitate\n\nSERVICII\n\nInstalare Windows\nReparații PC & Laptop\nOptimizare Sistem\nConsultanță Hardware\n\nCONTACT\n\n0720 048 708\ncringasucosmin23@gmail.com\nPopești-Leordeni, Ilfov\nNon Stop · 24/7\n\n© 2026 WinServIT — Cosmin Crîngașu. Toate drepturile rezervate.\n\n5.0 · 100+ recenzii Google"
+ },
+ {
+  "url": "/contact/",
+  "overflow": {
+   "360": 0,
+   "390": 0,
+   "768": 0,
+   "1024": 0,
+   "1440": 0
+  },
+  "title": "Contact WinServIT | Telefon, WhatsApp, Locație | Popești-Leordeni",
+  "description": [
+   "Sună la 0720 048 708 sau trimite mesaj pe WhatsApp. Disponibil 7 zile din 7, Non-stop. Servicii IT în Popești-Leordeni, București și județul Ilfov.",
+   "Sună la 0720 048 708 sau trimite mesaj pe WhatsApp. Disponibil 7 zile din 7, Non-stop. Servicii IT în Popești-Leordeni, București și județul Ilfov."
+  ],
+  "canonical": [
+   "https://winservit.ro/contact",
+   "https://winservit.ro/contact"
+  ],
+  "h1": [
+   "Contact"
+  ],
+  "h2": [
+   "Vin de obicei în aceeași zi"
+  ],
+  "links": [
+   "/",
+   "/servicii",
+   "/contact",
+   "tel:+40720048708",
+   "https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul.",
+   "mailto:cringasucosmin23@gmail.com",
+   "https://maps.google.com/?q=Popesti-Leordeni,Ilfov,Romania",
+   "/instalare-windows-sector-4",
+   "/service-it-ilfov",
+   "/politica-confidentialitate"
+  ],
+  "mici": 19,
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://winservit.ro/#website",
+    "name": "WinServIT",
+    "url": "https://winservit.ro",
+    "description": "Servicii IT la domiciliu — Instalare Windows 11, optimizare laptop, reparații calculatoare. Popești-Leordeni & București.",
+    "publisher": {
+     "@id": "https://winservit.ro/#business"
+    },
+    "inLanguage": "ro-RO"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://winservit.ro/#business",
+    "name": "WinServIT",
+    "alternateName": "WinServIT — Servicii IT",
+    "description": "Servicii IT profesionale în Popești-Leordeni și București: instalare Windows 11, optimizare laptop, reparații PC/laptop, upgrade hardware. Deplasare la domiciliu, intervenție în aceeași zi.",
+    "url": "https://winservit.ro",
+    "telephone": "+40720048708",
+    "email": "cringasucosmin23@gmail.com",
+    "image": "https://winservit.ro/logo.png",
+    "founder": {
+     "@type": "Person",
+     "name": "Cosmin Crîngașu"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Popești-Leordeni",
+     "addressLocality": "Popești-Leordeni",
+     "addressRegion": "Ilfov",
+     "postalCode": "077160",
+     "addressCountry": "RO"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 44.3757,
+     "longitude": 26.1531
+    },
+    "areaServed": [
+     {
+      "@type": "City",
+      "name": "București"
+     },
+     {
+      "@type": "City",
+      "name": "Popești-Leordeni"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Ilfov"
+     },
+     {
+      "@type": "City",
+      "name": "Bragadiru"
+     },
+     {
+      "@type": "City",
+      "name": "Jilava"
+     },
+     {
+      "@type": "City",
+      "name": "Măgurele"
+     },
+     {
+      "@type": "City",
+      "name": "Voluntari"
+     },
+     {
+      "@type": "City",
+      "name": "Pantelimon"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": "5.0",
+     "reviewCount": "100",
+     "bestRating": "5",
+     "worstRating": "1"
+    },
+    "priceRange": "150-250 RON",
+    "currenciesAccepted": "RON",
+    "paymentAccepted": "Cash, Transfer bancar, Revolut",
+    "openingHoursSpecification": {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "00:00",
+     "closes": "23:59"
+    },
+    "serviceArea": {
+     "@type": "GeoCircle",
+     "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.3757,
+      "longitude": 26.1531
+     },
+     "geoRadius": "30000"
+    },
+    "knowsAbout": [
+     "Instalare Windows 11",
+     "Instalare Windows 10",
+     "Optimizare laptop",
+     "Depanare calculatoare",
+     "Upgrade SSD",
+     "Upgrade RAM",
+     "Eliminare viruși",
+     "Configurare imprimantă Wi-Fi",
+     "Setup gaming PC",
+     "Consultanță IT"
+    ],
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Servicii IT WinServIT",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Instalare Windows 11 Pro",
+        "description": "Instalare completă Windows 11 cu drivere și optimizare viteză"
+       },
+       "price": "150",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Windows 11 Pro + Licență activată",
+        "description": "Instalare Windows cu licență originală permanentă, fără abonamente"
+       },
+       "price": "200",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Pachet Complet Windows + Office",
+        "description": "Windows + licență + aplicații (Word, Excel) + optimizare completă"
+       },
+       "price": "250",
+       "priceCurrency": "RON"
+      }
+     ]
+    },
+    "sameAs": [
+     "https://g.page/r/CSCyBlwdSJHDEBM",
+     "https://www.olx.ro/d/oferta/instalare-windows-servicii-it-popesti-bucuresti-toate-sectoarele-IDkaiJe.html"
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Acasă",
+       "item": "https://winservit.ro/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Contact",
+       "item": "https://winservit.ro/contact"
+      }
+     ]
+    }
+   ]
+  ],
+  "text": "WinServIT\nContact\n\nSună, trimite un mesaj sau scrie pe WhatsApp. Răspund rapid, de obicei în câteva minute.\n\nProgram\nLuni – Duminică\nNon-Stop\nDisponibil inclusiv în weekend și sărbători\n\nZONĂ DE ACOPERIRE\n\nPopești-Leordeni\nBucurești (toate sectoarele)\nBragadiru · Jilava · Măgurele\nVoluntari · Pantelimon · Chitila\nȘi alte localități Ilfov\n\nTELEFON\n\n0720 048 708\n\nRăspund în general în câteva minute\n\nSună acum\n\nWHATSAPP\n\n0720 048 708\n\nMesaj sau apel, oricând, răspund rapid\n\nTrimite mesaj\n\nEMAIL\n\ncringasucosmin23@gmail.com\n\nPentru cereri de ofertă sau detalii\n\nTrimite email\n\nLOCAȚIE\n\nPopești-Leordeni, Ilfov\n\nAcopăr București și zona Ilfov\n\nDeschide harta\n\nPopești-Leordeni, Ilfov\n\nAcopăr București și zona Ilfov\n\nVin de obicei în aceeași zi\n\nSună sau scrie un mesaj și stabilim o programare. Îți spun prețul dinainte.\n\nSună 0720 048 708\nScrie pe WhatsApp\nWinServIT\n\nServicii IT la domiciliu în Popești-Leordeni, București și județul Ilfov.\n\nZONE ACOPERITE\n\nInstalare Windows Sector 4\nService IT Ilfov\n\nNAVIGARE\n\nAcasă\nServicii\nContact\nPolitică Confidențialitate\n\nSERVICII\n\nInstalare Windows\nReparații PC & Laptop\nOptimizare Sistem\nConsultanță Hardware\n\nCONTACT\n\n0720 048 708\ncringasucosmin23@gmail.com\nPopești-Leordeni, Ilfov\nNon Stop · 24/7\n\n© 2026 WinServIT — Cosmin Crîngașu. Toate drepturile rezervate.\n\n5.0 · 100+ recenzii Google"
+ },
+ {
+  "url": "/instalare-windows-sector-4/",
+  "overflow": {
+   "360": 0,
+   "390": 0,
+   "768": 0,
+   "1024": 0,
+   "1440": 0
+  },
+  "title": "Instalare Windows Sector 4 București la Domiciliu | WinServIT",
+  "description": [
+   "Instalare Windows 10/11 la domiciliu în Sector 4 București — Berceni, Tineretului, Văcărești. De la 150 lei, vin în aceeași zi din Popești-Leordeni. 0720 048 708",
+   "Instalare Windows 10/11 la domiciliu în Sector 4 București — Berceni, Tineretului, Văcărești. De la 150 lei, vin în aceeași zi din Popești-Leordeni. 0720 048 708"
+  ],
+  "canonical": [
+   "https://winservit.ro/instalare-windows-sector-4",
+   "https://winservit.ro/instalare-windows-sector-4"
+  ],
+  "h1": [
+   "Instalare Windows la domiciliu în Sector 4"
+  ],
+  "h2": [
+   "De ce e practic pentru Sector 4",
+   "Prețuri instalare Windows",
+   "Cum funcționează",
+   "Întrebări frecvente — Sector 4",
+   "Vrei Windows instalat azi în Sector 4?"
+  ],
+  "links": [
+   "/",
+   "/servicii",
+   "/contact",
+   "tel:+40720048708",
+   "https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20instalare%20Windows%20in%20Sector%204.",
+   "/instalare-windows-sector-4",
+   "/service-it-ilfov",
+   "/politica-confidentialitate",
+   "mailto:cringasucosmin23@gmail.com",
+   "https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul."
+  ],
+  "mici": 15,
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://winservit.ro/#website",
+    "name": "WinServIT",
+    "url": "https://winservit.ro",
+    "description": "Servicii IT la domiciliu — Instalare Windows 11, optimizare laptop, reparații calculatoare. Popești-Leordeni & București.",
+    "publisher": {
+     "@id": "https://winservit.ro/#business"
+    },
+    "inLanguage": "ro-RO"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://winservit.ro/#business",
+    "name": "WinServIT",
+    "alternateName": "WinServIT — Servicii IT",
+    "description": "Servicii IT profesionale în Popești-Leordeni și București: instalare Windows 11, optimizare laptop, reparații PC/laptop, upgrade hardware. Deplasare la domiciliu, intervenție în aceeași zi.",
+    "url": "https://winservit.ro",
+    "telephone": "+40720048708",
+    "email": "cringasucosmin23@gmail.com",
+    "image": "https://winservit.ro/logo.png",
+    "founder": {
+     "@type": "Person",
+     "name": "Cosmin Crîngașu"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Popești-Leordeni",
+     "addressLocality": "Popești-Leordeni",
+     "addressRegion": "Ilfov",
+     "postalCode": "077160",
+     "addressCountry": "RO"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 44.3757,
+     "longitude": 26.1531
+    },
+    "areaServed": [
+     {
+      "@type": "City",
+      "name": "București"
+     },
+     {
+      "@type": "City",
+      "name": "Popești-Leordeni"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Ilfov"
+     },
+     {
+      "@type": "City",
+      "name": "Bragadiru"
+     },
+     {
+      "@type": "City",
+      "name": "Jilava"
+     },
+     {
+      "@type": "City",
+      "name": "Măgurele"
+     },
+     {
+      "@type": "City",
+      "name": "Voluntari"
+     },
+     {
+      "@type": "City",
+      "name": "Pantelimon"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": "5.0",
+     "reviewCount": "100",
+     "bestRating": "5",
+     "worstRating": "1"
+    },
+    "priceRange": "150-250 RON",
+    "currenciesAccepted": "RON",
+    "paymentAccepted": "Cash, Transfer bancar, Revolut",
+    "openingHoursSpecification": {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "00:00",
+     "closes": "23:59"
+    },
+    "serviceArea": {
+     "@type": "GeoCircle",
+     "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.3757,
+      "longitude": 26.1531
+     },
+     "geoRadius": "30000"
+    },
+    "knowsAbout": [
+     "Instalare Windows 11",
+     "Instalare Windows 10",
+     "Optimizare laptop",
+     "Depanare calculatoare",
+     "Upgrade SSD",
+     "Upgrade RAM",
+     "Eliminare viruși",
+     "Configurare imprimantă Wi-Fi",
+     "Setup gaming PC",
+     "Consultanță IT"
+    ],
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Servicii IT WinServIT",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Instalare Windows 11 Pro",
+        "description": "Instalare completă Windows 11 cu drivere și optimizare viteză"
+       },
+       "price": "150",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Windows 11 Pro + Licență activată",
+        "description": "Instalare Windows cu licență originală permanentă, fără abonamente"
+       },
+       "price": "200",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Pachet Complet Windows + Office",
+        "description": "Windows + licență + aplicații (Word, Excel) + optimizare completă"
+       },
+       "price": "250",
+       "priceCurrency": "RON"
+      }
+     ]
+    },
+    "sameAs": [
+     "https://g.page/r/CSCyBlwdSJHDEBM",
+     "https://www.olx.ro/d/oferta/instalare-windows-servicii-it-popesti-bucuresti-toate-sectoarele-IDkaiJe.html"
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Cât durează să ajungi în Sector 4?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stau în Popești-Leordeni, lipit de Sector 4, așa că în Berceni, Olteniței sau Brâncoveanu ajung în general în aceeași zi, uneori în câteva ore de la telefon."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Se pierd datele când instalezi Windows?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O instalare curată formatează partiția de sistem, așa că recomand backup înainte. Dacă ai fișiere importante, le salvez eu pe un disc extern înainte să încep."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pot să aduc eu laptopul în loc să vii tu?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. Dacă îți e mai comod, poți aduce dispozitivul direct la mine în Popești-Leordeni și îl iei înapoi gata instalat, fără taxă de deplasare."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Cât costă deplasarea în Sector 4?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fiind aproape, taxa de deplasare e mică și ți-o spun clar la telefon, înainte să vin. Prețul instalării rămâne cel stabilit dinainte, fără surprize."
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Acasă",
+       "item": "https://winservit.ro/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Instalare Windows Sector 4",
+       "item": "https://winservit.ro/instalare-windows-sector-4"
+      }
+     ]
+    }
+   ]
+  ],
+  "text": "WinServIT\n\nSector 4, București\n\nInstalare Windows la domiciliu în Sector 4\n\nStau în Popești-Leordeni, la câțiva pași de Sector 4, așa că ajung repede în Berceni, Tineretului sau Văcărești. Instalez Windows 10 sau 11 curat, cu drivere și optimizare, direct la tine acasă. De la 150 lei.\n\nSună 0720 048 708\nScrie pe WhatsApp\n\n5.0 · 100+ recenzii Google\n\nDe ce e practic pentru Sector 4\n\nPopești-Leordeni se lipește de marginea Sectorului 4, pe la Berceni și Olteniței. Pentru mine înseamnă un drum scurt, iar pentru tine înseamnă că nu aștepți zile întregi și că taxa de deplasare rămâne mică.\n\nVin cu tot ce trebuie — stick de instalare, licențe, drivere — și lucrez pe loc. Dacă preferi, poți lăsa laptopul la mine și îl iei gata instalat.\n\nZONE DIN SECTOR 4 UNDE AJUNG DES\n\nBerceni\nTineretului\nVăcărești\nTimpuri Noi\nPiața Sudului\nBrâncoveanu\nOlteniței\nApărătorii Patriei\n\nNu ești pe listă? Sună — cel mai probabil acopăr și zona ta.\n\nPrețuri instalare Windows\n\nStabilite dinainte, plata la finalizare. Prețul de pornire poate varia în funcție de complexitate.\n\nInstalare simplă\n150\nlei\n\nWindows 10 sau 11, drivere și aplicații de bază.\n\nWindows + licență\n200\nlei\n\nLicență activată permanent, fără abonamente.\n\nPachet complet\n250\nlei\n\nWindows + licență + Office + optimizare completă.\n\nCum funcționează\n\nTrei pași, fără bătăi de cap.\n\n1\nSuni sau scrii pe WhatsApp\n\nÎmi spui ce laptop sau PC ai și ce vrei: instalare simplă, cu licență sau pachet complet. Îți dau prețul pe loc.\n\n2\nVin la tine în Sector 4\n\nSunt aproape — locuiesc în Popești-Leordeni, la câteva minute de Berceni și Olteniței. De obicei ajung în aceeași zi.\n\n3\nInstalez și optimizez pe loc\n\nWindows curat, drivere, aplicații de bază și optimizare. Pleci cu un calculator care pornește rapid și e gata de folosit.\n\nÎntrebări frecvente — Sector 4\nCât durează să ajungi în Sector 4?\nSe pierd datele când instalezi Windows?\nPot să aduc eu laptopul în loc să vii tu?\nCât costă deplasarea în Sector 4?\nVrei Windows instalat azi în Sector 4?\n\nSună sau scrie pe WhatsApp. Îți spun prețul dinainte și, de obicei, ajung în aceeași zi.\n\nSună 0720 048 708\nScrie pe WhatsApp\nToate serviciile\nWinServIT\n\nServicii IT la domiciliu în Popești-Leordeni, București și județul Ilfov.\n\nZONE ACOPERITE\n\nInstalare Windows Sector 4\nService IT Ilfov\n\nNAVIGARE\n\nAcasă\nServicii\nContact\nPolitică Confidențialitate\n\nSERVICII\n\nInstalare Windows\nReparații PC & Laptop\nOptimizare Sistem\nConsultanță Hardware\n\nCONTACT\n\n0720 048 708\ncringasucosmin23@gmail.com\nPopești-Leordeni, Ilfov\nNon Stop · 24/7\n\n© 2026 WinServIT — Cosmin Crîngașu. Toate drepturile rezervate.\n\n5.0 · 100+ recenzii Google"
+ },
+ {
+  "url": "/service-it-ilfov/",
+  "overflow": {
+   "360": 0,
+   "390": 0,
+   "768": 0,
+   "1024": 0,
+   "1440": 0
+  },
+  "title": "Service IT Ilfov — Reparații Calculatoare la Domiciliu | WinServIT",
+  "description": [
+   "Service IT și reparații PC/laptop la domiciliu în Ilfov: Popești-Leordeni, Jilava, Vidra, Glina, Berceni. Diagnostic clar, preț dinainte. 0720 048 708",
+   "Service IT și reparații PC/laptop la domiciliu în Ilfov: Popești-Leordeni, Jilava, Vidra, Glina, Berceni. Diagnostic clar, preț dinainte. 0720 048 708"
+  ],
+  "canonical": [
+   "https://winservit.ro/service-it-ilfov",
+   "https://winservit.ro/service-it-ilfov"
+  ],
+  "h1": [
+   "Service IT și reparații calculatoare în Ilfov"
+  ],
+  "h2": [
+   "Ce rezolv cel mai des",
+   "Cum lucrez în Ilfov",
+   "Întrebări frecvente — Ilfov",
+   "Ai un calculator de reparat în Ilfov?"
+  ],
+  "links": [
+   "/",
+   "/servicii",
+   "/contact",
+   "tel:+40720048708",
+   "https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20un%20service%20IT%20in%20Ilfov.",
+   "/instalare-windows-sector-4",
+   "/service-it-ilfov",
+   "/politica-confidentialitate",
+   "mailto:cringasucosmin23@gmail.com",
+   "https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul."
+  ],
+  "mici": 15,
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://winservit.ro/#website",
+    "name": "WinServIT",
+    "url": "https://winservit.ro",
+    "description": "Servicii IT la domiciliu — Instalare Windows 11, optimizare laptop, reparații calculatoare. Popești-Leordeni & București.",
+    "publisher": {
+     "@id": "https://winservit.ro/#business"
+    },
+    "inLanguage": "ro-RO"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://winservit.ro/#business",
+    "name": "WinServIT",
+    "alternateName": "WinServIT — Servicii IT",
+    "description": "Servicii IT profesionale în Popești-Leordeni și București: instalare Windows 11, optimizare laptop, reparații PC/laptop, upgrade hardware. Deplasare la domiciliu, intervenție în aceeași zi.",
+    "url": "https://winservit.ro",
+    "telephone": "+40720048708",
+    "email": "cringasucosmin23@gmail.com",
+    "image": "https://winservit.ro/logo.png",
+    "founder": {
+     "@type": "Person",
+     "name": "Cosmin Crîngașu"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Popești-Leordeni",
+     "addressLocality": "Popești-Leordeni",
+     "addressRegion": "Ilfov",
+     "postalCode": "077160",
+     "addressCountry": "RO"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 44.3757,
+     "longitude": 26.1531
+    },
+    "areaServed": [
+     {
+      "@type": "City",
+      "name": "București"
+     },
+     {
+      "@type": "City",
+      "name": "Popești-Leordeni"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Ilfov"
+     },
+     {
+      "@type": "City",
+      "name": "Bragadiru"
+     },
+     {
+      "@type": "City",
+      "name": "Jilava"
+     },
+     {
+      "@type": "City",
+      "name": "Măgurele"
+     },
+     {
+      "@type": "City",
+      "name": "Voluntari"
+     },
+     {
+      "@type": "City",
+      "name": "Pantelimon"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": "5.0",
+     "reviewCount": "100",
+     "bestRating": "5",
+     "worstRating": "1"
+    },
+    "priceRange": "150-250 RON",
+    "currenciesAccepted": "RON",
+    "paymentAccepted": "Cash, Transfer bancar, Revolut",
+    "openingHoursSpecification": {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "00:00",
+     "closes": "23:59"
+    },
+    "serviceArea": {
+     "@type": "GeoCircle",
+     "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.3757,
+      "longitude": 26.1531
+     },
+     "geoRadius": "30000"
+    },
+    "knowsAbout": [
+     "Instalare Windows 11",
+     "Instalare Windows 10",
+     "Optimizare laptop",
+     "Depanare calculatoare",
+     "Upgrade SSD",
+     "Upgrade RAM",
+     "Eliminare viruși",
+     "Configurare imprimantă Wi-Fi",
+     "Setup gaming PC",
+     "Consultanță IT"
+    ],
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Servicii IT WinServIT",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Instalare Windows 11 Pro",
+        "description": "Instalare completă Windows 11 cu drivere și optimizare viteză"
+       },
+       "price": "150",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Windows 11 Pro + Licență activată",
+        "description": "Instalare Windows cu licență originală permanentă, fără abonamente"
+       },
+       "price": "200",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Pachet Complet Windows + Office",
+        "description": "Windows + licență + aplicații (Word, Excel) + optimizare completă"
+       },
+       "price": "250",
+       "priceCurrency": "RON"
+      }
+     ]
+    },
+    "sameAs": [
+     "https://g.page/r/CSCyBlwdSJHDEBM",
+     "https://www.olx.ro/d/oferta/instalare-windows-servicii-it-popesti-bucuresti-toate-sectoarele-IDkaiJe.html"
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Vii la domiciliu în toată zona Ilfov?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, pornesc din Popești-Leordeni și acopăr Jilava, Vidra, Glina, Cernica, Berceni și localitățile din jur. Taxa de deplasare depinde de distanță și ți-o spun clar la telefon."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Faci diagnostic înainte să-mi spui prețul?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. Mă uit întâi ce are calculatorul, îți spun cauza și cât costă reparația, apoi decizi tu. Nu încep nimic fără să știi prețul dinainte."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Repari și PC-uri, și laptopuri?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ambele. Desktop-uri, laptopuri, all-in-one — hardware și software deopotrivă. Dacă o piesă trebuie comandată, îți spun termenul înainte."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Cât durează o reparație obișnuită?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multe probleme le rezolv pe loc, într-o vizită. Un SSD nou sau o reinstalare durează sub o oră; dacă e nevoie de o piesă, revin când ajunge."
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Acasă",
+       "item": "https://winservit.ro/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Service IT Ilfov",
+       "item": "https://winservit.ro/service-it-ilfov"
+      }
+     ]
+    }
+   ]
+  ],
+  "text": "WinServIT\n\nJudețul Ilfov\n\nService IT și reparații calculatoare în Ilfov\n\nSunt tehnician independent în Popești-Leordeni și repar PC-uri și laptopuri la domiciliu, în toată zona Ilfov. Diagnostic clar, prețul spus dinainte și, dacă ceva nu merge după ce am lucrat, revin.\n\nSună 0720 048 708\nScrie pe WhatsApp\n\n5.0 · 100+ recenzii Google\n\nCe rezolv cel mai des\n\nCele mai frecvente probleme cu care mă cheamă lumea din Ilfov.\n\nCalculatorul nu pornește\n\nNu dă semne de viață, se stinge singur sau rămâne pe ecran negru. Găsesc dacă e sursa, placa sau altceva și îți spun ce merită reparat.\n\nMerge greu și se blochează\n\nPornește în minute, se agață la fiecare click. De obicei se rezolvă cu o curățare, un SSD sau o reinstalare — îți spun exact ce ajută.\n\nViruși și reclame\n\nFerestre care apar singure, browser deturnat, fișiere blocate. Curăț sistemul de malware și îl las sigur de folosit.\n\nUpgrade SSD sau RAM\n\nUn SSD nou transformă un laptop lent în câteva zeci de minute. Montez SSD, adaug memorie și mut datele fără să pierzi nimic.\n\nCum lucrez în Ilfov\n\nSuni, îmi spui ce face calculatorul, iar eu vin la tine sau, dacă e mai simplu, îmi aduci dispozitivul în Popești-Leordeni. Mă uit întâi ce are, îți spun cauza și prețul, apoi decizi tu dacă mergem mai departe.\n\nLucrez pe loc, curat, și nu plec până nu funcționează. Plata se face la final — cash, transfer sau Revolut. Taxa de deplasare depinde de distanță și o afli înainte de vizită.\n\nLOCALITĂȚI DIN ILFOV UNDE AJUNG\n\nPopești-Leordeni\nBerceni (Ilfov)\nJilava\nVidra\nGlina\nCernica\nBragadiru\nMăgurele\nFrumușani\n\nLocalitatea ta nu e aici? Sună — cel mai probabil ajung și acolo.\n\nÎntrebări frecvente — Ilfov\nVii la domiciliu în toată zona Ilfov?\nFaci diagnostic înainte să-mi spui prețul?\nRepari și PC-uri, și laptopuri?\nCât durează o reparație obișnuită?\nAi un calculator de reparat în Ilfov?\n\nSună sau scrie pe WhatsApp. Îți spun ce are și cât costă înainte să încep.\n\nSună 0720 048 708\nScrie pe WhatsApp\nToate serviciile\nWinServIT\n\nServicii IT la domiciliu în Popești-Leordeni, București și județul Ilfov.\n\nZONE ACOPERITE\n\nInstalare Windows Sector 4\nService IT Ilfov\n\nNAVIGARE\n\nAcasă\nServicii\nContact\nPolitică Confidențialitate\n\nSERVICII\n\nInstalare Windows\nReparații PC & Laptop\nOptimizare Sistem\nConsultanță Hardware\n\nCONTACT\n\n0720 048 708\ncringasucosmin23@gmail.com\nPopești-Leordeni, Ilfov\nNon Stop · 24/7\n\n© 2026 WinServIT — Cosmin Crîngașu. Toate drepturile rezervate.\n\n5.0 · 100+ recenzii Google"
+ },
+ {
+  "url": "/politica-confidentialitate/",
+  "overflow": {
+   "360": 0,
+   "390": 0,
+   "768": 0,
+   "1024": 0,
+   "1440": 0
+  },
+  "title": "Politică de Confidențialitate | WinServIT",
+  "description": [
+   "Politica de confidențialitate WinServIT — cum colectăm, utilizăm și protejăm datele tale personale, conform GDPR.",
+   "Politica de confidențialitate WinServIT — cum colectăm, utilizăm și protejăm datele tale personale, conform GDPR."
+  ],
+  "canonical": [
+   "https://winservit.ro/politica-confidentialitate",
+   "https://winservit.ro/politica-confidentialitate"
+  ],
+  "h1": [
+   "Politică de Confidențialitate"
+  ],
+  "h2": [
+   "1. Cine suntem",
+   "2. Ce date colectăm",
+   "3. De ce colectăm aceste date (scopul prelucrării)",
+   "4. Cât timp păstrăm datele",
+   "5. Cu cine împărtășim datele",
+   "6. Drepturile tale (GDPR)",
+   "7. Securitatea datelor",
+   "8. Modificări ale politicii",
+   "9. Contact"
+  ],
+  "links": [
+   "/",
+   "/servicii",
+   "/contact",
+   "tel:+40720048708",
+   "mailto:cringasucosmin23@gmail.com",
+   "https://winservit.ro",
+   "https://www.dataprotection.ro",
+   "https://winservit.ro/politica-confidentialitate",
+   "/instalare-windows-sector-4",
+   "/service-it-ilfov",
+   "/politica-confidentialitate",
+   "https://wa.me/40720048708?text=Buna%20ziua%2C%20am%20nevoie%20de%20ajutor%20cu%20calculatorul."
+  ],
+  "mici": 24,
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://winservit.ro/#website",
+    "name": "WinServIT",
+    "url": "https://winservit.ro",
+    "description": "Servicii IT la domiciliu — Instalare Windows 11, optimizare laptop, reparații calculatoare. Popești-Leordeni & București.",
+    "publisher": {
+     "@id": "https://winservit.ro/#business"
+    },
+    "inLanguage": "ro-RO"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://winservit.ro/#business",
+    "name": "WinServIT",
+    "alternateName": "WinServIT — Servicii IT",
+    "description": "Servicii IT profesionale în Popești-Leordeni și București: instalare Windows 11, optimizare laptop, reparații PC/laptop, upgrade hardware. Deplasare la domiciliu, intervenție în aceeași zi.",
+    "url": "https://winservit.ro",
+    "telephone": "+40720048708",
+    "email": "cringasucosmin23@gmail.com",
+    "image": "https://winservit.ro/logo.png",
+    "founder": {
+     "@type": "Person",
+     "name": "Cosmin Crîngașu"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Popești-Leordeni",
+     "addressLocality": "Popești-Leordeni",
+     "addressRegion": "Ilfov",
+     "postalCode": "077160",
+     "addressCountry": "RO"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 44.3757,
+     "longitude": 26.1531
+    },
+    "areaServed": [
+     {
+      "@type": "City",
+      "name": "București"
+     },
+     {
+      "@type": "City",
+      "name": "Popești-Leordeni"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Ilfov"
+     },
+     {
+      "@type": "City",
+      "name": "Bragadiru"
+     },
+     {
+      "@type": "City",
+      "name": "Jilava"
+     },
+     {
+      "@type": "City",
+      "name": "Măgurele"
+     },
+     {
+      "@type": "City",
+      "name": "Voluntari"
+     },
+     {
+      "@type": "City",
+      "name": "Pantelimon"
+     }
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": "5.0",
+     "reviewCount": "100",
+     "bestRating": "5",
+     "worstRating": "1"
+    },
+    "priceRange": "150-250 RON",
+    "currenciesAccepted": "RON",
+    "paymentAccepted": "Cash, Transfer bancar, Revolut",
+    "openingHoursSpecification": {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "00:00",
+     "closes": "23:59"
+    },
+    "serviceArea": {
+     "@type": "GeoCircle",
+     "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.3757,
+      "longitude": 26.1531
+     },
+     "geoRadius": "30000"
+    },
+    "knowsAbout": [
+     "Instalare Windows 11",
+     "Instalare Windows 10",
+     "Optimizare laptop",
+     "Depanare calculatoare",
+     "Upgrade SSD",
+     "Upgrade RAM",
+     "Eliminare viruși",
+     "Configurare imprimantă Wi-Fi",
+     "Setup gaming PC",
+     "Consultanță IT"
+    ],
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Servicii IT WinServIT",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Instalare Windows 11 Pro",
+        "description": "Instalare completă Windows 11 cu drivere și optimizare viteză"
+       },
+       "price": "150",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Windows 11 Pro + Licență activată",
+        "description": "Instalare Windows cu licență originală permanentă, fără abonamente"
+       },
+       "price": "200",
+       "priceCurrency": "RON"
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Pachet Complet Windows + Office",
+        "description": "Windows + licență + aplicații (Word, Excel) + optimizare completă"
+       },
+       "price": "250",
+       "priceCurrency": "RON"
+      }
+     ]
+    },
+    "sameAs": [
+     "https://g.page/r/CSCyBlwdSJHDEBM",
+     "https://www.olx.ro/d/oferta/instalare-windows-servicii-it-popesti-bucuresti-toate-sectoarele-IDkaiJe.html"
+    ]
+   }
+  ],
+  "text": "WinServIT\nÎnapoi acasă\n\nDOCUMENT LEGAL\n\nPolitică de Confidențialitate\n\nUltima actualizare: 22 aprilie 2026\n\n1. Cine suntem\n\nWinServIT este un serviciu IT la domiciliu operat de Cosmin Crîngașu (denumit în continuare „Operatorul\"), cu sediul în Popești-Leordeni, județul Ilfov, România.\n\nEmail: cringasucosmin23@gmail.com\nTelefon: 0720 048 708\nWebsite: winservit.ro\n2. Ce date colectăm\n\nColectăm doar datele strict necesare pentru a-ți furniza serviciile solicitate:\n\nDate de contact: nume, număr de telefon, adresă de email — furnizate voluntar atunci când ne contactezi.\nAdresa de domiciliu/birou: necesară pentru deplasare, colectată exclusiv la programarea unei vizite.\nDate tehnice despre dispozitiv: model, sistem de operare — folosite exclusiv pentru prestarea serviciului.\nDate de navigare: adresă IP, browser, pagini vizitate — colectate automat prin server logs, fără tracking individual.\n\nNu colectăm date bancare, parole sau informații sensibile. Nu folosim cookies de tracking terț.\n\n3. De ce colectăm aceste date (scopul prelucrării)\nFurnizarea serviciilor IT solicitate (temeiul legal: executarea unui contract)\nComunicarea cu tine privind programarea și detaliile tehnice (temeiul: interes legitim)\nÎmbunătățirea serviciilor noastre (temeiul: interes legitim)\nRespectarea obligațiilor legale (temeiul: obligație legală)\n4. Cât timp păstrăm datele\n\nDatele de contact sunt păstrate pe durata relației comerciale și până la 3 ani după ultima interacțiune, conform obligațiilor contabile. Datele de navigare sunt păstrate maxim 90 de zile în server logs.\n\n5. Cu cine împărtășim datele\n\nNu vindem și nu împărtășim datele tale cu terți în scopuri comerciale. Datele pot fi accesate de:\n\nFurnizori de găzduire web (procesatori de date, cu acorduri GDPR)\nAutorități publice, dacă legea o impune\n6. Drepturile tale (GDPR)\n\nConform Regulamentului UE 2016/679 (GDPR), ai dreptul la:\n\nAcces — să soliciți o copie a datelor pe care le deținem despre tine\nRectificare — să corectezi datele incorecte\nȘtergere — „dreptul de a fi uitat\", cu excepțiile prevăzute de lege\nRestricționare — să limitezi prelucrarea datelor tale\nPortabilitate — să primești datele într-un format structurat\nOpoziție — să te opui prelucrării bazate pe interesul legitim\n\nPentru exercitarea acestor drepturi, contactează-ne la cringasucosmin23@gmail.com. Răspundem în termen de maxim 30 de zile.\n\nAi de asemenea dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP): www.dataprotection.ro\n\n7. Securitatea datelor\n\nImplementăm măsuri tehnice și organizatorice adecvate pentru protecția datelor tale: conexiune HTTPS, acces restricționat la date, comunicare securizată.\n\n8. Modificări ale politicii\n\nAceastă politică poate fi actualizată periodic. Versiunea curentă este întotdeauna disponibilă la adresa winservit.ro/politica-confidentialitate. Data ultimei modificări este indicată la începutul documentului.\n\n9. Contact\n\nPentru orice întrebări legate de această politică sau de prelucrarea datelor tale:\n\nEmail: cringasucosmin23@gmail.com\nTelefon: 0720 048 708\nWinServIT\n\nServicii IT la domiciliu în Popești-Leordeni, București și județul Ilfov.\n\nZONE ACOPERITE\n\nInstalare Windows Sector 4\nService IT Ilfov\n\nNAVIGARE\n\nAcasă\nServicii\nContact\nPolitică Confidențialitate\n\nSERVICII\n\nInstalare Windows\nReparații PC & Laptop\nOptimizare Sistem\nConsultanță Hardware\n\nCONTACT\n\n0720 048 708\ncringasucosmin23@gmail.com\nPopești-Leordeni, Ilfov\nNon Stop · 24/7\n\n© 2026 WinServIT — Cosmin Crîngașu. Toate drepturile rezervate.\n\n5.0 · 100+ recenzii Google"
+ }
+]

@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Butoane from '../components/Butoane.astro'
+import { SERVICII } from '../config.js'
+---
+<Layout titlu="Pagina nu există | WinServIT" descriere="Pagina căutată nu există sau a fost mutată." noindex>
+  <section class="erou camp">
+    <div class="c">
+      <div class="txt">
+        <h1>Pagina asta nu există</h1>
+        <p>Poate linkul e vechi sau s-a strecurat o greșeală în adresă. Alege de mai jos sau sună-mă.</p>
+        <Butoane />
+      </div>
+    </div>
+  </section>
+  <section class="sect">
+    <div class="c">
+      <h2>Poate căutai</h2>
+      <ul>
+        <li><a class="leg" href="/">Prima pagină</a></li>
+        {SERVICII.map((s) => <li><a class="leg" href={s.url}>{s.nume}</a></li>)}
+        <li><a class="leg" href="/servicii">Servicii și prețuri</a></li>
+        <li><a class="leg" href="/contact">Contact</a></li>
+      </ul>
+    </div>
+  </section>
+</Layout>

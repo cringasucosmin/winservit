@@ -1,0 +1,66 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Preturi from '../components/Preturi.astro'
+import Intreaba from '../components/Intreaba.astro'
+import Intrebari from '../components/Intrebari.astro'
+import Final from '../components/Final.astro'
+import NuRepar from '../components/NuRepar.astro'
+import { lei } from '../config.js'
+
+const urma = [{ nume: 'Servicii', url: '/servicii' }]
+const intrebari = [
+  ['Prețurile sunt fixe?', 'Cele pentru Windows, da. Curățarea are un preț de pornire, iar la SSD și memorie contează piesa. În toate cazurile afli suma înainte să încep.'],
+  ['Ce nu e inclus în preț?', 'Deplasarea și piesele, dacă e nevoie de ele. Deplasarea depinde de distanță și îți spun la telefon cât costă.'],
+  ['Pot scăpa de costul deplasării?', 'Da, dacă aduci tu calculatorul în Popești-Leordeni. Sună înainte, ca să stabilim ora.'],
+]
+---
+<Layout titlu="Servicii IT la domiciliu și prețuri fixe | WinServIT" descriere={`Toate prețurile: instalare Windows ${lei('windows')}, cu activare ${lei('activare')}, pachet complet ${lei('complet')}, curățare ${lei('curatare')}. Diagnostic gratuit.`} urma={urma} intrebari={intrebari}>
+  <Erou titlu="Servicii și prețuri" urma={urma}>
+    <p slot="intro">Știi cât plătești înainte să încep. Alege serviciul de mai jos sau sună-mă și spune-mi ce problemă ai, iar eu îți zic ce îți trebuie.</p>
+    <Preturi titlu="Toate prețurile" chei={['windows', 'activare', 'complet', 'curatare', 'diagnostic']} />
+  </Erou>
+
+  <section class="sect">
+    <div class="c">
+      <h2>Alege de ce ai nevoie</h2>
+      <div class="grila">
+        <article>
+          <h3>Vreau Windows nou</h3>
+          <p>Ce primești la instalare, când ai nevoie de activare, cât durează și ce pregătești înainte.</p>
+          <div class="leguri"><a class="leg" href="/instalare-windows-bucuresti">Instalare Windows</a><Intreaba mesaj="Bună ziua! Vreau să-mi instalați Windows pe calculator." /></div>
+        </article>
+        <article>
+          <h3>Nu pornește sau dă erori</h3>
+          <p>Ecran negru, ecran albastru, blocaje. Începem cu un diagnostic gratuit.</p>
+          <div class="leguri"><a class="leg" href="/service-laptop-pc">Service laptop și PC</a><Intreaba mesaj="Bună ziua! Calculatorul meu dă erori. Vreau un diagnostic." /></div>
+        </article>
+        <article>
+          <h3>Merge greu sau apar reclame</h3>
+          <p>Scot virușii și programele care încetinesc calculatorul. Fișierele tale rămân la locul lor.</p>
+          <div class="leguri"><a class="leg" href="/curatare-laptop-pc">Curățare laptop și PC</a><Intreaba mesaj="Bună ziua! Vreau o curățare la calculator." /></div>
+        </article>
+        <article>
+          <h3>Vreau să fie mai rapid</h3>
+          <p>Un SSD în locul hard disk-ului sau mai multă memorie. Verific întâi ce se potrivește.</p>
+          <div class="leguri"><a class="leg" href="/upgrade-ssd-ram">SSD și memorie RAM</a><Intreaba mesaj="Bună ziua! Vreau să-mi fac laptopul mai rapid." /></div>
+        </article>
+      </div>
+      <p class="mic sus">La cerere, salvez datele de pe un hard disk care încă poate fi citit și instalez imprimante.</p>
+    </div>
+  </section>
+
+  <section class="sect pal">
+    <div class="c">
+      <div class="ing proza">
+        <h2>Vrei să cumperi un laptop?</h2>
+        <p>Dacă nu știi ce să alegi, spune-mi bugetul și la ce vrei să-l folosești. Te ajut cu un sfat gratuit, fără să te împing spre ceva scump.</p>
+        <Intreaba mesaj="Bună ziua! Vreau să cumpăr un laptop și am nevoie de un sfat." text="Cere un sfat pe WhatsApp" />
+      </div>
+    </div>
+  </section>
+
+  <NuRepar />
+  <Intrebari lista={intrebari} titlu="Întrebări despre prețuri" />
+  <Final titlu="Nu știi ce îți trebuie?" text="E treaba mea să aflu. Descrie ce face calculatorul și îți spun ce ajută și cât costă." />
+</Layout>

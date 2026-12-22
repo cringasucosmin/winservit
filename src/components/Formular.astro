@@ -1,0 +1,50 @@
+---
+const { nume } = Astro.props
+---
+<form name={nume} method="POST" action="/multumesc" data-netlify="true" data-netlify-honeypot="nu-completa">
+  <h2>Trimite-mi o cerere</h2>
+  <input type="hidden" name="form-name" value={nume} />
+  <p hidden><label>Nu completa acest câmp <input name="nu-completa" tabindex="-1" autocomplete="off" /></label></p>
+  <div class="doua">
+    <div>
+      <label for="f-nume">Nume</label>
+      <input id="f-nume" name="nume" autocomplete="name" required maxlength="80" aria-describedby="e-nume" data-er="Scrie numele tău." />
+      <p class="er" role="alert" id="e-nume"></p>
+    </div>
+    <div>
+      <label for="f-telefon">Telefon</label>
+      <input id="f-telefon" name="telefon" type="tel" autocomplete="tel" required pattern={String.raw`\+?(?:[ .\-\/\(\)]*[0-9]){10,14} *`} title="Numărul de telefon, cu cel puțin 10 cifre" aria-describedby="e-telefon" data-er="Scrie un număr de telefon cu cel puțin 10 cifre." />
+      <p class="er" role="alert" id="e-telefon"></p>
+    </div>
+  </div>
+  <div>
+    <label for="f-localitate">Localitate sau sector</label>
+    <input id="f-localitate" name="localitate" autocomplete="address-level2" required maxlength="80" aria-describedby="e-localitate" data-er="Scrie localitatea sau sectorul." />
+    <p class="er" role="alert" id="e-localitate"></p>
+  </div>
+  <div>
+    <label for="f-problema">Ce problemă ai?</label>
+    <textarea id="f-problema" name="problema" required maxlength="2000" aria-describedby="e-problema" data-er="Scrie pe scurt ce problemă ai."></textarea>
+    <p class="er" role="alert" id="e-problema"></p>
+  </div>
+  <button class="btn suna" type="submit">Trimite cererea</button>
+  <p class="mic">Folosesc datele doar ca să te contactez. Detalii în <a href="/politica-confidentialitate">politica de confidențialitate</a>.</p>
+</form>
+<script is:inline>
+  {
+    const f = document.querySelector('form')
+    const campuri = [...f.querySelectorAll('[data-er]')]
+    const verifica = (c) => {
+      const bun = c.checkValidity() && !!c.value.trim()
+      c.setAttribute('aria-invalid', !bun)
+      document.getElementById(c.getAttribute('aria-describedby')).textContent = bun ? '' : c.dataset.er
+      return bun
+    }
+    f.noValidate = true
+    f.addEventListener('submit', (e) => {
+      const gresite = campuri.filter((c) => !verifica(c))
+      if (gresite.length) { e.preventDefault(); gresite[0].focus() } else window.umami?.track('formular')
+    })
+    f.addEventListener('input', (e) => { if (e.target.getAttribute('aria-invalid') === 'true') verifica(e.target) })
+  }
+</script>

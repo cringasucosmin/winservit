@@ -1,0 +1,102 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Preturi from '../components/Preturi.astro'
+import Lista from '../components/Lista.astro'
+import Poza from '../components/Poza.astro'
+import Recenzii from '../components/Recenzii.astro'
+import Intrebari from '../components/Intrebari.astro'
+import Final from '../components/Final.astro'
+import Intreaba from '../components/Intreaba.astro'
+import laptop from '../assets/lenovo-instalare.webp'
+import { lei } from '../config.js'
+
+const urma = [{ nume: 'Servicii', url: '/servicii' }, { nume: 'Instalare Windows', url: '/instalare-windows-bucuresti' }]
+const mesaj = 'Bună ziua! Am nevoie de instalare Windows în București.'
+const intrebari = [
+  ['Cât costă instalarea Windows în București?', `Instalarea costă ${lei('windows')}, iar cu Windows activat ${lei('activare')}. Dacă vrei și programele de care ai nevoie, pachetul complet e ${lei('complet')}. Prețurile sunt aceleași în toate sectoarele, doar deplasarea diferă.`],
+  ['Cât durează?', 'De obicei între 45 și 90 de minute, cu tot cu drivere și programe de bază. Pe un calculator cu hard disk vechi poate dura mai mult decât pe unul cu SSD.'],
+  ['Se pierd fișierele mele?', 'O instalare de la zero șterge tot ce ai pe Windows-ul vechi, inclusiv pozele și documentele. De aceea stabilim înainte ce vrei să păstrezi, iar fișierele importante le copiem pe un stick sau pe un hard disk extern.'],
+  ['Ce alegem, Windows 10 sau Windows 11?', 'Microsoft a oprit actualizările obișnuite pentru Windows 10 în octombrie 2025, așa că e mai bun Windows 11, dacă laptopul îl acceptă. Verific asta înainte și îți spun ce se poate.'],
+  ['Am deja licență. Plătesc activarea?', `Nu. Dacă ai o licență Windows sau laptopul a venit cu Windows, spune-mi la telefon. Atunci îți ajunge instalarea de ${lei('windows')}.`],
+]
+---
+<Layout titlu="Instalare Windows 10 și 11 în București | WinServIT" descriere={`Instalare Windows la domiciliu în București, în toate sectoarele: ${lei('windows')}, cu activare ${lei('activare')}. Drivere și programe de bază incluse.`} urma={urma} intrebari={intrebari} serviciu={{ nume: 'Instalare Windows București', preturi: ['windows', 'activare', 'complet'], zona: 'București' }}>
+  <Erou titlu="Instalare Windows în București, la domiciliu" urma={urma} mesaj={mesaj}>
+    <p slot="intro">Instalez Windows 10 sau Windows 11, cu driverele și programele de bază, în toate cele șase sectoare. De obicei durează între 45 și 90 de minute.</p>
+    <Preturi />
+  </Erou>
+
+  <section class="sect foto">
+    <div class="c">
+      <Poza src={laptop} alt="Laptop Lenovo în timpul instalării Windows 11, cu stick-ul de instalare în el" />
+      <div>
+        <h2>Ce primești la instalare</h2>
+        <Lista randuri={[
+          'Windows 10 sau Windows 11, instalat de la zero',
+          'Driverele, adică programele care fac să meargă sunetul, internetul și imaginea',
+          'Un program pentru internet și celelalte programe de bază',
+          'Actualizările de Windows',
+          'O verificare la final, împreună cu tine',
+        ]} />
+      </div>
+    </div>
+  </section>
+
+  <section class="sect">
+    <div class="c">
+      <h2>Ce variantă ți se potrivește</h2>
+      <div class="grila">
+        <article>
+          <h3>Doar instalarea, {lei('windows')}</h3>
+          <p>Potrivită dacă ai deja licență sau laptopul a venit cu Windows de la magazin.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Vreau doar instalarea de Windows, am deja licență." /></div>
+        </article>
+        <article>
+          <h3>Cu activare, {lei('activare')}</h3>
+          <p>Potrivită dacă apare mesajul „Activați Windows”.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Vreau instalare Windows cu activare." /></div>
+        </article>
+        <article>
+          <h3>Pachet complet, {lei('complet')}</h3>
+          <p>Windows activat și programele de care ai nevoie. Îmi spui la telefon ce folosești și stabilim ce îți instalez.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Mă interesează pachetul complet cu Windows." /></div>
+        </article>
+        <article>
+          <h3>Nu știi ce ai</h3>
+          <p>Trimite-mi o poză cu ecranul sau cu eticheta laptopului și îți spun eu ce îți trebuie.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Nu știu ce variantă de Windows îmi trebuie. Vă trimit o poză." text="Trimite o poză" /></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Recenzii nume={['Cristi B.']} />
+
+  <section class="sect">
+    <div class="c">
+      <div class="ing proza">
+        <h2>Ce pregătești înainte</h2>
+        <ul>
+          <li>Încărcătorul laptopului și parola de la internet.</li>
+          <li>Lista cu ce vrei să păstrezi: poze, documente, adresa și parola de e-mail.</li>
+          <li>Un stick sau un hard disk extern, dacă ai multe fișiere de salvat.</li>
+        </ul>
+        <p>Nu le ai pe toate? Nu-i nimic, îmi spui la telefon și găsim o soluție.</p>
+        <p>Dacă laptopul are încă un hard disk vechi, merită să pui întâi <a href="/upgrade-ssd-ram">un SSD</a>. Altfel, plătești instalarea de două ori.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect">
+    <div class="c">
+      <div class="ing proza">
+        <h2>În ce sectoare sunt disponibil</h2>
+        <p>În toate: Sectorul 1, Sectorul 2, Sectorul 3, <a href="/instalare-windows-sector-4">Sectorul 4</a>, Sectorul 5 și Sectorul 6. Pornesc din Popești-Leordeni, așa că sectoarele din sud sunt cele mai apropiate. Costul deplasării ți-l spun la telefon, după adresă.</p>
+      </div>
+    </div>
+  </section>
+
+  <Intrebari lista={intrebari} titlu="Întrebări despre instalare" />
+  <Final titlu="Vrei Windows instalat?" text="Spune-mi ce laptop sau PC ai și în ce sector ești. Afli pe loc prețul și când pot ajunge." mesaj={mesaj} />
+</Layout>

@@ -1,0 +1,86 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Preturi from '../components/Preturi.astro'
+import Lista from '../components/Lista.astro'
+import Poza from '../components/Poza.astro'
+import Recenzii from '../components/Recenzii.astro'
+import Intrebari from '../components/Intrebari.astro'
+import Final from '../components/Final.astro'
+import Intreaba from '../components/Intreaba.astro'
+import laptop from '../assets/laptop-desfacut.webp'
+import { lei } from '../config.js'
+
+const urma = [{ nume: 'Servicii', url: '/servicii' }, { nume: 'Curățare laptop', url: '/curatare-laptop-pc' }]
+const mesaj = 'Bună ziua! Calculatorul meu merge greu și aș vrea o curățare.'
+const intrebari = [
+  ['Îmi ștergi pozele sau documentele?', 'Nu. La curățare scot virușii și programele nedorite, iar fișierele tale rămân unde sunt. Dacă nu sunt sigur de ceva, te întreb înainte să șterg.'],
+  ['De ce scrie „de la” la preț?', `Prețul pornește de la ${lei('curatare').replace('de la ', '')} și depinde de cât de încărcat e calculatorul. Suma exactă o afli înainte să încep.`],
+  ['Curățare sau reinstalare de Windows?', 'Încep cu verificarea. Dacă sistemul e prea stricat ca să merite curățat, îți spun cinstit că e mai bună o reinstalare și cât costă.'],
+  ['Dacă tot merge greu după curățare?', 'Atunci cauza e de obicei hard disk-ul vechi sau prea puțină memorie. Verific asta de la început, ca să nu plătești degeaba.'],
+]
+---
+<Layout titlu="Curățare laptop sau PC care merge greu | WinServIT" descriere={`Curăț laptopul sau PC-ul de viruși, reclame și programe care îl încetinesc, ${lei('curatare')}. La domiciliu în Popești-Leordeni, București și Ilfov.`} urma={urma} intrebari={intrebari} serviciu={{ nume: 'Curățare laptop și PC', preturi: ['curatare'] }}>
+  <Erou titlu="Curățare laptop sau PC care merge greu" urma={urma} mesaj={mesaj}>
+    <p slot="intro">Pornește în câteva minute, se blochează sau îți apar reclame peste tot? Scot virușii și programele care îl încetinesc, fără să mă ating de pozele și documentele tale.</p>
+    <Preturi titlu="Cât costă" chei={['curatare', 'diagnostic']} />
+  </Erou>
+
+  <section class="sect">
+    <div class="c">
+      <h2>Ce curăț</h2>
+      <Lista randuri={[
+        'Virușii și programele instalate fără voia ta',
+        'Reclamele și ferestrele care apar singure',
+        'Pagina de start schimbată în browser și notificările nedorite',
+        'Programele care pornesc odată cu Windows și îl țin pe loc',
+        'Fișierele temporare care ocupă spațiu degeaba',
+        'La final, aduc la zi Windows-ul și driverele',
+      ]} />
+    </div>
+  </section>
+
+  <section class="sect">
+    <div class="c">
+      <h2>Ți se întâmplă așa ceva?</h2>
+      <div class="grila">
+        <article>
+          <h3>Pornește foarte greu</h3>
+          <p>De obicei sunt prea multe programe care se deschid singure. Le las doar pe cele de care ai nevoie.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Laptopul meu pornește foarte greu." /></div>
+        </article>
+        <article>
+          <h3>Apar reclame și ferestre ciudate</h3>
+          <p>Nu suna la numerele care apar și nu instala nimic din ferestrele acelea. Închide calculatorul și scrie-mi.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Îmi apar reclame și ferestre ciudate pe calculator." /></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect foto">
+    <div class="c">
+      <Poza src={laptop} alt="Laptop desfăcut, cu ventilatorul și țevile de răcire la vedere" />
+      <div>
+        <h2>Laptopul se încinge sau face zgomot?</h2>
+        <p>Atunci poate avea nevoie și de o curățare pe dinăuntru. Curăț praful și schimb pasta termică, adică stratul care ajută procesorul să se răcească.</p>
+        <p>E o lucrare separată, iar prețul îl afli înainte.</p>
+        <Intreaba mesaj="Bună ziua! Laptopul meu se încinge și face zgomot. Cât costă curățarea de praf?" text="Întreabă de curățarea de praf" />
+      </div>
+    </div>
+  </section>
+
+  <Recenzii nume={['Madalina T.', 'Andra C.']} />
+  <Intrebari lista={intrebari} titlu="Întrebări despre curățare" />
+
+  <section class="sect">
+    <div class="c">
+      <div class="ing proza">
+        <h2>Când nu ajunge curățarea</h2>
+        <p>Dacă laptopul are un hard disk vechi, s-ar putea să meargă greu și după curățare. Îți explic <a href="/upgrade-ssd-ram">ce schimbă un SSD</a>. Dacă Windows nu mai pornește deloc, vezi pagina de <a href="/service-laptop-pc">service laptop</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <Final titlu="Hai să-l facem să meargă bine" text="Spune-mi ce model e și de când merge greu. Îți zic dacă ajunge o curățare sau e nevoie de altceva." mesaj={mesaj} />
+</Layout>

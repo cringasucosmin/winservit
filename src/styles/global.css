@@ -1,0 +1,182 @@
+@import './tokens.css';
+
+*, ::before, ::after { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-block: 24px calc(var(--bara) + 24px); }
+body { background: var(--fond); color: var(--text); font: 400 var(--m-text)/1.6 var(--f-text); padding-bottom: var(--bara); }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3 { font-family: var(--f-titlu); font-weight: 600; line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: var(--m-h1); }
+h2 { font-size: var(--m-h2); }
+h3 { font-size: var(--m-h3); line-height: 1.25; }
+p { text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 5px; }
+b, strong { font-weight: 600; }
+ul, ol { padding: 0; list-style: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.camp :focus-visible { outline-color: var(--pe-camp); }
+.camp .card :focus-visible, .meniu nav :focus-visible { outline-color: var(--accent); }
+
+.c { max-width: var(--latime); margin-inline: auto; padding-inline: var(--margine); }
+.ing { max-width: 46rem; }
+.sect { padding-block: var(--sectiune); }
+.sect:not(.pal, .camp) + .sect:not(.pal, .camp) { padding-top: 0; }
+.pal { background: var(--pal); }
+.camp { background: var(--camp); color: var(--pe-camp); }
+.mic { color: var(--text-2); font-size: var(--m-mic); }
+.sus { margin-top: 20px; }
+.salt { position: absolute; left: 12px; top: -90px; z-index: 9; padding: 12px 18px; border-radius: var(--raza); background: var(--apel); color: var(--pe-apel); }
+.salt:focus { top: 12px; }
+
+/* Butoane */
+.btns { display: grid; gap: 12px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 58px; padding: 8px 26px; border: 0; border-radius: var(--raza); font: 600 1.15rem/1.2 var(--f-text); text-decoration: none; text-align: center; cursor: pointer; transition: filter .18s; }
+.btn:hover { filter: brightness(1.08); }
+.btn .ic { flex: none; }
+.suna { background: var(--apel); color: var(--pe-apel); }
+.wa { background: var(--wa); color: var(--pe-wa); }
+.camp .btns .wa { background: var(--wa-camp); color: var(--pe-wa-camp); }
+.leg, .card address a { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; font-weight: 600; color: var(--accent); }
+
+/* Antet */
+.antet { padding-block: 14px; }
+.antet .c { position: relative; display: flex; align-items: center; gap: 8px; }
+.logo { display: inline-flex; align-items: center; min-height: 48px; font: 600 1.45rem/1 var(--f-titlu); letter-spacing: -.02em; text-decoration: none; }
+.antet .logo { margin-right: auto; }
+.antet .lat, .antet .tel { display: none; }
+.tema, .meniu summary { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--raza); background: none; color: inherit; cursor: pointer; list-style: none; }
+.tema:hover, .meniu summary:hover { background: rgb(255 255 255 / .14); }
+.meniu summary::-webkit-details-marker { display: none; }
+[data-theme='light'] .soare, [data-theme='dark'] .luna { display: none; }
+.meniu nav { position: absolute; inset: calc(100% + 8px) var(--margine) auto; z-index: 5; padding: 10px 24px; border-radius: var(--raza-card); background: var(--fond); color: var(--text); box-shadow: 0 16px 40px rgb(4 14 40 / .35); }
+.meniu nav a { display: flex; align-items: center; min-height: 54px; font-weight: 600; text-decoration: none; }
+.meniu li + li { border-top: 1px solid var(--linie); }
+.antet nav [aria-current='page'] { text-decoration: underline; text-decoration-thickness: 3px; }
+
+/* Primul ecran */
+.erou { padding-block: 14px 64px; }
+.erou .c { display: grid; gap: 30px; }
+.txt { display: grid; gap: 18px; align-content: center; }
+.txt > p { max-width: 34em; }
+.urma ol { display: flex; flex-wrap: wrap; gap: 0 10px; font-size: var(--m-mic); }
+.urma li { display: flex; align-items: center; min-height: 48px; }
+.urma li + li::before { content: '/'; margin-right: 10px; opacity: .7; }
+.urma a { display: flex; align-items: center; min-height: 48px; min-width: 48px; }
+.nota { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 10px; min-height: 48px; justify-self: start; text-decoration: none; }
+.nota:hover { text-decoration: underline; }
+.stele { display: inline-flex; color: var(--stea); }
+.card { padding: 26px 24px 22px; border-radius: var(--raza-card); background: var(--fond); color: var(--text); }
+.card h2 { font-size: 1.5rem; }
+.lp li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 16px; border-bottom: 1px solid var(--linie); }
+.lp li:last-child { border: 0; }
+.lp b { display: block; font: 600 1.15rem/1.3 var(--f-titlu); }
+.lp small { display: block; margin-top: 4px; font-size: var(--m-mic); line-height: 1.35; color: var(--text-2); }
+.lp strong { flex: none; font: 600 1.6rem/1.1 var(--f-titlu); white-space: nowrap; }
+.lp .dela { display: block; font: 400 var(--m-mic)/1.2 var(--f-text); color: var(--text-2); text-align: right; }
+.card .mic { margin-top: 8px; line-height: 1.45; }
+.card address { font-style: normal; }
+.card address a { text-decoration: underline; }
+
+/* Servicii */
+.grila { display: grid; gap: 16px; margin-top: 32px; }
+.grila article { display: flex; flex-direction: column; padding: 26px 24px 14px; border-radius: 18px; background: var(--pal); }
+.pal .grila article { background: var(--fond); }
+.grila p { margin-block: 10px 6px; }
+.grila .leguri { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: auto; }
+
+/* Poză cu text */
+.foto .c { display: grid; gap: 28px; align-items: center; }
+.foto img { width: 100%; }
+.foto .rot { border-radius: var(--raza-card); }
+.foto h2 { margin-bottom: 14px; }
+.foto p + p { margin-top: 12px; }
+
+/* Pași și liste */
+.pasi { display: grid; gap: 26px; margin-top: 32px; counter-reset: p; }
+.pasi li { counter-increment: p; }
+.pasi li::before { content: counter(p); display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 14px; border-radius: 50%; background: var(--camp); color: var(--pe-camp); font: 600 1.35rem/1 var(--f-titlu); }
+.pasi p { margin-top: 8px; }
+.lista { display: grid; gap: 14px; margin-top: 24px; }
+.lista li { display: grid; grid-template-columns: 24px 1fr; gap: 12px; }
+.lista .ic { margin-top: 4px; color: var(--accent); }
+.proza > * + * { margin-top: 16px; }
+.proza ul:not(.lista) { display: grid; gap: 8px; padding-left: 1.2em; list-style: disc; }
+.proza a, .foto p a, .grila p a { color: var(--accent); }
+.legal h2 { font-size: 1.5rem; margin-top: 44px; }
+.legal a { overflow-wrap: anywhere; }
+
+/* Recenzii */
+.rec { display: grid; gap: 40px; }
+.pal h2 + .rec { margin-top: 36px; }
+.rec blockquote { font: 600 clamp(1.2rem, 1rem + 1.1vw, 1.65rem)/1.45 var(--f-titlu); letter-spacing: -.01em; max-width: 32em; }
+.rec figcaption { margin-top: 16px; color: var(--text-2); }
+.rec figure + figure blockquote { font: 400 var(--m-text)/1.6 var(--f-text); letter-spacing: 0; }
+
+/* Întrebări */
+.doi-col { display: grid; gap: 32px; }
+.intrebari { border-top: 1px solid var(--linie); }
+.intrebari details { border-bottom: 1px solid var(--linie); }
+.intrebari summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding-block: 14px; font: 600 1.15rem/1.35 var(--f-titlu); cursor: pointer; list-style: none; }
+.intrebari summary::-webkit-details-marker { display: none; }
+.intrebari .ic { flex: none; color: var(--accent); transition: transform .2s; }
+.intrebari [open] .ic { transform: rotate(180deg); }
+.intrebari p { padding-bottom: 22px; }
+
+/* Încheiere și formular */
+.final .c { display: grid; gap: 36px; }
+.final .txt { align-content: start; }
+form, .doua { display: grid; gap: 18px; }
+label { display: block; margin-bottom: 6px; font-weight: 600; }
+input, textarea { width: 100%; min-height: 56px; padding: 13px 16px; border: 2px solid var(--linie-camp); border-radius: var(--raza); background: var(--fond); color: var(--text); font: 400 1.15rem/1.5 var(--f-text); }
+textarea { display: block; min-height: 130px; resize: vertical; }
+[aria-invalid='true'] { border-color: var(--eroare); }
+.er { margin-top: 6px; font-weight: 600; color: var(--eroare); }
+.er:empty { display: none; }
+
+/* Subsol */
+.subsol { padding-block: 56px 40px; }
+.subsol .c { display: grid; gap: 32px; }
+.subsol h2 { margin-bottom: 6px; font-size: 1.15rem; }
+.subsol li a, .subsol address a { display: inline-flex; align-items: center; min-height: 48px; text-decoration: none; overflow-wrap: anywhere; }
+.subsol li a:hover, .subsol address a:hover { text-decoration: underline; }
+.subsol address { font-style: normal; }
+
+/* Bara de jos, doar pe telefon; dispare cât timp se scrie în formular */
+.bara { position: fixed; inset: auto 0 0; z-index: 4; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--linie); background: var(--fond); }
+.bara .btn { min-height: 54px; padding-inline: 10px; }
+body:has(input:focus, textarea:focus) .bara { display: none; }
+@media (min-width: 1100px) { .bara { display: none; } }
+
+@media (min-width: 640px) {
+  .btns { display: flex; flex-wrap: wrap; }
+  .grila { grid-template-columns: 1fr 1fr; }
+  .subsol .c { grid-template-columns: 1fr 1fr; }
+  .doua { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 900px) {
+  .erou { padding-block: 28px 100px; }
+  .erou .c { grid-template-columns: 1.25fr 1fr; gap: 72px; align-items: center; }
+  .txt { gap: 24px; }
+  .card { padding: 36px 36px 28px; }
+  .grila { grid-template-columns: 1.2fr 1fr; gap: 22px; }
+  .grila article { padding: 34px 36px 20px; }
+  .foto .c { grid-template-columns: 1fr 1.1fr; gap: 72px; }
+  .pasi { grid-template-columns: repeat(3, 1fr); gap: 48px; }
+  .rec.trei { grid-template-columns: 1fr 1fr; gap: 56px 72px; }
+  .rec.trei figure:first-child { grid-column: 1 / -1; }
+  .doi-col { grid-template-columns: 1fr 1.6fr; gap: 72px; align-items: start; }
+  .final:not(.simplu) .c { grid-template-columns: 1fr 1.1fr; gap: 72px; }
+  .subsol .c { grid-template-columns: 1.3fr 1fr 1.15fr .8fr; gap: 40px; }
+}
+@media (min-width: 1100px) {
+  html { scroll-padding-top: 104px; }
+  .antet { position: sticky; top: 0; z-index: 4; }
+  .meniu { display: none; }
+  .antet .lat { display: block; }
+  .antet .lat ul { display: flex; gap: 22px; }
+  .antet .lat a { display: flex; align-items: center; min-height: 48px; font-weight: 600; font-size: 1.125rem; text-decoration: none; white-space: nowrap; }
+  .antet .lat a:hover { text-decoration: underline; }
+  .antet .tel { display: inline-flex; min-height: 50px; padding-inline: 18px; font-size: 1.1rem; white-space: nowrap; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

@@ -1,0 +1,5 @@
+---
+import { wa } from '../config.js'
+const { mesaj, text = 'Întreabă pe WhatsApp' } = Astro.props
+---
+<a class="leg" href={wa(mesaj)} target="_blank" rel="noopener" data-umami-event="whatsapp">{text}</a>

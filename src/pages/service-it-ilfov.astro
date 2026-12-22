@@ -1,0 +1,77 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Erou from '../components/Erou.astro'
+import Preturi from '../components/Preturi.astro'
+import Poza from '../components/Poza.astro'
+import Intreaba from '../components/Intreaba.astro'
+import Intrebari from '../components/Intrebari.astro'
+import Final from '../components/Final.astro'
+import birou from '../assets/birou-lenovo.webp'
+import { LOCALITATI_ILFOV } from '../config.js'
+
+const urma = [{ nume: 'Servicii', url: '/servicii' }, { nume: 'Ilfov', url: '/service-it-ilfov' }]
+const mesaj = 'Bună ziua! Am nevoie de ajutor cu calculatorul în Ilfov.'
+const intrebari = [
+  ['Ajungi în orice localitate din Ilfov?', 'În cele mai multe. Pornesc din Popești-Leordeni, iar pentru localitățile din nordul județului stabilim la telefon ziua și costul deplasării.'],
+  ['Cum aflu cât costă deplasarea?', 'Îmi spui localitatea și strada, iar eu îți spun suma pe loc. Nu afli niciodată la final un cost nou.'],
+  ['Repari calculatorul la mine acasă sau îl iei cu tine?', 'De cele mai multe ori rezolv la domiciliu. Dacă e nevoie de mai mult timp sau de o piesă, îți spun și hotărăști tu dacă mi-l lași.'],
+]
+---
+<Layout titlu="Service IT la domiciliu în Ilfov | WinServIT" descriere="Service IT la domiciliu în Ilfov. Instalez Windows și scap calculatorul de viruși și erori în Popești-Leordeni, Berceni, Jilava, Voluntari și în jur." urma={urma} intrebari={intrebari} serviciu={{ nume: 'Service IT la domiciliu în Ilfov', preturi: ['diagnostic', 'curatare', 'windows'], zona: 'Ilfov' }}>
+  <Erou titlu="Service IT la domiciliu în Ilfov" urma={urma} mesaj={mesaj}>
+    <p slot="intro">Nu trebuie să mergi cu calculatorul până în București. Sunt din Popești-Leordeni și mă ocup de Windows, viruși, erori și SSD-uri în localitățile din jur.</p>
+    <Preturi chei={['diagnostic', 'curatare', 'windows']} titlu="Cât costă" />
+  </Erou>
+
+  <section class="sect">
+    <div class="c">
+      <div class="ing proza">
+        <h2>Localitățile din Ilfov unde ajung</h2>
+        <p>{LOCALITATI_ILFOV.join(', ')} și alte localități din județ. Jilava, Berceni și Glina sunt printre cele mai apropiate de mine.</p>
+        <p>Nu ți-ai găsit localitatea? Sună și întreabă, durează un minut.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect">
+    <div class="c">
+      <h2>Pentru ce mă poți chema</h2>
+      <div class="grila">
+        <article>
+          <h3>Un calculator care nu mai merge</h3>
+          <p>Aflu cauza și îți spun ce se poate face și cât costă, înainte să mă apuc de lucru. Mai multe pe pagina de <a href="/service-laptop-pc">service laptop și PC</a>.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Sunt din Ilfov și calculatorul meu nu mai merge." /></div>
+        </article>
+        <article>
+          <h3>Calculatorul familiei, lent și plin de reclame</h3>
+          <p>Îl curăț și îți arăt ce să eviți pe viitor. Vezi <a href="/curatare-laptop-pc">ce curăț</a>.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Sunt din Ilfov și am un calculator lent, cu reclame." /></div>
+        </article>
+        <article>
+          <h3>Mai multe calculatoare într-o singură vizită</h3>
+          <p>Dacă ai două sau trei de rezolvat, spune-mi de la telefon, ca să îmi fac timp pentru toate.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Sunt din Ilfov și am mai multe calculatoare de rezolvat." /></div>
+        </article>
+        <article>
+          <h3>Un laptop nou, fără Windows</h3>
+          <p>Instalez Windows, driverele și programele de bază. Dacă vrei, îți instalez și imprimanta.</p>
+          <div class="leguri"><Intreaba mesaj="Bună ziua! Sunt din Ilfov și am un laptop nou, fără Windows." /></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sect foto">
+    <div class="c">
+      <Poza src={birou} alt="Instalare Windows 11 pe un laptop Lenovo, pe un birou cu imprimantă și monitor" rotund />
+      <div>
+        <h2>Cum decurge o vizită</h2>
+        <p>Stabilim ora și știi dinainte cât costă deplasarea. Mă uit la calculator, îți spun ce are și cât costă, apoi lucrez doar dacă ești de acord.</p>
+        <p>Plătești la final. Dacă ți-e mai ușor, poți aduce tu calculatorul în Popești-Leordeni.</p>
+      </div>
+    </div>
+  </section>
+
+  <Intrebari lista={intrebari} titlu="Întrebări despre vizită" />
+  <Final titlu="Din ce localitate suni?" text="Spune-mi unde ești și ce problemă ai. Afli prețul și costul deplasării înainte să stabilim vizita." mesaj={mesaj} />
+</Layout>

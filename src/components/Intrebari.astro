@@ -1,0 +1,12 @@
+---
+import Icon from './Icon.astro'
+const { lista, titlu = 'Întrebări frecvente' } = Astro.props
+---
+<section class="sect">
+  <div class="c doi-col">
+    <h2>{titlu}</h2>
+    <div class="intrebari">
+      {lista.map(([q, a]) => <details><summary>{q}<Icon n="jos" m={24} /></summary><p>{a}</p></details>)}
+    </div>
+  </div>
+</section>
